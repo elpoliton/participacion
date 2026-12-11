@@ -69,6 +69,28 @@ def main():
                 err("fecha de relacionado debe ser AAAA-MM-DD")
         if not isinstance(a.get("etiquetas", []), list):
             err("«etiquetas» debe ser una lista")
+    # Boletines diarios
+    ruta_b = ARCHIVO.parent / "boletines.json"
+    if ruta_b.exists():
+        try:
+            boletines = json.loads(ruta_b.read_text(encoding="utf-8"))
+            fechas = set()
+            for b in boletines:
+                if not FECHA.match(str(b.get("fecha", ""))):
+                    errores.append(f"boletines.json: fecha inválida «{b.get('fecha')}»")
+                if b.get("fecha") in fechas:
+                    errores.append(f"boletines.json: fecha repetida {b.get('fecha')}")
+                fechas.add(b.get("fecha"))
+                if not b.get("titulo") or not b.get("contenido"):
+                    errores.append(f"boletines.json {b.get('fecha')}: falta «titulo» o «contenido»")
+        except Exception as e:
+            errores.append(f"boletines.json no es JSON válido: {e}")
+    ruta_t = ARCHIVO.parent / "tareas.json"
+    if ruta_t.exists():
+        try:
+            json.loads(ruta_t.read_text(encoding="utf-8"))
+        except Exception as e:
+            errores.append(f"tareas.json no es JSON válido: {e}")
     if errores:
         print(f"{len(errores)} error(es):")
         for e in errores:
