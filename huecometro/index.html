@@ -1,0 +1,1605 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Huecómetro · Reporta baches y semáforos malogrados en Lima · POLITON</title>
+<meta name="description" content="Reporta baches, huecos de pista, semáforos malogrados y alumbrado apagado en Lima y Callao. Apoya los casos más graves, mira el mapa de calor por distrito, conoce al alcalde responsable y genera tu escrito para reclamar.">
+<meta name="keywords" content="baches Lima, huecos de pista, semáforos malogrados, reclamo municipal, vía pública, participación ciudadana, Perú, mapa de calor, alcaldes distritales, POLITON">
+<meta name="author" content="POLITON — Fortaleciendo la Democracia">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://politon.pe/participacion/huecometro/">
+<meta name="theme-color" content="#1C2026">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_PE">
+<meta property="og:site_name" content="POLITON · Alertas de participación ciudadana">
+<meta property="og:title" content="Huecómetro — Observatorio ciudadano de la vía pública">
+<meta property="og:description" content="El hueco que nadie arregla, ahora tiene expediente. Reporta, apóyalo y reclama ante quien sí es responsable.">
+<meta property="og:url" content="https://politon.pe/participacion/huecometro/">
+<meta property="og:image" content="https://politon.pe/participacion/assets/img/og-participacion.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Huecómetro · Observatorio ciudadano de la vía pública">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Huecómetro — Observatorio ciudadano de la vía pública">
+<meta name="twitter:description" content="Reporta baches y semáforos malogrados, apoya los casos más graves y genera tu escrito para reclamar.">
+<meta name="twitter:image" content="https://politon.pe/participacion/assets/img/og-participacion.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Organization","@id":"https://politon.pe/#org","name":"POLITON — Fortaleciendo la Democracia","url":"https://politon.pe/","logo":"https://politon.pe/participacion/assets/img/icono-512.png"},
+{"@type":"WebApplication","name":"Huecómetro","url":"https://politon.pe/participacion/huecometro/","applicationCategory":"GovernmentApplication","operatingSystem":"Navegador web","inLanguage":"es-PE","isAccessibleForFree":true,"publisher":{"@id":"https://politon.pe/#org"},"description":"Plataforma ciudadana para reportar baches, semáforos malogrados y otros riesgos de la vía pública en Lima y Callao, con mapa de calor por distrito y generador de escritos administrativos.","offers":{"@type":"Offer","price":"0","priceCurrency":"PEN"}}
+]}
+</script>
+<noscript><p style="padding:24px;font-family:system-ui">El Huecómetro necesita JavaScript para mostrar el mapa de calor y el formulario de reportes. Mientras tanto, puedes ver las <a href="../">alertas de participación ciudadana de POLITON</a>.</p></noscript>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --asfalto:#1C2026; --asfalto-2:#262B33; --asfalto-3:#333944;
+  --concreto:#E4E2DC; --concreto-2:#EFEEE9; --pintura:#F7F6F2;
+  --senal:#F5B31A; --cono:#E8541F; --rojo:#FF3B30; --verde:#1F8A62; --azul:#2E7A9E;
+  --tinta:#12151A; --gris:#6E727A;
+  --display:"Archivo Black",Impact,system-ui,sans-serif;
+  --body:"Archivo","Segoe UI",system-ui,-apple-system,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  --pad:20px; --r:4px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--body);background:var(--concreto);color:var(--tinta);line-height:1.5;overflow-x:hidden;font-size:16px}
+img,svg,canvas{display:block;max-width:100%}
+button,input,select,textarea{font:inherit;color:inherit}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--senal);outline-offset:2px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+table{border-collapse:collapse}
+
+.h-xl{font-family:var(--display);font-size:clamp(37px,11vw,72px);line-height:.88;letter-spacing:-.025em;text-transform:uppercase}
+.h-lg{font-family:var(--display);font-size:clamp(25px,7vw,41px);line-height:.94;letter-spacing:-.02em;text-transform:uppercase}
+.h-md{font-family:var(--display);font-size:clamp(18px,4.8vw,25px);line-height:1.05;text-transform:uppercase}
+.eyebrow{font-family:var(--mono);font-size:11px;letter-spacing:.2em;text-transform:uppercase;font-weight:600}
+.mono{font-family:var(--mono)}
+.muted{color:var(--gris)}
+.small{font-size:13.5px;line-height:1.55}
+.tiny{font-size:12px;line-height:1.5}
+
+.chevron{height:13px;background:repeating-linear-gradient(115deg,var(--senal) 0 15px,var(--asfalto) 15px 30px);background-size:66.2px 100%;animation:slide 2.4s linear infinite}
+.chevron--cono{background:repeating-linear-gradient(115deg,var(--cono) 0 15px,var(--asfalto) 15px 30px);background-size:66.2px 100%}
+@keyframes slide{to{background-position:66.2px 0}}
+
+.nav{position:sticky;top:0;z-index:70;background:rgba(28,32,38,.94);backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,255,255,.09);color:var(--pintura)}
+.nav__in{display:flex;align-items:center;gap:10px;padding:9px 14px;max-width:1180px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:8px;text-decoration:none;flex:1;min-width:0}
+.brand__mark{width:26px;height:26px;flex:none}
+.brand__txt{font-family:var(--display);font-size:15.5px;text-transform:uppercase;white-space:nowrap}
+.brand__txt b{color:var(--senal);font-weight:inherit}
+.nav__links{display:none;gap:18px}
+.nav__links a{font-size:13px;text-decoration:none;opacity:.82;font-weight:500}
+.nav__links a:hover{opacity:1;color:var(--senal)}
+.pill{display:none;align-items:center;gap:6px;font-family:var(--mono);font-size:10px;letter-spacing:.09em;text-transform:uppercase;padding:5px 9px;border-radius:20px;background:rgba(255,255,255,.09)}
+.pill i{width:7px;height:7px;border-radius:50%;background:var(--senal);display:block}
+.pill.on i{background:var(--verde)}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;border:0;border-radius:var(--r);cursor:pointer;font-weight:700;font-size:14px;padding:11px 17px;text-decoration:none;transition:transform .12s,filter .15s}
+.btn:active{transform:translateY(1px)}
+.btn--cono{background:var(--cono);color:#fff}
+.btn--cono:hover{filter:brightness(1.09)}
+.btn--senal{background:var(--senal);color:var(--tinta)}
+.btn--ghost{background:transparent;color:inherit;box-shadow:inset 0 0 0 1.5px currentColor}
+.btn--sm{padding:8px 13px;font-size:13px}
+.btn[disabled]{opacity:.45;cursor:not-allowed}
+
+.hero{position:relative;background:var(--asfalto);color:var(--pintura);overflow:hidden}
+.hero__road{position:absolute;inset:0;z-index:0}
+.hero__grain{position:absolute;inset:0;z-index:1;opacity:.5;pointer-events:none;background-image:radial-gradient(rgba(255,255,255,.055) 1px,transparent 1px);background-size:3px 3px}
+.hero__in{position:relative;z-index:2;max-width:1180px;margin:0 auto;padding:42px var(--pad) 32px}
+.hero .eyebrow{color:var(--senal);margin-bottom:14px;display:flex;align-items:center;gap:8px}
+.dot-live{width:8px;height:8px;border-radius:50%;background:var(--cono);box-shadow:0 0 0 0 rgba(232,84,31,.7);animation:ping 1.9s infinite}
+@keyframes ping{70%{box-shadow:0 0 0 11px rgba(232,84,31,0)}100%{box-shadow:0 0 0 0 rgba(232,84,31,0)}}
+.hero h1{max-width:13ch}
+.hero h1 em{font-style:normal;color:var(--senal);position:relative;display:inline-block}
+.hero h1 em::after{content:"";position:absolute;left:-2%;right:-2%;bottom:6%;height:16%;background:var(--cono);z-index:-1;transform:scaleX(0);transform-origin:left;animation:swipe .7s .5s cubic-bezier(.2,.8,.3,1) forwards}
+@keyframes swipe{to{transform:scaleX(1)}}
+.hero__sub{margin-top:17px;max-width:47ch;font-size:16.5px;color:#C9CDD4}
+.hero__cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.hero__stats{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;margin-top:30px;background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.13)}
+.stat{background:var(--asfalto);padding:13px 12px}
+.stat__n{font-family:var(--display);font-size:clamp(22px,6.4vw,31px);line-height:1}
+.stat__l{font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:#8E939C;margin-top:6px}
+.urna{margin-top:22px;border:1px solid rgba(245,179,26,.4);background:rgba(245,179,26,.09);border-radius:var(--r);padding:13px 14px;display:flex;gap:12px;align-items:center}
+.urna svg{width:26px;height:26px;color:var(--senal);flex:none}
+.urna b{display:block;font-size:14.5px}
+.urna p{font-size:12.5px;color:#A7ACB5;margin-top:2px}
+
+.sec{padding:50px var(--pad)}
+.sec__in{max-width:1180px;margin:0 auto}
+.sec--dark{background:var(--asfalto);color:var(--pintura)}
+.sec--light{background:var(--concreto)}
+.sec--pale{background:var(--concreto-2)}
+.plate{display:inline-flex;align-items:center;gap:9px;background:var(--senal);color:var(--tinta);padding:6px 13px 6px 10px;border-radius:2px;font-family:var(--mono);font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;box-shadow:3px 3px 0 var(--tinta)}
+.sec--dark .plate{box-shadow:3px 3px 0 rgba(0,0,0,.5)}
+.sec__head{margin-bottom:24px}
+.sec__head h2{margin:15px 0 10px}
+.sec__head p{max-width:62ch;color:var(--gris)}
+.sec--dark .sec__head p{color:#A7ACB5}
+.rv{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s cubic-bezier(.2,.8,.3,1)}
+.rv.on{opacity:1;transform:none}
+
+/* ---- formulario ---- */
+.card{background:var(--pintura);border:1.5px solid var(--tinta);border-radius:var(--r);box-shadow:5px 5px 0 rgba(18,21,26,.13)}
+.form{overflow:hidden}
+.form__bar{display:flex;background:var(--tinta);color:var(--pintura)}
+.form__tab{flex:1;padding:11px 8px;text-align:center;font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;opacity:.45;border-right:1px solid rgba(255,255,255,.14)}
+.form__tab:last-child{border-right:0}
+.form__tab.on{opacity:1;background:var(--cono)}
+.form__prog{height:4px;background:rgba(18,21,26,.12)}
+.form__prog i{display:block;height:100%;background:var(--cono);width:33.3%;transition:width .45s cubic-bezier(.2,.8,.3,1)}
+.step{padding:22px 18px 24px;display:none}
+.step.on{display:block;animation:fadeIn .35s ease}
+@keyframes fadeIn{from{opacity:0;transform:translateX(14px)}to{opacity:1;transform:none}}
+.field{margin-bottom:17px}
+.field>label{display:block;font-weight:600;font-size:13.5px;margin-bottom:7px}
+.field .hint{font-size:12px;color:var(--gris);margin-top:5px}
+.opt{font-weight:400;color:var(--gris);font-size:12.5px}
+.inp{width:100%;padding:11px 12px;border:1.5px solid rgba(18,21,26,.28);border-radius:var(--r);background:#fff;font-size:15px}
+.inp:focus{border-color:var(--tinta);outline:none;box-shadow:0 0 0 3px rgba(245,179,26,.4)}
+textarea.inp{min-height:86px;resize:vertical}
+.grid2{display:grid;grid-template-columns:1fr;gap:0 14px}
+.tipos{display:grid;grid-template-columns:repeat(2,1fr);gap:9px}
+.tipo{display:flex;flex-direction:column;align-items:flex-start;gap:7px;padding:12px 11px;border:1.5px solid rgba(18,21,26,.24);border-radius:var(--r);background:#fff;cursor:pointer;text-align:left;transition:.15s}
+.tipo:hover{border-color:var(--tinta)}
+.tipo.on{background:var(--tinta);color:var(--pintura);border-color:var(--tinta)}
+.tipo svg{width:24px;height:24px}
+.tipo span{font-size:13px;font-weight:600;line-height:1.25}
+.sev{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.sev button{padding:11px 6px;border:1.5px solid rgba(18,21,26,.24);border-radius:var(--r);background:#fff;cursor:pointer;font-size:12.5px;font-weight:700;text-transform:uppercase}
+.sev button.on{color:#fff;border-color:transparent}
+.sev button[data-v="1"].on{background:var(--azul)}
+.sev button[data-v="2"].on{background:var(--senal);color:var(--tinta)}
+.sev button[data-v="3"].on{background:var(--rojo)}
+.drop{border:2px dashed rgba(18,21,26,.34);border-radius:var(--r);padding:20px 14px;text-align:center;cursor:pointer;background:rgba(18,21,26,.03)}
+.drop:hover{border-color:var(--cono);background:rgba(232,84,31,.06)}
+.drop svg{width:29px;height:29px;margin:0 auto 8px;opacity:.55}
+.thumb{position:relative;margin-top:11px;border:1.5px solid var(--tinta);border-radius:var(--r);overflow:hidden}
+.thumb img{width:100%;height:180px;object-fit:cover}
+.thumb button{position:absolute;top:7px;right:7px;background:var(--tinta);color:#fff;border:0;border-radius:var(--r);padding:5px 9px;font-size:11.5px;cursor:pointer}
+.geo{display:flex;flex-wrap:wrap;gap:9px;align-items:center}
+.geo__out{font-family:var(--mono);font-size:12px;background:var(--tinta);color:var(--senal);padding:7px 10px;border-radius:var(--r)}
+.geo__out.ok{color:var(--verde)}
+.form__nav{display:flex;gap:9px;padding:0 18px 20px}
+.form__nav .btn{flex:1}
+.dup{border-left:4px solid var(--senal);background:rgba(245,179,26,.16);padding:12px 13px;border-radius:var(--r);margin-bottom:16px;font-size:13.5px}
+.review{background:rgba(18,21,26,.05);border-radius:var(--r);padding:14px;margin-bottom:16px}
+.review dl{display:grid;grid-template-columns:auto 1fr;gap:7px 14px;font-size:13.5px}
+.review dt{font-family:var(--mono);font-size:11px;letter-spacing:.09em;text-transform:uppercase;color:var(--gris);padding-top:2px}
+.review dd{font-weight:600}
+.switch{display:flex;align-items:flex-start;gap:9px;font-size:13px;cursor:pointer}
+.switch input{width:17px;height:17px;accent-color:var(--cono);flex:none;margin-top:2px}
+
+.stamp{position:fixed;inset:0;z-index:200;display:none;place-items:center;background:rgba(18,21,26,.72);padding:24px}
+.stamp.on{display:grid}
+.stamp__box{background:var(--pintura);border:1.5px solid var(--tinta);padding:32px 24px 24px;max-width:380px;width:100%;text-align:center}
+.stamp__seal{border:5px double var(--verde);color:var(--verde);padding:11px 18px;display:inline-block;transform:rotate(-8deg);font-family:var(--display);font-size:25px;text-transform:uppercase;animation:stamped .5s cubic-bezier(.2,1.3,.4,1) both}
+@keyframes stamped{0%{transform:rotate(-16deg) scale(2.7);opacity:0}62%{transform:rotate(-8deg) scale(.93);opacity:1}100%{transform:rotate(-8deg) scale(1);opacity:1}}
+.stamp__code{font-family:var(--mono);font-size:15px;font-weight:600;margin:16px 0 4px;letter-spacing:.06em}
+
+/* ---- ranking de apoyos ---- */
+.rankbar{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.chip{padding:8px 13px;border-radius:20px;border:1.5px solid rgba(18,21,26,.26);background:transparent;cursor:pointer;font-size:13px;font-weight:600}
+.chip.on{background:var(--tinta);color:var(--pintura);border-color:var(--tinta)}
+.rank{display:grid;grid-template-columns:1fr;gap:12px}
+.rcard{display:grid;grid-template-columns:44px 1fr;gap:0;background:var(--pintura);border:1.5px solid var(--tinta);border-radius:var(--r);overflow:hidden;box-shadow:4px 4px 0 rgba(18,21,26,.12)}
+.rcard__n{background:var(--tinta);color:var(--senal);font-family:var(--display);font-size:17px;display:flex;align-items:flex-start;justify-content:center;padding-top:13px}
+.rcard--top1 .rcard__n{background:var(--cono);color:#fff}
+.rcard__b{padding:13px 14px;min-width:0}
+.rcard__t{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:5px}
+.rcard__t b{font-size:15px}
+.sevchip{font-family:var(--mono);font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;padding:3px 7px;border-radius:2px;color:#fff}
+.rcard__m{font-size:12.5px;color:var(--gris);line-height:1.5}
+.rcard__m b{color:var(--tinta)}
+.rcard__img{width:100%;height:132px;object-fit:cover;border-radius:var(--r);margin:9px 0 4px;border:1px solid rgba(18,21,26,.2)}
+.rcard__f{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin-top:11px}
+.like{display:inline-flex;align-items:center;gap:8px;border:1.5px solid var(--tinta);background:var(--pintura);border-radius:20px;padding:7px 14px 7px 11px;cursor:pointer;font-weight:700;font-size:13.5px;transition:.15s}
+.like svg{width:16px;height:16px;transition:transform .25s cubic-bezier(.2,1.6,.4,1)}
+.like:hover{background:var(--senal)}
+.like.on{background:var(--cono);border-color:var(--cono);color:#fff}
+.like.on svg{transform:translateY(-2px) scale(1.15)}
+.like.pop{animation:pop .4s cubic-bezier(.2,1.5,.4,1)}
+@keyframes pop{0%{transform:scale(1)}45%{transform:scale(1.13)}100%{transform:scale(1)}}
+.maplink{font-size:12.5px;font-weight:600;text-decoration:none;color:var(--cono);display:inline-flex;align-items:center;gap:5px}
+.maplink:hover{text-decoration:underline}
+
+/* ---- dashboard ---- */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.filters select{padding:9px 11px;border-radius:var(--r);border:1.5px solid rgba(255,255,255,.24);background:var(--asfalto-2);color:var(--pintura);font-size:13.5px;flex:1;min-width:132px}
+.kpis{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.14);margin-bottom:20px}
+.kpi{background:var(--asfalto);padding:14px 13px}
+.kpi__n{font-family:var(--display);font-size:clamp(22px,6.2vw,30px);line-height:1}
+.kpi__l{font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:#8E939C;margin-top:6px}
+.kpi--rojo .kpi__n{color:var(--cono)}
+.kpi--senal .kpi__n{color:var(--senal)}
+.panel{background:var(--asfalto-2);border:1px solid rgba(255,255,255,.13);border-radius:var(--r);padding:16px 15px;margin-bottom:16px}
+.panel__h{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-bottom:14px}
+.panel__h h3{font-family:var(--display);font-size:14.5px;text-transform:uppercase}
+.panel__h span{font-family:var(--mono);font-size:10.5px;color:#8E939C;letter-spacing:.09em;text-transform:uppercase}
+.mapwrap{position:relative;border:1px solid rgba(255,255,255,.16);border-radius:var(--r);overflow:hidden;background:#14171C}
+#mapa-canvas{width:100%;aspect-ratio:9/10;display:block;touch-action:pan-y}
+.map__legend{display:flex;align-items:center;gap:9px;padding:9px 11px;background:rgba(0,0,0,.45);font-family:var(--mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:#A7ACB5}
+.map__ramp{flex:1;height:7px;border-radius:3px;background:linear-gradient(90deg,#1D3F52,#2E7A9E,#F5B31A,#E8541F,#FF3B30)}
+.map__pop{position:absolute;left:10px;right:10px;bottom:44px;z-index:5;background:var(--pintura);color:var(--tinta);border-radius:var(--r);padding:12px 13px;display:none;box-shadow:0 8px 26px rgba(0,0,0,.5)}
+.map__pop.on{display:block;animation:fadeIn .22s ease}
+.map__pop .x{position:absolute;top:6px;right:9px;border:0;background:none;font-size:19px;cursor:pointer;color:var(--gris)}
+.bars{display:flex;flex-direction:column;gap:9px}
+.bar{display:grid;grid-template-columns:96px 1fr auto;gap:9px;align-items:center;font-size:12.5px;cursor:pointer}
+.bar__n{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#C9CDD4}
+.bar__track{background:rgba(255,255,255,.09);height:15px;border-radius:2px;overflow:hidden}
+.bar__t{height:100%;background:var(--cono);width:0;transition:width .9s cubic-bezier(.2,.8,.3,1)}
+.bar__v{font-family:var(--mono);font-size:11.5px;color:#8E939C;min-width:26px;text-align:right}
+.toolbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:6px}
+
+/* ---- informe por distrito ---- */
+.aut{background:var(--tinta);color:var(--pintura);border-radius:var(--r);padding:17px 16px;margin-bottom:20px}
+.aut__top{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-start;justify-content:space-between}
+.aut h3{font-family:var(--display);font-size:22px;text-transform:uppercase;line-height:1.05;margin:8px 0 3px}
+.aut .rol{font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--senal)}
+.aut p{font-size:13.5px;color:#C9CDD4;margin-top:8px}
+.badge{display:inline-block;font-family:var(--mono);font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;padding:3px 8px;border-radius:2px;margin-top:8px}
+.badge--ok{background:var(--verde);color:#fff}
+.badge--wa{background:var(--senal);color:var(--tinta)}
+.badge--no{background:var(--asfalto-3);color:#C9CDD4}
+.aut__stats{display:flex;gap:18px;flex-wrap:wrap;margin-top:14px;padding-top:14px;border-top:1px solid rgba(255,255,255,.14)}
+.aut__stat b{display:block;font-family:var(--display);font-size:21px;line-height:1}
+.aut__stat span{font-family:var(--mono);font-size:9.5px;letter-spacing:.11em;text-transform:uppercase;color:#8E939C}
+.editor{display:none;margin-top:14px;padding-top:14px;border-top:1px solid rgba(255,255,255,.14)}
+.editor.on{display:block}
+.editor .inp{background:var(--asfalto-3);border-color:rgba(255,255,255,.2);color:var(--pintura)}
+.editor label{color:#C9CDD4;font-size:13px}
+.tblwrap{overflow-x:auto;border:1.5px solid var(--tinta);border-radius:var(--r);background:var(--pintura)}
+.tbl{width:100%;font-size:13.5px;min-width:660px}
+.tbl th{text-align:left;background:var(--tinta);color:var(--pintura);font-family:var(--mono);font-size:9.5px;letter-spacing:.11em;text-transform:uppercase;padding:10px 11px;cursor:pointer;white-space:nowrap;font-weight:600}
+.tbl th:hover{background:var(--asfalto-3)}
+.tbl th.sorted::after{content:" ▾";color:var(--senal)}
+.tbl th.asc::after{content:" ▴";color:var(--senal)}
+.tbl td{padding:10px 11px;border-top:1px solid rgba(18,21,26,.12);vertical-align:middle}
+.tbl tbody tr{cursor:pointer}
+.tbl tbody tr:hover{background:rgba(245,179,26,.18)}
+.tbl .num{font-family:var(--mono);text-align:right}
+.tbl .crit{color:var(--cono);font-weight:700}
+.mini{height:6px;background:rgba(18,21,26,.12);border-radius:3px;overflow:hidden;min-width:54px}
+.mini i{display:block;height:100%;background:var(--cono)}
+.ficha{display:none;margin-top:18px;background:var(--pintura);border:1.5px solid var(--tinta);border-radius:var(--r);padding:18px 16px;box-shadow:5px 5px 0 rgba(18,21,26,.13)}
+.ficha.on{display:block;animation:fadeIn .3s ease}
+.ficha h3{font-family:var(--display);font-size:23px;text-transform:uppercase;line-height:1;margin-bottom:4px}
+.ficha__g{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:rgba(18,21,26,.15);border:1px solid rgba(18,21,26,.15);margin:15px 0}
+.ficha__c{background:var(--pintura);padding:12px}
+.ficha__c b{display:block;font-family:var(--display);font-size:21px;line-height:1}
+.ficha__c span{font-family:var(--mono);font-size:9.5px;letter-spacing:.11em;text-transform:uppercase;color:var(--gris)}
+
+/* ---- reclamar ---- */
+.wizard{display:grid;grid-template-columns:1fr;gap:9px;margin-bottom:20px}
+.wq{background:var(--pintura);border:1.5px solid var(--tinta);border-radius:var(--r);padding:13px 14px;text-align:left;cursor:pointer;display:flex;gap:12px;align-items:center;transition:.15s}
+.wq:hover{background:var(--senal)}
+.wq.on{background:var(--tinta);color:var(--pintura)}
+.wq svg{width:22px;height:22px;flex:none}
+.wq b{display:block;font-size:14.5px}
+.wq small{font-size:12.5px;opacity:.72;display:block;margin-top:2px}
+.answer{display:none}
+.answer.on{display:block;animation:fadeIn .3s ease}
+.resp{background:var(--tinta);color:var(--pintura);border-radius:var(--r);padding:18px 16px;margin-bottom:16px}
+.resp .eyebrow{color:var(--senal)}
+.resp h4{font-family:var(--display);font-size:20px;margin:9px 0 8px;text-transform:uppercase;line-height:1.05}
+.resp p{color:#C9CDD4;font-size:14px}
+.resp ul{margin:11px 0 0 17px;color:#C9CDD4;font-size:13.5px}
+.resp li{margin-bottom:5px}
+.ruta{list-style:none;counter-reset:paso}
+.ruta li{position:relative;padding:0 0 22px 46px;counter-increment:paso}
+.ruta li::before{content:counter(paso,decimal-leading-zero);position:absolute;left:0;top:0;width:32px;height:32px;border-radius:50%;background:var(--tinta);color:var(--senal);display:grid;place-items:center;font-family:var(--mono);font-size:12px;font-weight:600}
+.ruta li::after{content:"";position:absolute;left:15.5px;top:34px;bottom:0;width:1.5px;background:rgba(18,21,26,.2)}
+.ruta li:last-child{padding-bottom:0}
+.ruta li:last-child::after{display:none}
+.ruta b{display:block;font-size:15.5px;margin-bottom:4px}
+.ruta p{font-size:13.5px;color:#4A4E56}
+.tag{display:inline-block;background:var(--tinta);color:var(--senal);font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;padding:3px 8px;border-radius:2px;margin-top:7px}
+.tag--verde{background:var(--verde);color:#fff}
+.tag--cono{background:var(--cono);color:#fff}
+.escrito{background:var(--tinta);color:var(--pintura);border-radius:var(--r);padding:16px;margin-top:22px}
+.escrito textarea{width:100%;min-height:300px;background:#fff;color:var(--tinta);border:0;border-radius:var(--r);padding:14px;font-family:var(--mono);font-size:12.5px;line-height:1.62;resize:vertical}
+.escrito .inp{background:var(--asfalto-3);border-color:rgba(255,255,255,.2);color:var(--pintura)}
+.escrito label{color:#C9CDD4}
+.aviso{border-left:4px solid var(--cono);background:rgba(232,84,31,.1);padding:13px 14px;border-radius:var(--r);font-size:13px;margin-top:16px}
+
+/* ---- enlaces ---- */
+.links{display:grid;grid-template-columns:1fr;gap:10px}
+.link{display:flex;gap:13px;align-items:flex-start;background:var(--pintura);border:1.5px solid var(--tinta);border-radius:var(--r);padding:14px 15px;text-decoration:none;transition:.15s;box-shadow:3px 3px 0 rgba(18,21,26,.13)}
+.link:hover{transform:translate(-2px,-2px);box-shadow:5px 5px 0 var(--cono)}
+.link__k{font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--cono);font-weight:600}
+.link b{display:block;font-size:15px;margin:3px 0}
+.link p{font-size:13px;color:var(--gris);line-height:1.45}
+.link__arrow{margin-left:auto;font-size:18px;color:var(--cono);flex:none}
+.link--video{background:var(--tinta);color:var(--pintura)}
+.link--video p{color:#A7ACB5}
+
+details{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.14);border-radius:var(--r);padding:12px 14px;margin-top:14px}
+summary{cursor:pointer;font-weight:600;font-size:13.5px;color:var(--pintura)}
+details pre{background:#0E1116;color:#C9CDD4;padding:12px;border-radius:var(--r);overflow-x:auto;font-family:var(--mono);font-size:11.5px;line-height:1.55;margin-top:11px;white-space:pre}
+
+footer{background:var(--tinta);color:#8E939C;padding:32px var(--pad) 44px;font-size:12.5px}
+footer .sec__in{display:grid;gap:14px}
+footer b{color:var(--pintura)}
+footer a{color:var(--senal)}
+.toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,80px);background:var(--tinta);color:var(--pintura);padding:12px 18px;border-radius:var(--r);font-size:13.5px;z-index:300;opacity:0;transition:.3s;box-shadow:0 8px 26px rgba(0,0,0,.4);max-width:90vw}
+.toast.on{transform:translate(-50%,0);opacity:1}
+
+@media(min-width:720px){
+  :root{--pad:32px}
+  .nav__links,.pill{display:flex}
+  .sec{padding:74px var(--pad)}
+  .grid2{grid-template-columns:1fr 1fr}
+  .tipos{grid-template-columns:repeat(4,1fr)}
+  .kpis,.hero__stats{grid-template-columns:repeat(4,1fr)}
+  .links,.wizard,.rank{grid-template-columns:1fr 1fr}
+  .ficha__g{grid-template-columns:repeat(4,1fr)}
+  .dash{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;align-items:start}
+  #mapa-canvas{aspect-ratio:1/1}
+  .hero__in{padding:74px var(--pad) 58px}
+}
+@media(min-width:1000px){.dash{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr)}.rank{grid-template-columns:repeat(3,1fr)}}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
+  html{scroll-behavior:auto}.rv{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-bache" viewBox="0 0 24 24"><path d="M4 13c1-4 4-6 8-6s7 2 8 5-2 6-7 6-10-1-9-5z" fill="currentColor" opacity=".22"/><path d="M5.5 13.5c.7-3.2 3.4-5 6.6-5 3.3 0 6 1.7 6.4 4.2.4 2.6-2 4.3-6 4.3-3.8 0-7.7-.8-7-3.5z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M3 20h18" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" opacity=".45"/></symbol>
+<symbol id="i-semaforo" viewBox="0 0 24 24"><rect x="7.5" y="2.5" width="9" height="15" rx="2.4" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="6.4" r="1.5" fill="currentColor"/><circle cx="12" cy="10" r="1.5" fill="currentColor" opacity=".45"/><circle cx="12" cy="13.6" r="1.5" fill="currentColor" opacity=".45"/><path d="M12 17.5V22M8.5 22h7" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+<symbol id="i-vereda" viewBox="0 0 24 24"><path d="M3 8h18M3 16h18M9 8v8M15 8v8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M3 4.5h18M3 19.5h18" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" opacity=".4"/></symbol>
+<symbol id="i-luz" viewBox="0 0 24 24"><path d="M6 21V6a3 3 0 0 1 3-3h6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" fill="none"/><path d="M15 3h3.5l-1.6 4.5h-3.8z" fill="currentColor"/><path d="M14 10.5l1 2M17.5 10.5l-.6 2M20.5 9l-1.8 1.4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity=".55"/></symbol>
+<symbol id="i-senal" viewBox="0 0 24 24"><path d="M12 3l9 16H3z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M12 9v4.6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><circle cx="12" cy="16.3" r="1.05" fill="currentColor"/></symbol>
+<symbol id="i-buzon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.4" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M6 9.6h12M6 14.4h12M12 3.6v16.8" stroke="currentColor" stroke-width="1.4" opacity=".6"/></symbol>
+<symbol id="i-agua" viewBox="0 0 24 24"><path d="M12 3s6 6.6 6 10.4A6 6 0 0 1 6 13.4C6 9.6 12 3 12 3z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+<symbol id="i-otro" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.4" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M9.6 9.6a2.5 2.5 0 1 1 3.3 2.4c-.6.2-.9.7-.9 1.3v.4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" fill="none"/><circle cx="12" cy="16.4" r="1.05" fill="currentColor"/></symbol>
+<symbol id="i-camara" viewBox="0 0 24 24"><path d="M3 8.5A2.5 2.5 0 0 1 5.5 6h1.8l1.3-2h6.8l1.3 2h1.8A2.5 2.5 0 0 1 21 8.5v9A2.5 2.5 0 0 1 18.5 20h-13A2.5 2.5 0 0 1 3 17.5z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><circle cx="12" cy="13" r="3.6" fill="none" stroke="currentColor" stroke-width="1.7"/></symbol>
+<symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 22s7-6.4 7-12a7 7 0 1 0-14 0c0 5.6 7 12 7 12z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.6" fill="currentColor"/></symbol>
+<symbol id="i-apoyo" viewBox="0 0 24 24"><path d="M12 3.5l7 7.5h-4v9H9v-9H5z" fill="currentColor"/></symbol>
+<symbol id="i-urna" viewBox="0 0 24 24"><path d="M3.5 10.5h17V21h-17z" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M8 10.5V4.5h8v6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9.5 13.5h5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+<symbol id="i-alcalde" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.7" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M4.5 20.5c.6-4.1 3.7-6.3 7.5-6.3s6.9 2.2 7.5 6.3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+<symbol id="i-marca" viewBox="0 0 32 32"><rect width="32" height="32" rx="3" fill="#1C2026"/><path d="M3 21c2-7 7.5-10.5 13.5-10.5S28 13.5 28.6 18" stroke="#F5B31A" stroke-width="2.6" fill="none" stroke-linecap="round"/><ellipse cx="16" cy="21.5" rx="7.5" ry="4" fill="#E8541F"/><path d="M2 27h28" stroke="#F7F6F2" stroke-width="2" stroke-dasharray="5 4" stroke-linecap="round"/></symbol>
+</defs></svg>
+
+<header class="nav">
+  <div class="nav__in">
+    <a class="brand" href="#inicio"><svg class="brand__mark"><use href="#i-marca"/></svg><span class="brand__txt">Huec<b>ó</b>metro</span></a>
+    <nav class="nav__links">
+      <a href="#reportar">Reportar</a><a href="#ranking">Más votados</a><a href="#mapa">Mapa</a><a href="#informe">Informe</a><a href="#reclamar">Reclamar</a><a href="../" style="color:var(--senal)">← Alertas</a>
+    </nav>
+    <span class="pill" id="pill"><i></i><span id="pillTxt">Local</span></span>
+    <a class="btn btn--cono btn--sm" href="#reportar">Reportar</a>
+  </div>
+</header>
+
+<main>
+
+<section class="hero" id="inicio">
+  <canvas class="hero__road" id="road"></canvas>
+  <div class="hero__grain"></div>
+  <div class="hero__in">
+    <p class="eyebrow"><span class="dot-live"></span> Observatorio ciudadano de la vía pública</p>
+    <h1 class="h-xl">El hueco que <em>nadie</em> arregla, ahora tiene expediente.</h1>
+    <p class="hero__sub">Reporta el bache, el semáforo apagado o la vereda rota. Los vecinos apoyan los casos más graves, el mapa de calor muestra dónde se concentra el abandono, y cada distrito aparece con su alcalde responsable y su informe.</p>
+    <div class="hero__cta">
+      <a class="btn btn--cono" href="#reportar">Reportar un punto</a>
+      <a class="btn btn--ghost" href="#ranking">Ver los más votados</a>
+    </div>
+    <div class="hero__stats">
+      <div class="stat"><div class="stat__n" id="s-total">0</div><div class="stat__l">Reportes</div></div>
+      <div class="stat"><div class="stat__n" id="s-apoyos">0</div><div class="stat__l">Apoyos</div></div>
+      <div class="stat"><div class="stat__n" id="s-dist">0</div><div class="stat__l">Distritos</div></div>
+      <div class="stat"><div class="stat__n" id="s-crit">0</div><div class="stat__l">Críticos</div></div>
+    </div>
+    <div class="urna">
+      <svg><use href="#i-urna"/></svg>
+      <div><b id="urnaT">Cambio de gestión municipal: 1 de enero de 2027</b><p id="urnaP">Las autoridades elegidas el 4 de octubre de 2026 asumen el 1 de enero. Lo que quede documentado antes es la línea de base con la que se les podrá medir.</p></div>
+    </div>
+  </div>
+</section>
+<div class="chevron"></div>
+
+<!-- ===== REPORTAR ===== -->
+<section class="sec sec--light" id="reportar">
+  <div class="sec__in">
+    <div class="sec__head rv">
+      <span class="plate"><svg width="14" height="14"><use href="#i-camara"/></svg> Paso 1 · Documentar</span>
+      <h2 class="h-lg">Reporta lo que ves en tu calle</h2>
+      <p>Tres pasos, menos de un minuto. La foto ayuda mucho, pero no es obligatoria: si no puedes tomarla, describe el punto y pega el enlace de ubicación.</p>
+    </div>
+
+    <div class="card form rv" id="form">
+      <div class="form__bar">
+        <div class="form__tab on" data-tab="1">01 · Qué pasó</div>
+        <div class="form__tab" data-tab="2">02 · Dónde</div>
+        <div class="form__tab" data-tab="3">03 · Enviar</div>
+      </div>
+      <div class="form__prog"><i id="prog"></i></div>
+
+      <div class="step on" data-step="1">
+        <div class="field"><label>¿Qué tipo de problema es?</label><div class="tipos" id="tipos"></div></div>
+        <div class="field">
+          <label>¿Qué tan grave es?</label>
+          <div class="sev" id="sev">
+            <button type="button" data-v="1">Leve</button>
+            <button type="button" data-v="2" class="on">Moderado</button>
+            <button type="button" data-v="3">Crítico</button>
+          </div>
+          <p class="hint" id="sevHint">Moderado: obliga a maniobrar, daña llantas o suspensión.</p>
+        </div>
+        <div class="field">
+          <label>Foto del punto <span class="opt">— opcional</span></label>
+          <div class="drop" id="drop" role="button" tabindex="0">
+            <svg><use href="#i-camara"/></svg>
+            <div style="font-weight:600;font-size:14px">Tomar foto o subir imagen</div>
+            <div class="hint" style="margin-top:4px">Puedes continuar sin foto. Si la subes, se reduce a 900 px. Evita que salgan placas o rostros.</div>
+          </div>
+          <input type="file" id="foto" accept="image/*" capture="environment" class="sr">
+          <div id="thumbBox"></div>
+        </div>
+      </div>
+
+      <div class="step" data-step="2">
+        <div class="field">
+          <label>Ubicación</label>
+          <div class="geo">
+            <button type="button" class="btn btn--senal btn--sm" id="btnGeo"><svg width="15" height="15"><use href="#i-pin"/></svg> Usar mi ubicación</button>
+            <span class="geo__out" id="geoOut">sin coordenadas</span>
+          </div>
+        </div>
+        <div class="field">
+          <label for="gmap">Enlace de ubicación <span class="opt">— pega el link de Google Maps o Waze</span></label>
+          <input class="inp" id="gmap" placeholder="https://www.google.com/maps/... o -12.046, -77.042">
+          <p class="hint" id="gmapHint">También sirve pegar las coordenadas directamente, separadas por coma.</p>
+        </div>
+        <div class="grid2">
+          <div class="field"><label for="distrito">Distrito</label><select class="inp" id="distrito"></select></div>
+          <div class="field"><label for="via">Tipo de vía</label>
+            <select class="inp" id="via">
+              <option value="local">Calle o jirón local</option>
+              <option value="metro">Avenida principal / vía metropolitana</option>
+              <option value="conces">Vía con peaje (concesionada)</option>
+              <option value="nacional">Carretera nacional</option>
+              <option value="nose">No estoy seguro</option>
+            </select>
+          </div>
+        </div>
+        <div class="field"><label for="dir">Dirección o referencia</label><input class="inp" id="dir" placeholder="Av. Próceres de la Independencia cdra. 18, frente al mercado"></div>
+        <div class="field"><label for="desc">¿Qué está pasando? <span class="opt">— opcional</span></label><textarea class="inp" id="desc" placeholder="Hueco de ~1 m en el carril derecho. Lleva 4 meses. Ya se accidentaron dos motos."></textarea></div>
+      </div>
+
+      <div class="step" data-step="3">
+        <div id="dupBox"></div>
+        <div class="review" id="review"></div>
+        <div class="field">
+          <label class="switch"><input type="checkbox" id="acepta">
+          <span>Entiendo que este reporte está hecho para ser <b>público</b>: cuando se conecte la base de datos compartida, cualquiera podrá verlo y apoyarlo. No incluyo datos personales ni placas.</span></label>
+        </div>
+      </div>
+
+      <div class="form__nav">
+        <button class="btn btn--ghost" id="btnPrev" style="color:var(--tinta);display:none">Atrás</button>
+        <button class="btn btn--cono" id="btnNext">Continuar</button>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="chevron chevron--cono"></div>
+
+<!-- ===== RANKING ===== -->
+<section class="sec sec--pale" id="ranking">
+  <div class="sec__in">
+    <div class="sec__head rv">
+      <span class="plate"><svg width="14" height="14"><use href="#i-apoyo"/></svg> Paso 2 · Apoyar</span>
+      <h2 class="h-lg">Los problemas más grandes de la ciudad</h2>
+      <p>Un apoyo es un vecino que dice “a mí también me afecta”. Los puntos más apoyados suben al tope de la lista y encabezan el informe que se le presenta a cada municipio. Un apoyo por persona y por punto.</p>
+    </div>
+    <div class="rankbar rv" id="rankbar">
+      <button class="chip on" data-f="apoyos">Más apoyados</button>
+      <button class="chip" data-f="criticos">Solo críticos</button>
+      <button class="chip" data-f="viejos">Más antiguos sin atender</button>
+      <button class="chip" data-f="nuevos">Recién reportados</button>
+    </div>
+    <div class="rank rv" id="rankList"></div>
+    <div class="toolbar rv" style="margin-top:18px"><button class="btn btn--ghost btn--sm" id="btnMas" style="color:var(--tinta)">Ver más puntos</button></div>
+  </div>
+</section>
+<div class="chevron"></div>
+
+<!-- ===== MAPA ===== -->
+<section class="sec sec--dark" id="mapa">
+  <div class="sec__in">
+    <div class="sec__head rv">
+      <span class="plate"><svg width="14" height="14"><use href="#i-pin"/></svg> Paso 3 · Ver el patrón</span>
+      <h2 class="h-lg">Mapa de calor y tablero</h2>
+      <p>Un hueco suelto es una queja. Cien huecos georreferenciados son un argumento.</p>
+    </div>
+
+    <div class="filters rv">
+      <select id="fTipo"><option value="">Todos los tipos</option></select>
+      <select id="fDist"><option value="">Todos los distritos</option></select>
+      <select id="fSev"><option value="">Toda gravedad</option><option value="3">Solo críticos</option><option value="2">Moderado o más</option></select>
+      <select id="fDias"><option value="0">Todo el periodo</option><option value="30">Últimos 30 días</option><option value="90">Últimos 90 días</option></select>
+    </div>
+
+    <div class="kpis rv">
+      <div class="kpi"><div class="kpi__n" id="k1">0</div><div class="kpi__l">Reportes visibles</div></div>
+      <div class="kpi kpi--rojo"><div class="kpi__n" id="k2">0</div><div class="kpi__l">Puntos críticos</div></div>
+      <div class="kpi kpi--senal"><div class="kpi__n" id="k3">0</div><div class="kpi__l">Días hábiles sin atender</div></div>
+      <div class="kpi"><div class="kpi__n" id="k4" style="font-size:clamp(14px,3.6vw,18px)">—</div><div class="kpi__l">Distrito más golpeado</div></div>
+    </div>
+
+    <div class="dash">
+      <div>
+        <div class="panel rv">
+          <div class="panel__h"><h3>Concentración geográfica</h3><span id="mapMeta">Lima y Callao</span></div>
+          <div class="mapwrap">
+            <canvas id="mapa-canvas"></canvas>
+            <div class="map__pop" id="mapPop"><button class="x" id="popX" aria-label="Cerrar">×</button><div id="popBody"></div></div>
+            <div class="map__legend"><span>Menos</span><i class="map__ramp"></i><span>Más</span></div>
+          </div>
+          <p class="tiny" style="color:#8E939C;margin-top:9px">Mapa esquemático georreferenciado con coordenadas reales. Toca un punto para ver el reporte y apoyarlo.</p>
+        </div>
+        <div class="panel rv">
+          <div class="panel__h"><h3>Reportes por semana</h3><span>Últimas 12 semanas</span></div>
+          <svg id="spark" viewBox="0 0 320 96" preserveAspectRatio="none" style="width:100%;height:96px"></svg>
+        </div>
+      </div>
+      <div>
+        <div class="panel rv"><div class="panel__h"><h3>Ranking por distrito</h3><span>Top 12</span></div><div class="bars" id="barsDist"></div></div>
+        <div class="panel rv"><div class="panel__h"><h3>Por tipo de incidencia</h3><span>Distribución</span></div><div class="bars" id="barsTipo"></div></div>
+        <div class="panel rv"><div class="panel__h"><h3>Distritos con más apoyos</h3><span>Presión ciudadana</span></div><div class="bars" id="barsApoyo"></div></div>
+      </div>
+    </div>
+
+    <div class="toolbar rv">
+      <label class="switch" style="color:#C9CDD4;align-items:center"><input type="checkbox" id="chkDemo" checked> Incluir datos de demostración</label>
+      <button class="btn btn--ghost btn--sm" id="btnCsv" style="color:var(--pintura)">Descargar CSV</button>
+      <button class="btn btn--ghost btn--sm" id="btnJson" style="color:var(--pintura)">Descargar JSON</button>
+    </div>
+    <p class="tiny" style="color:#8E939C;margin-top:11px" id="demoNote"></p>
+
+    <details class="rv">
+      <summary>Conectar Firebase (para cuando pases tus credenciales)</summary>
+      <p class="tiny" style="color:#A7ACB5;margin-top:10px">Abre el archivo HTML, busca <b>FIREBASE_CONFIG</b> al inicio del &lt;script&gt; y pega ahí el objeto de configuración de tu proyecto. Al recargar, la plataforma pasa sola a Firestore, con sincronización en vivo entre todos los dispositivos. Colecciones: <b>reportes</b> (un documento por punto, el ID es el código HM-…) y <b>config/autoridades</b> (registro de alcaldes). Reglas mínimas sugeridas:</p>
+      <pre>rules_version = '2';
+service cloud.firestore {
+  match /databases/{db}/documents {
+    match /reportes/{id} {
+      allow read: if true;
+      allow create: if request.resource.data.keys().hasAll(['tipo','sev','dist','lat','lng','ts']);
+      // solo permite variar el contador de apoyos
+      allow update: if request.resource.data.diff(resource.data)
+                       .affectedKeys().hasOnly(['apoyos']);
+      allow delete: if false;
+    }
+    match /config/{doc} {
+      allow read: if true;
+      allow write: if false; // ábrelo solo desde tu panel autenticado
+    }
+  }
+}</pre>
+      <p class="tiny" style="color:#A7ACB5;margin-top:10px">Nota: las fotos se guardan como miniatura en base64 dentro del documento. Si vas a manejar volumen alto, mueve las imágenes a Firebase Storage y guarda solo la URL.</p>
+    </details>
+  </div>
+</section>
+<div class="chevron chevron--cono"></div>
+
+<!-- ===== INFORME POR DISTRITO ===== -->
+<section class="sec sec--light" id="informe">
+  <div class="sec__in">
+    <div class="sec__head rv">
+      <span class="plate"><svg width="14" height="14"><use href="#i-alcalde"/></svg> Paso 4 · Poner nombre</span>
+      <h2 class="h-lg">Informe por distrito y autoridad responsable</h2>
+      <p>Cada punto de la ciudad tiene un responsable con nombre y apellido. Elige un distrito para ver su ficha, su alcalde y el detalle de sus reportes.</p>
+    </div>
+
+    <div class="aut rv" id="autCard"></div>
+
+    <div class="tblwrap rv">
+      <table class="tbl">
+        <thead><tr>
+          <th data-s="dist">Distrito</th>
+          <th data-s="n" class="sorted">Reportes</th>
+          <th data-s="crit">Críticos</th>
+          <th data-s="ap">Apoyos</th>
+          <th data-s="dias">Días prom.</th>
+          <th data-s="tipo">Tipo dominante</th>
+          <th data-s="alc">Alcalde</th>
+        </tr></thead>
+        <tbody id="tblBody"></tbody>
+      </table>
+    </div>
+    <p class="tiny muted rv" style="margin-top:9px">Toca cualquier fila para abrir la ficha del distrito. Las columnas se ordenan al tocar el encabezado.</p>
+
+    <div class="ficha" id="ficha"></div>
+
+    <div class="toolbar rv" style="margin-top:20px">
+      <button class="btn btn--cono btn--sm" id="btnInf">Descargar informe (.md)</button>
+      <button class="btn btn--ghost btn--sm" id="btnInfCsv" style="color:var(--tinta)">Descargar tabla (CSV)</button>
+      <button class="btn btn--ghost btn--sm" id="btnAutExp" style="color:var(--tinta)">Exportar autoridades (JSON)</button>
+      <button class="btn btn--ghost btn--sm" id="btnAutImp" style="color:var(--tinta)">Importar autoridades</button>
+      <input type="file" id="autFile" accept="application/json,.json" class="sr">
+    </div>
+  </div>
+</section>
+<div class="chevron"></div>
+
+<!-- ===== RECLAMAR ===== -->
+<section class="sec sec--pale" id="reclamar">
+  <div class="sec__in">
+    <div class="sec__head rv">
+      <span class="plate"><svg width="14" height="14"><use href="#i-senal"/></svg> Paso 5 · Exigir</span>
+      <h2 class="h-lg">Cómo reclamar en el Perú</h2>
+      <p>El error más común es tocar la puerta equivocada: reclamarle al distrito por una avenida que es de Lima Metropolitana. El expediente muere ahí. Empieza por identificar quién responde.</p>
+    </div>
+
+    <h3 class="h-md rv" style="margin-bottom:14px">¿Dónde está el problema?</h3>
+    <div class="wizard rv" id="wizard"></div>
+    <div class="answer" id="answer"><div class="resp" id="respBox"></div></div>
+
+    <h3 class="h-md rv" style="margin:32px 0 18px">La ruta, paso a paso</h3>
+    <ol class="ruta rv">
+      <li><b>Documenta antes de escribir</b><p>Foto con fecha y hora, coordenadas, referencia exacta y, si puedes, medidas del hueco. Si hubo daño a tu vehículo: boleta del taller y denuncia policial. Sin prueba, la entidad archiva por “falta de verificación”.</p><span class="tag">Tu reporte del Huecómetro sirve como anexo</span></li>
+      <li><b>Presenta una solicitud, no un “reclamo”</b><p>Para pedir que reparen algo, lo que corresponde es una <b>petición administrativa</b> por mesa de partes de la entidad competente. Se apoya en el derecho de petición del artículo 2, inciso 20 de la Constitución y en la Ley 27444. Exige tu <b>cargo con número de expediente</b>: sin ese número no existes en el sistema.</p><span class="tag tag--verde">Gratuito · no necesitas abogado</span></li>
+      <li><b>Cuenta el plazo: 30 días hábiles</b><p>En procedimientos de evaluación previa la entidad tiene hasta 30 días hábiles para responderte por escrito. Anota la fecha del cargo y cuenta solo días laborables.</p></li>
+      <li><b>Si te atendieron mal, usa el Libro de Reclamaciones digital</b><p>Es para la <b>calidad de la atención</b> (demora, maltrato, información incompleta), no para pedir la obra. Se registra en reclamos.servicios.gob.pe, tienes 30 días calendario desde el hecho y la entidad responde en un máximo de 30 días hábiles. Creado por el D.S. 007-2020-PCM.</p></li>
+      <li><b>Si vencen los 30 días y no responden: queja por defecto de tramitación</b><p>Se presenta ante el <b>superior jerárquico</b> del funcionario que debía resolver, citando el deber infringido. Está en el TUO de la Ley 27444 y debe resolverse en 3 días hábiles. Es el paso que más resultados da y casi nadie lo usa.</p><span class="tag tag--cono">Aquí se destraban la mayoría de expedientes</span></li>
+      <li><b>Escala</b><p>Defensoría del Pueblo por omisión de la administración. Contraloría si hay obra pública, contrato o dinero de por medio. Y en paralelo: tu regidor, la prensa local y este mapa de calor, que convierte tu caso individual en un patrón difícil de ignorar.</p></li>
+      <li><b>Si el hueco dañó tu vehículo o tu integridad</b><p>Puedes reclamar la responsabilidad patrimonial de la entidad por funcionamiento deficiente del servicio. Necesitas: cargo del reporte previo (prueba de que la entidad ya sabía), denuncia policial, peritaje y comprobantes. Para esta vía sí conviene asesoría legal.</p></li>
+    </ol>
+
+    <div class="escrito rv" id="gen">
+      <span class="plate">Generador</span>
+      <h3 class="h-md" style="margin:14px 0 8px">Tu escrito, listo para presentar</h3>
+      <p class="small" style="color:#C9CDD4;margin-bottom:16px">Completa los campos y copia el texto. Estos datos <b>no se guardan</b> en ningún servidor: viven solo en tu navegador mientras esta pestaña esté abierta.</p>
+      <div class="grid2">
+        <div class="field"><label for="gNom">Nombres y apellidos</label><input class="inp" id="gNom" placeholder="Como figura en tu DNI"></div>
+        <div class="field"><label for="gDni">DNI</label><input class="inp" id="gDni" inputmode="numeric" placeholder="8 dígitos"></div>
+        <div class="field"><label for="gDom">Domicilio</label><input class="inp" id="gDom" placeholder="Av. / Jr. / Calle, número, distrito"></div>
+        <div class="field"><label for="gMail">Correo para notificaciones</label><input class="inp" id="gMail" type="email" placeholder="tucorreo@ejemplo.com"></div>
+        <div class="field"><label for="gEnt">Entidad destinataria</label><input class="inp" id="gEnt" placeholder="Municipalidad Distrital de ..."></div>
+        <div class="field"><label for="gPunto">Punto reportado</label><select class="inp" id="gPunto"><option value="">— elige uno de tus reportes —</option></select></div>
+      </div>
+      <div class="field" style="margin-bottom:12px"><label for="gTipoDoc">Tipo de escrito</label>
+        <select class="inp" id="gTipoDoc">
+          <option value="solicitud">Solicitud de intervención (primer escrito)</option>
+          <option value="queja">Queja por defecto de tramitación (vencieron los 30 días hábiles)</option>
+        </select>
+      </div>
+      <textarea id="gOut" readonly aria-label="Escrito generado"></textarea>
+      <div class="toolbar" style="margin-top:12px">
+        <button class="btn btn--senal btn--sm" id="btnCopy">Copiar escrito</button>
+        <button class="btn btn--ghost btn--sm" id="btnTxt" style="color:var(--pintura)">Descargar .txt</button>
+      </div>
+      <div class="aviso" style="color:#F7F6F2">Guía informativa, no asesoría legal. El 30 de abril de 2026 se publicó el D.S. 006-2026-JUS con un nuevo TUO de la Ley 27444, vigente desde el 1 de mayo de 2026. Es una compilación y no crea reglas nuevas, pero <b>la numeración de artículos puede variar</b> respecto del TUO de 2019: verifica el número exacto en el texto oficial antes de presentar.</div>
+    </div>
+  </div>
+</section>
+<div class="chevron chevron--cono"></div>
+
+<!-- ===== ENLACES ===== -->
+<section class="sec sec--light" id="enlaces">
+  <div class="sec__in">
+    <div class="sec__head rv"><span class="plate">Directorio</span><h2 class="h-lg">Enlaces útiles</h2><p>Canales oficiales y material de referencia. Verifica siempre en el portal de la entidad, porque los formularios cambian.</p></div>
+    <div class="links rv" id="links"></div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="sec__in">
+    <div>
+      <div class="brand" style="color:var(--pintura);margin-bottom:10px"><svg class="brand__mark"><use href="#i-marca"/></svg><span class="brand__txt">Huec<b style="color:var(--senal)">ó</b>metro</span></div>
+      <p>Observatorio ciudadano de la vía pública. Reportes públicos, apoyos abiertos y datos descargables en CSV y JSON, para que cualquier vecino, periodista o regidor pueda auditarlos.</p>
+      <p style="margin-top:10px">Un proyecto de <b>POLITON — Fortaleciendo la Democracia</b>. Vuelve a las <a href="../">alertas de participación ciudadana</a> o mira la <a href="../presentacion/">presentación de la Semana de la Integridad 2026</a>.</p>
+    </div>
+    <p><b>Sobre las autoridades:</b> el registro de alcaldes es editable y solo algunos nombres están confirmados con fuente reciente. Verifica en InfoGob del JNE antes de publicar o difundir cualquier ficha.</p>
+    <p><b>Sobre los datos:</b> el tablero incluye reportes de demostración marcados como tales para que el mapa no arranque vacío. Desactiva la casilla correspondiente para ver solo lo reportado por personas reales.</p>
+    <p id="storeNote"></p>
+  </div>
+</footer>
+
+<div class="stamp" id="stamp">
+  <div class="stamp__box">
+    <div class="stamp__seal">Registrado</div>
+    <div class="stamp__code" id="stampCode">—</div>
+    <p class="small muted">Guarda este código. Comparte tu punto para que los vecinos lo apoyen y suba en el ranking.</p>
+    <div style="display:flex;gap:9px;margin-top:18px">
+      <button class="btn btn--cono" style="flex:1" id="stampGo">Ver el ranking</button>
+      <button class="btn btn--ghost" style="flex:1;color:var(--tinta)" id="stampClose">Cerrar</button>
+    </div>
+  </div>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>
+(function(){
+"use strict";
+
+/* ═══════════════════════════════════════════════════════════
+   FIREBASE — pega aquí la configuración de tu proyecto.
+   Mientras esté vacío, la plataforma usa almacenamiento local.
+   ═══════════════════════════════════════════════════════════ */
+const FIREBASE_CONFIG = {
+  // apiKey:            "",
+  // authDomain:        "",
+  // projectId:         "",
+  // storageBucket:     "",
+  // messagingSenderId: "",
+  // appId:             ""
+};
+const FIREBASE_SDK = "11.0.2";           // versión del SDK modular
+const COL_REPORTES = "reportes";
+const DOC_AUTORIDADES = "config/autoridades";
+
+/* ==================== DATOS BASE ==================== */
+const TIPOS=[
+ {id:"bache",l:"Bache o hueco de pista",i:"i-bache",c:"#E8541F"},
+ {id:"semaforo",l:"Semáforo malogrado",i:"i-semaforo",c:"#F5B31A"},
+ {id:"vereda",l:"Vereda o berma rota",i:"i-vereda",c:"#2E7A9E"},
+ {id:"luz",l:"Alumbrado apagado",i:"i-luz",c:"#9B6BD6"},
+ {id:"senal",l:"Señalización caída",i:"i-senal",c:"#1F8A62"},
+ {id:"buzon",l:"Buzón abierto o hundido",i:"i-buzon",c:"#C9A227"},
+ {id:"agua",l:"Fuga de agua en la vía",i:"i-agua",c:"#4AA3C7"},
+ {id:"otro",l:"Otro riesgo vial",i:"i-otro",c:"#8E939C"}
+];
+const T=Object.fromEntries(TIPOS.map(t=>[t.id,t]));
+const SEVL={1:"Leve",2:"Moderado",3:"Crítico"};
+const SEVC={1:"#2E7A9E",2:"#F5B31A",3:"#FF3B30"};
+
+const DIST=[
+["San Juan de Lurigancho",-11.9754,-76.9960,10],["Villa El Salvador",-12.2130,-76.9350,8],
+["Villa María del Triunfo",-12.1650,-76.9400,8],["San Juan de Miraflores",-12.1560,-76.9700,7],
+["Ate",-12.0260,-76.9200,8],["Comas",-11.9400,-77.0500,7],["Carabayllo",-11.8600,-77.0350,6],
+["San Martín de Porres",-12.0000,-77.0800,7],["Puente Piedra",-11.8650,-77.0750,6],
+["Chorrillos",-12.1700,-77.0200,5],["Los Olivos",-11.9700,-77.0700,5],
+["Lurigancho-Chosica",-11.9400,-76.7000,4],["Independencia",-11.9900,-77.0550,4],
+["El Agustino",-12.0430,-76.9950,4],["Santa Anita",-12.0450,-76.9700,4],
+["Cercado de Lima",-12.0464,-77.0428,6],["Rímac",-12.0270,-77.0300,4],
+["La Victoria",-12.0670,-77.0170,4],["Santiago de Surco",-12.1450,-76.9950,4],
+["La Molina",-12.0800,-76.9400,2],["San Miguel",-12.0770,-77.0900,3],
+["Breña",-12.0580,-77.0500,3],["Jesús María",-12.0740,-77.0480,2],
+["Pueblo Libre",-12.0740,-77.0630,2],["Magdalena del Mar",-12.0900,-77.0730,2],
+["Lince",-12.0850,-77.0350,2],["San Borja",-12.1000,-76.9950,2],
+["San Luis",-12.0750,-76.9950,3],["Surquillo",-12.1120,-77.0100,3],
+["Miraflores",-12.1200,-77.0300,2],["Barranco",-12.1450,-77.0200,2],
+["San Isidro",-12.0970,-77.0350,1],["Chaclacayo",-11.9800,-76.7700,2],
+["Cieneguilla",-12.1150,-76.8100,2],["Pachacámac",-12.2280,-76.8500,3],
+["Lurín",-12.2750,-76.8800,3],["Ancón",-11.7750,-77.1750,2],["Santa Rosa",-11.8000,-77.1700,1],
+["Callao",-12.0560,-77.1180,6],["Bellavista",-12.0600,-77.1000,3],
+["Ventanilla",-11.8750,-77.1250,5],["La Perla",-12.0700,-77.1150,2],
+["Carmen de la Legua",-12.0400,-77.0900,2],["Mi Perú",-11.8500,-77.1200,2],["La Punta",-12.0700,-77.1650,1]
+];
+
+/* Registro editable de autoridades. v:2 confirmado con fuente de 2026,
+   v:1 dato del inicio de gestión (2023) por verificar, ausente = sin dato. */
+const AUT_SEED={
+ "Cercado de Lima":{a:"Renzo Reggiardo",p:"Renovación Popular",v:2,n:"Alcalde metropolitano de Lima. Asumió en octubre de 2025 para completar el periodo, tras la renuncia de Rafael López Aliaga."},
+ "Santiago de Surco":{a:"Carlos Bruce",p:"",v:2,n:"Alcalde en ejercicio; figura entre los candidatos a la alcaldía de Lima en 2026."},
+ "Magdalena del Mar":{a:"Francis Allison",p:"",v:2,n:"Alcalde en ejercicio; candidato a la alcaldía de Lima en 2026 por Avanza País."},
+ "Ancón":{a:"Samuel Daza",p:"",v:2,n:"Alcalde en ejercicio; candidato a la alcaldía de Lima en 2026 por Fuerza Popular."},
+ "Ate":{a:"Franco Vidal",p:"",v:2,n:"Alcalde en ejercicio en 2026."},
+ "Barranco":{a:"Luis Felipe de la Mata",p:"Podemos Perú",v:2,n:"Alcalde en ejercicio. Solicitó licencia sin goce de haber del 5 de septiembre al 4 de octubre de 2026 por su candidatura."},
+ "Rímac":{a:"Néstor De La Rosa",p:"",v:1},
+ "El Agustino":{a:"Richard Soria",p:"",v:1},
+ "Callao":{a:"Pedro Spadaro",p:"",v:1,n:"Alcalde provincial del Callao reportado al inicio de la gestión en enero de 2023. Verifica vigencia."}
+};
+
+const LAT_MAX=-11.72,LAT_MIN=-12.36,LNG_MIN=-77.24,LNG_MAX=-76.64;
+const COSTA=[[-11.76,-77.19],[-11.85,-77.18],[-11.93,-77.15],[-12.00,-77.15],[-12.05,-77.16],[-12.07,-77.13],[-12.09,-77.08],[-12.12,-77.045],[-12.15,-77.03],[-12.19,-77.00],[-12.23,-76.96],[-12.28,-76.90],[-12.33,-76.85]];
+
+const ENLACES=[
+ {k:"Trámite",t:"gob.pe — punto único del Estado",u:"https://www.gob.pe",d:"Buscador de trámites y mesas de partes virtuales de todas las entidades. Empieza siempre aquí."},
+ {k:"Autoridades",t:"InfoGob — Jurado Nacional de Elecciones",u:"https://infogob.jne.gob.pe/",d:"Fuente oficial para verificar quién es el alcalde de cada distrito y su organización política."},
+ {k:"Reclamo",t:"Libro de Reclamaciones digital",u:"https://reclamos.servicios.gob.pe",d:"Para reclamar por la calidad de la atención de una entidad pública. Plazo: 30 días calendario desde el hecho."},
+ {k:"Denuncia",t:"Plataforma Única de Denuncias del Ciudadano",u:"https://denuncias.servicios.gob.pe",d:"Canal del Estado para denunciar presuntos actos de corrupción e inconducta funcional."},
+ {k:"Lima",t:"Municipalidad Metropolitana de Lima",u:"https://www.munlima.gob.pe",d:"Vías metropolitanas, semáforos y mesa de partes virtual de Lima Metropolitana."},
+ {k:"Defensa",t:"Defensoría del Pueblo",u:"https://www.gob.pe/defensoria-del-pueblo",d:"Interviene cuando la administración omite actuar o vulnera tus derechos. Gratuito."},
+ {k:"Control",t:"Contraloría General de la República",u:"https://www.gob.pe/contraloria",d:"Denuncias sobre obras públicas, contratos y uso de recursos del Estado."},
+ {k:"Carretera",t:"MTC — Provías Nacional",u:"https://www.gob.pe/mtc",d:"Carreteras de la Red Vial Nacional: Panamericana fuera de Lima, Carretera Central."},
+ {k:"Peaje",t:"Ositran",u:"https://www.gob.pe/ositran",d:"Supervisa las vías concesionadas con peaje. Reclamas primero a la concesionaria."},
+ {k:"Energía",t:"Osinergmin",u:"https://www.gob.pe/osinergmin",d:"Alumbrado público y postes. Segunda instancia de reclamos eléctricos (JARU)."},
+ {k:"Agua",t:"Sunass",u:"https://www.gob.pe/sunass",d:"Buzones, fugas y hundimientos por saneamiento. Reclamas primero a Sedapal."},
+ {k:"Video",t:"Video de referencia del caso",u:"https://www.instagram.com/reel/Dcj5k9sNm_v/?igsi=bmM0cmRkM251anhu",d:"Material audiovisual agregado por el equipo. Se abre en Instagram.",video:true}
+];
+
+const RESP=[
+ {id:"local",ic:"i-bache",t:"Calle, jirón o pasaje del barrio",s:"Vía local dentro de un distrito",e:"Tu municipalidad distrital",
+  p:"Las municipalidades distritales tienen a su cargo la construcción y el mantenimiento de las vías locales de su jurisdicción. Es la puerta correcta para huecos en calles internas, veredas, bermas y señalización local.",
+  l:["Presenta la solicitud en la mesa de partes del distrito.","Pide el cargo con número de expediente; es tu único comprobante.","Si el distrito responde que la vía “es de competencia metropolitana”, guarda esa respuesta: te sirve para redirigir el pedido con prueba escrita."]},
+ {id:"metro",ic:"i-bache",t:"Avenida principal o vía expresa",s:"Panamericana urbana, Javier Prado, Túpac Amaru, Benavides…",e:"Municipalidad Metropolitana de Lima",
+  p:"Las vías arteriales y expresas de Lima Metropolitana son competencia de la MML, a través de su gerencia de movilidad urbana y de EMAPE para la ejecución. Aquí se pierden más expedientes, porque el vecino reclama al distrito y el distrito no tiene competencia.",
+  l:["Presenta el pedido ante la mesa de partes de la MML.","Identifica la avenida y la cuadra exacta: la MML trabaja por tramos.","Fuera de Lima, el equivalente es la municipalidad provincial."]},
+ {id:"conces",ic:"i-senal",t:"Vía con peaje (concesionada)",s:"Rutas de Lima, Línea Amarilla, Vía Expresa Sur",e:"La concesionaria, con supervisión de Ositran",
+  p:"Si pagas peaje, la empresa concesionaria está obligada a mantener la vía en condiciones de seguridad. El reclamo se presenta primero ante la concesionaria y, si no resuelve, escalas al regulador.",
+  l:["Registra tu reclamo en el libro de reclamaciones de la concesionaria y guarda el código.","Si no responde o no te satisface, presenta el reclamo ante Ositran.","Conserva el comprobante de peaje: acredita que eres usuario del servicio."]},
+ {id:"nacional",ic:"i-senal",t:"Carretera nacional",s:"Panamericana fuera de Lima, Carretera Central",e:"Provías Nacional — MTC",
+  p:"La Red Vial Nacional la administra Provías Nacional, del Ministerio de Transportes y Comunicaciones. Las vías departamentales dependen del gobierno regional.",
+  l:["Presenta el pedido por mesa de partes del MTC indicando la ruta (PE-1N, PE-22…) y el kilómetro.","El kilometraje es clave: sin él, el expediente se demora en ubicación.","Si es vía departamental, dirígete a la Dirección Regional de Transportes de tu región."]},
+ {id:"semaforo",ic:"i-semaforo",t:"Semáforo apagado o descoordinado",s:"Intersección con luces que no funcionan",e:"Municipalidad Metropolitana de Lima (o la provincial)",
+  p:"En Lima, la semaforización de la red vial metropolitana la gestiona la MML desde su centro de gestión de tránsito. En una intersección puramente local puede ser del distrito, pero la norma técnica siempre es del MTC.",
+  l:["Reporta la intersección con las dos vías que cruzan y la hora en que fallaba.","Si hay riesgo inmediato de choque, indícalo: activa atención prioritaria.","Pide en paralelo presencia de policía de tránsito mientras se repara."]},
+ {id:"luz",ic:"i-luz",t:"Alumbrado apagado o poste dañado",s:"Luminarias públicas, cables sueltos, postes inclinados",e:"Tu empresa distribuidora de electricidad · regula Osinergmin",
+  p:"El alumbrado público lo opera la empresa distribuidora de tu zona y su costo aparece en tu recibo de luz. El reclamo va primero a la empresa; si no resuelve, apelas ante la Junta de Apelaciones de Reclamos de Usuarios de Osinergmin.",
+  l:["Reclama a la distribuidora indicando el código del poste (está pintado en la base).","Si hay cable caído o chispas, trátalo como emergencia y aléjate.","Con la respuesta de la empresa en mano, puedes apelar ante Osinergmin."]},
+ {id:"agua",ic:"i-agua",t:"Buzón abierto, hundimiento o fuga",s:"Pista hundida por agua, tapa de buzón robada",e:"La empresa de saneamiento (Sedapal en Lima) · regula Sunass",
+  p:"Un buzón sin tapa es una de las causas más frecuentes de accidentes graves de moto. La empresa de saneamiento debe reponerlo; el regulador es Sunass. Si el hundimiento rompió la pista, pide en paralelo a la municipalidad la reparación del asfalto.",
+  l:["Reporta a la empresa de saneamiento como emergencia y anota el número de atención.","Presenta también el pedido de reparación del pavimento ante la municipalidad.","Señaliza el buzón provisionalmente si puedes hacerlo sin riesgo."]},
+ {id:"nose",ic:"i-otro",t:"No sé quién es responsable",s:"La entidad se pasa la pelota",e:"Presenta ante la que creas competente y deja que la deriven",
+  p:"La ley obliga a la administración a encauzar tu pedido: si una entidad recibe una solicitud que no le corresponde, debe derivarla a la competente y comunicártelo, no rechazarla. No te quedes sin presentar por miedo a equivocarte de puerta.",
+  l:["Presenta el escrito ante la entidad más cercana al problema y pide que, de no ser competente, lo deriven.","Guarda el cargo: si nadie responde en 30 días hábiles, ya puedes presentar la queja por defecto de tramitación.","Si el problema persiste, acude a la Defensoría del Pueblo con todos tus cargos."]}
+];
+
+/* ==================== UTILIDADES ==================== */
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const fmt=n=>(n||0).toLocaleString("es-PE");
+const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function toast(m){const t=$("#toast");t.textContent=m;t.classList.add("on");clearTimeout(t._i);t._i=setTimeout(()=>t.classList.remove("on"),2800);}
+function diasHabiles(ts){let d=0,c=new Date(ts),h=new Date();while(c<h){c.setDate(c.getDate()+1);const w=c.getDay();if(w!==0&&w!==6)d++;}return d;}
+function proj(lat,lng,w,h){return[(lng-LNG_MIN)/(LNG_MAX-LNG_MIN)*w,(LAT_MAX-lat)/(LAT_MAX-LAT_MIN)*h];}
+function nearestDist(lat,lng){let b=DIST[0],bd=1e9;for(const d of DIST){const x=(d[1]-lat)*1.106,y=(d[2]-lng)*1.089,q=x*x+y*y;if(q<bd){bd=q;b=d;}}return b[0];}
+function download(name,txt,mime){const b=new Blob([txt],{type:mime||"text/plain;charset=utf-8"}),u=URL.createObjectURL(b),a=document.createElement("a");a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),1500);}
+function mapsUrl(r){return "https://www.google.com/maps?q="+r.lat+","+r.lng;}
+
+/* --- lectura de enlaces de ubicación --- */
+function chk(la,ln){la=+la;ln=+ln;return(isFinite(la)&&isFinite(ln)&&Math.abs(la)<=90&&Math.abs(ln)<=180)?{lat:+la.toFixed(6),lng:+ln.toFixed(6)}:null;}
+function parseGeo(s,depth){
+  s=(s||"").trim(); if(!s) return null; depth=depth||0;
+  let m;
+  m=s.match(/^(-?\d{1,2}(?:\.\d+)?)\s*[,;]\s*(-?\d{1,3}(?:\.\d+)?)$/); if(m) return chk(m[1],m[2]);
+  m=s.match(/!3d(-?\d+(?:\.\d+)?)!4d(-?\d+(?:\.\d+)?)/); if(m) return chk(m[1],m[2]);
+  m=s.match(/[?&](?:q|query|ll|sll|latlng|daddr|destination|center|mlat)=(-?\d+(?:\.\d+)?)(?:,|%2C)(-?\d+(?:\.\d+)?)/i); if(m) return chk(m[1],m[2]);
+  m=s.match(/@(-?\d+(?:\.\d+)?),(-?\d+(?:\.\d+)?)/); if(m) return chk(m[1],m[2]);
+  m=s.match(/(-?1[0-2]\.\d{3,})[^0-9-]{1,4}(-7[5-9]\.\d{3,})/); if(m) return chk(m[1],m[2]);
+  if(depth<2){try{const d=decodeURIComponent(s); if(d!==s) return parseGeo(d,depth+1);}catch(e){}}
+  return null;
+}
+const esCorto=s=>/(maps\.app\.goo\.gl|goo\.gl\/maps|g\.co\/kgs)/i.test(s||"");
+
+/* ==================== ALMACENAMIENTO ==================== */
+const KP="huecometro:pool:v2", KM="huecometro:mios:v2", KL="huecometro:likes:v2", KA="huecometro:aut:v2";
+let BACKEND="memoria", FS=null, POOL=[], MIOS=[], LIKES=[], AUT={}, memPool=[], memLocal={};
+
+async function initFirebase(){
+  if(!FIREBASE_CONFIG||!FIREBASE_CONFIG.projectId) return false;
+  const base="https://www.gstatic.com/firebasejs/"+FIREBASE_SDK+"/";
+  const {initializeApp}=await import(base+"firebase-app.js");
+  const f=await import(base+"firebase-firestore.js");
+  const app=initializeApp(FIREBASE_CONFIG);
+  FS={db:f.getFirestore(app),...f};
+  return true;
+}
+async function loadRemote(){
+  const {db,collection,query,orderBy,limit,getDocs,doc,getDoc,onSnapshot}=FS;
+  const q=query(collection(db,COL_REPORTES),orderBy("ts","desc"),limit(600));
+  const snap=await getDocs(q);
+  POOL=snap.docs.map(d=>({id:d.id,...d.data()}));
+  try{const a=await getDoc(doc(db,DOC_AUTORIDADES.split("/")[0],DOC_AUTORIDADES.split("/")[1]));
+      if(a.exists())AUT=Object.assign({},AUT_SEED,a.data());}catch(e){}
+  onSnapshot(q,s=>{POOL=s.docs.map(d=>({id:d.id,...d.data()}));renderAll();});
+}
+function hayLocalStorage(){try{localStorage.setItem("__hm","1");localStorage.removeItem("__hm");return true;}catch(e){return false;}}
+async function lsGet(k,shared){
+  if(BACKEND==="local"){try{const v=localStorage.getItem(k);return v?JSON.parse(v):null;}catch(e){return null;}}
+  return shared?memPool:(memLocal[k]||null);
+}
+async function lsSet(k,v,shared){
+  if(BACKEND==="local"){
+    try{localStorage.setItem(k,JSON.stringify(v));return true;}
+    catch(e){toast("Se llenó el espacio del navegador. Descarga el CSV y borra reportes antiguos.");return false;}
+  }
+  if(shared)memPool=v; else memLocal[k]=v; return false;
+}
+async function persistPool(){ if(BACKEND!=="firebase") await lsSet(KP,POOL,true); }
+async function persistLocal(){ await lsSet(KM,MIOS,false); await lsSet(KL,LIKES,false); }
+async function persistAut(){
+  if(BACKEND==="firebase"){
+    try{const {db,doc,setDoc}=FS;const p=DOC_AUTORIDADES.split("/");await setDoc(doc(db,p[0],p[1]),AUT,{merge:true});return;}catch(e){}
+  }
+  await lsSet(KA,AUT,true);
+}
+async function saveReport(r){
+  if(BACKEND==="firebase"){
+    try{const {db,doc,setDoc}=FS;const {id,...body}=r;await setDoc(doc(db,COL_REPORTES,id),body);return true;}
+    catch(e){toast("No se pudo guardar en Firebase: "+e.message);return false;}
+  }
+  return await persistPool();
+}
+async function bumpLike(id,delta){
+  if(BACKEND==="firebase"){
+    try{const {db,doc,updateDoc,increment}=FS;await updateDoc(doc(db,COL_REPORTES,id),{apoyos:increment(delta)});return true;}
+    catch(e){return false;}
+  }
+  return await persistPool();
+}
+
+/* ==================== DEMO ==================== */
+function rng(seed){let s=seed>>>0;return()=>{s^=s<<13;s^=s>>>17;s^=s<<5;s>>>=0;return s/4294967296;};}
+function seedDemo(){
+  const r=rng(20260828),out=[],now=Date.now(),tp=["bache","bache","bache","bache","semaforo","semaforo","vereda","vereda","luz","luz","senal","buzon","agua","otro"];
+  const refs=["cruce con av. principal","frente al mercado","altura del colegio","antes del puente","salida del paradero","junto al parque","curva de bajada","frente al centro de salud"];
+  DIST.forEach((d,di)=>{
+    const n=Math.round(d[3]*2.1+r()*4);
+    for(let i=0;i<n;i++){
+      const sev=r()<.22?3:(r()<.55?2:1), dias=Math.floor(Math.pow(r(),.72)*150);
+      out.push({id:"D"+di+"-"+i,demo:true,tipo:tp[Math.floor(r()*tp.length)],sev,dist:d[0],
+        lat:d[1]+(r()-.5)*.036,lng:d[2]+(r()-.5)*.040,via:r()<.55?"local":"metro",
+        dir:refs[Math.floor(r()*refs.length)],desc:"",foto:null,ts:now-dias*864e5,
+        estado:r()<.13?"resuelto":"abierto",apoyos:Math.floor(Math.pow(r(),1.7)*(sev===3?46:22))});
+    }
+  });
+  return out;
+}
+const DEMO=seedDemo();
+const ALL=()=>POOL.concat($("#chkDemo").checked?DEMO:[]);
+const byId=id=>ALL().find(r=>r.id===id);
+
+/* ==================== HERO ==================== */
+(function road(){
+  const c=$("#road"),x=c.getContext("2d");let w,h,raf,off=0;const holes=[];
+  const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+  function size(){
+    const r=c.getBoundingClientRect(),dpr=Math.min(devicePixelRatio||1,2);
+    w=r.width;h=r.height;c.width=w*dpr;c.height=h*dpr;x.setTransform(dpr,0,0,dpr,0,0);
+    holes.length=0;const rr=rng(77);
+    for(let i=0;i<9;i++){const pts=[],n=8,cx=rr()*w,cy=rr()*h,R=10+rr()*30;
+      for(let k=0;k<n;k++){const a=k/n*Math.PI*2,rad=R*(.6+rr()*.75);pts.push([Math.cos(a)*rad,Math.sin(a)*rad]);}
+      holes.push({cx,cy,pts,d:rr()*6.28,s:.6+rr()*1.1});}
+  }
+  function draw(t){
+    x.clearRect(0,0,w,h);
+    const g=x.createLinearGradient(0,0,w*.5,h);
+    g.addColorStop(0,"#22262E");g.addColorStop(.55,"#1C2026");g.addColorStop(1,"#151920");
+    x.fillStyle=g;x.fillRect(0,0,w,h);
+    x.strokeStyle="rgba(247,246,242,.11)";x.lineWidth=2.4;
+    for(let i=1;i<4;i++){const y=h*i/4;x.beginPath();x.setLineDash([26,22]);x.lineDashOffset=-off*(i%2?1:-1);x.moveTo(-40,y+i*3);x.lineTo(w+40,y-i*3);x.stroke();}
+    x.setLineDash([]);
+    holes.forEach(ho=>{
+      const p=reduce?.6:(.45+.55*Math.abs(Math.sin(t/1000*ho.s+ho.d)));
+      const rg=x.createRadialGradient(ho.cx,ho.cy,2,ho.cx,ho.cy,62);
+      rg.addColorStop(0,"rgba(232,84,31,"+(.30*p).toFixed(3)+")");
+      rg.addColorStop(.5,"rgba(245,179,26,"+(.12*p).toFixed(3)+")");
+      rg.addColorStop(1,"rgba(232,84,31,0)");
+      x.fillStyle=rg;x.beginPath();x.arc(ho.cx,ho.cy,62,0,6.283);x.fill();
+      x.beginPath();ho.pts.forEach((q,k)=>{const px=ho.cx+q[0],py=ho.cy+q[1];k?x.lineTo(px,py):x.moveTo(px,py);});
+      x.closePath();x.fillStyle="rgba(10,12,15,.82)";x.fill();
+      x.strokeStyle="rgba(247,246,242,.16)";x.lineWidth=1.2;x.stroke();
+    });
+    x.fillStyle="rgba(28,32,38,.42)";x.fillRect(0,0,w,h);
+    if(!reduce){off=(off+.45)%48;raf=requestAnimationFrame(draw);}
+  }
+  size();draw(0);
+  addEventListener("resize",()=>{cancelAnimationFrame(raf);size();matchMedia("(prefers-reduced-motion: reduce)").matches?draw(0):(raf=requestAnimationFrame(draw));});
+})();
+
+/* cuenta regresiva al cambio de gestión municipal */
+const CAMBIO_GESTION=new Date("2027-01-01T00:00:00-05:00");
+(function(){
+  const dias=Math.ceil((CAMBIO_GESTION-Date.now())/864e5);
+  if(dias>1)$("#urnaT").textContent="Faltan "+dias+" días para el cambio de gestión municipal";
+  else if(dias===1)$("#urnaT").textContent="Mañana asumen las nuevas autoridades municipales";
+  else{
+    $("#urnaT").textContent="Nuevas autoridades municipales en funciones (2027–2030)";
+    $("#urnaP").textContent="El registro de alcaldes de esta plataforma debe actualizarse con las autoridades electas el 4 de octubre de 2026. Verifica cada ficha en InfoGob antes de difundirla.";
+  }
+})();
+
+/* ==================== FORMULARIO ==================== */
+let paso=1, sel={tipo:"bache",sev:2,lat:null,lng:null,foto:null,src:""};
+
+$("#tipos").innerHTML=TIPOS.map(t=>`<button type="button" class="tipo${t.id==="bache"?" on":""}" data-t="${t.id}"><svg><use href="#${t.i}"/></svg><span>${t.l}</span></button>`).join("");
+$("#tipos").addEventListener("click",e=>{const b=e.target.closest(".tipo");if(!b)return;$$("#tipos .tipo").forEach(x=>x.classList.remove("on"));b.classList.add("on");sel.tipo=b.dataset.t;});
+const SEVH={1:"Leve: molesta pero se puede pasar con cuidado.",2:"Moderado: obliga a maniobrar, daña llantas o suspensión.",3:"Crítico: riesgo de accidente serio, sobre todo para motos y peatones."};
+$("#sev").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;$$("#sev button").forEach(x=>x.classList.remove("on"));b.classList.add("on");sel.sev=+b.dataset.v;$("#sevHint").textContent=SEVH[sel.sev];});
+$("#distrito").innerHTML=`<option value="">— elige —</option>`+DIST.map(d=>`<option>${d[0]}</option>`).join("");
+
+$("#drop").addEventListener("click",()=>$("#foto").click());
+$("#drop").addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();$("#foto").click();}});
+$("#foto").addEventListener("change",e=>{
+  const f=e.target.files&&e.target.files[0];if(!f)return;
+  const img=new Image(),url=URL.createObjectURL(f);
+  img.onload=()=>{
+    const M=900,sc=Math.min(1,M/Math.max(img.width,img.height));
+    const cv=document.createElement("canvas");cv.width=Math.round(img.width*sc);cv.height=Math.round(img.height*sc);
+    cv.getContext("2d").drawImage(img,0,0,cv.width,cv.height);
+    const big=cv.toDataURL("image/jpeg",.72), m=260/Math.max(cv.width,cv.height);
+    const cv2=document.createElement("canvas");cv2.width=Math.round(cv.width*m);cv2.height=Math.round(cv.height*m);
+    cv2.getContext("2d").drawImage(cv,0,0,cv2.width,cv2.height);
+    sel.foto=cv2.toDataURL("image/jpeg",.58);
+    $("#thumbBox").innerHTML=`<div class="thumb"><img src="${big}" alt="Vista previa"><button type="button" id="rmFoto">Quitar</button></div>`;
+    $("#rmFoto").onclick=()=>{sel.foto=null;$("#thumbBox").innerHTML="";$("#foto").value="";};
+    URL.revokeObjectURL(url);
+  };
+  img.onerror=()=>toast("No se pudo leer la imagen.");
+  img.src=url;
+});
+
+function setGeo(la,ln,src){
+  sel.lat=la;sel.lng=ln;sel.src=src||"";
+  const o=$("#geoOut");o.textContent=la+", "+ln;o.classList.add("ok");
+  const d=nearestDist(la,ln);
+  if(!$("#distrito").value){$("#distrito").value=d;toast("Distrito estimado: "+d+". Corrígelo si no coincide.");}
+}
+$("#btnGeo").addEventListener("click",()=>{
+  if(!navigator.geolocation){$("#geoOut").textContent="tu navegador no da ubicación";return;}
+  $("#geoOut").textContent="ubicando…";
+  navigator.geolocation.getCurrentPosition(
+    p=>setGeo(+p.coords.latitude.toFixed(6),+p.coords.longitude.toFixed(6),"gps"),
+    ()=>{$("#geoOut").textContent="permiso denegado — pega el enlace o elige distrito";},
+    {enableHighAccuracy:true,timeout:9000});
+});
+$("#gmap").addEventListener("input",e=>{
+  const v=e.target.value.trim(),h=$("#gmapHint");
+  if(!v){h.textContent="También sirve pegar las coordenadas directamente, separadas por coma.";h.style.color="";return;}
+  const g=parseGeo(v);
+  if(g){setGeo(g.lat,g.lng,v);h.textContent="Coordenadas leídas del enlace: "+g.lat+", "+g.lng;h.style.color="#1F8A62";}
+  else if(esCorto(v)){h.textContent="Es un enlace corto y no trae coordenadas. Ábrelo en Google Maps, mantén pulsado el punto y copia las coordenadas, o copia el enlace largo de la barra de direcciones.";h.style.color="#E8541F";}
+  else{h.textContent="Todavía no encuentro coordenadas en ese texto. Pega el enlace completo o escribe: -12.046, -77.042";h.style.color="#E8541F";}
+});
+
+function irPaso(n){
+  paso=n;
+  $$(".step").forEach(s=>s.classList.toggle("on",+s.dataset.step===n));
+  $$(".form__tab").forEach(s=>s.classList.toggle("on",+s.dataset.tab===n));
+  $("#prog").style.width=(n*33.34)+"%";
+  $("#btnPrev").style.display=n===1?"none":"";
+  $("#btnNext").textContent=n===3?"Registrar mi reporte":"Continuar";
+  if(n===3)revisar();
+}
+function revisar(){
+  const d=$("#distrito").value||(sel.lat?nearestDist(sel.lat,sel.lng):"—");
+  $("#review").innerHTML=`<dl>
+    <dt>Tipo</dt><dd>${T[sel.tipo].l}</dd>
+    <dt>Gravedad</dt><dd>${SEVL[sel.sev]}</dd>
+    <dt>Distrito</dt><dd>${esc(d)}</dd>
+    <dt>Ubicación</dt><dd>${sel.lat?sel.lat+", "+sel.lng:"al centro del distrito"}</dd>
+    <dt>Referencia</dt><dd>${esc($("#dir").value)||"—"}</dd>
+    <dt>Foto</dt><dd>${sel.foto?"adjunta":"sin foto (opcional)"}</dd></dl>`;
+  let dup=null;
+  if(sel.lat!=null){
+    for(const r of ALL()){const dx=(r.lat-sel.lat)*110.6,dy=(r.lng-sel.lng)*108.9;
+      if(r.tipo===sel.tipo&&Math.hypot(dx,dy)<.12){dup=r;break;}}
+  }
+  $("#dupBox").innerHTML=dup?`<div class="dup"><b>Ya hay un reporte igual a menos de 120 m.</b> Puedes registrarlo igual, o mejor: búscalo en el ranking y dale tu apoyo — sumar apoyos a un punto existente lo hace subir más rápido que abrir uno nuevo.</div>`:"";
+}
+$("#btnPrev").onclick=()=>irPaso(Math.max(1,paso-1));
+$("#btnNext").onclick=async()=>{
+  if(paso===1)return irPaso(2);
+  if(paso===2){
+    if(!sel.lat&&!$("#distrito").value){toast("Elige el distrito, activa tu ubicación o pega el enlace de Maps.");return;}
+    return irPaso(3);
+  }
+  if(!$("#acepta").checked){toast("Marca la casilla para confirmar que el reporte será público.");return;}
+  await guardar();
+};
+async function guardar(){
+  const dist=$("#distrito").value||nearestDist(sel.lat,sel.lng);
+  const base=DIST.find(d=>d[0]===dist)||DIST[0];
+  const code="HM-"+Date.now().toString(36).toUpperCase().slice(-5)+"-"+Math.floor(Math.random()*900+100);
+  const r={id:code,demo:false,tipo:sel.tipo,sev:sel.sev,dist,
+    lat:sel.lat!=null?sel.lat:+(base[1]+(Math.random()-.5)*.012).toFixed(6),
+    lng:sel.lng!=null?sel.lng:+(base[2]+(Math.random()-.5)*.012).toFixed(6),
+    via:$("#via").value,dir:$("#dir").value.trim(),desc:$("#desc").value.trim(),
+    src:sel.src||"",foto:sel.foto,ts:Date.now(),estado:"abierto",apoyos:0};
+  POOL.unshift(r);POOL=POOL.slice(0,600);
+  MIOS.unshift(code);MIOS=MIOS.slice(0,80);
+  await saveReport(r); await persistLocal();
+  $("#stampCode").textContent=code;$("#stamp").classList.add("on");
+  llenarPuntos();renderAll();
+  sel={tipo:sel.tipo,sev:2,lat:null,lng:null,foto:null,src:""};
+  $("#thumbBox").innerHTML="";$("#foto").value="";$("#dir").value="";$("#desc").value="";$("#gmap").value="";
+  $("#geoOut").textContent="sin coordenadas";$("#geoOut").classList.remove("ok");$("#acepta").checked=false;
+  irPaso(1);
+}
+$("#stampClose").onclick=()=>$("#stamp").classList.remove("on");
+$("#stampGo").onclick=()=>{$("#stamp").classList.remove("on");$("#ranking").scrollIntoView({behavior:"smooth"});};
+
+/* ==================== APOYOS ==================== */
+function likeCount(r){ return (r.apoyos||0)+(r.demo&&memDemoLikes[r.id]?memDemoLikes[r.id]:0); }
+let memDemoLikes={};
+async function toggleLike(id,btn){
+  const r=byId(id); if(!r) return;
+  const i=LIKES.indexOf(id), on=i>=0;
+  if(on){ LIKES.splice(i,1); if(r.demo){memDemoLikes[id]=(memDemoLikes[id]||0)-1;} else {r.apoyos=Math.max(0,(r.apoyos||0)-1); await bumpLike(id,-1);} }
+  else  { LIKES.push(id);   if(r.demo){memDemoLikes[id]=(memDemoLikes[id]||0)+1;} else {r.apoyos=(r.apoyos||0)+1;   await bumpLike(id,1);} }
+  await persistLocal();
+  if(btn){btn.classList.toggle("on",!on);btn.classList.remove("pop");void btn.offsetWidth;btn.classList.add("pop");
+    const s=btn.querySelector("[data-n]"); if(s)s.textContent=fmt(likeCount(r));}
+  renderRank(false); renderKpis(); renderTabla();
+}
+document.addEventListener("click",e=>{
+  const b=e.target.closest("[data-like]");
+  if(b){e.preventDefault();toggleLike(b.dataset.like,b);}
+});
+
+/* ==================== RANKING ==================== */
+let rankFiltro="apoyos", rankTope=6;
+function ordenar(list){
+  const a=list.slice();
+  if(rankFiltro==="criticos")return a.filter(r=>r.sev===3).sort((x,y)=>likeCount(y)-likeCount(x)||y.sev-x.sev);
+  if(rankFiltro==="viejos")return a.filter(r=>r.estado!=="resuelto").sort((x,y)=>x.ts-y.ts);
+  if(rankFiltro==="nuevos")return a.sort((x,y)=>y.ts-x.ts);
+  return a.sort((x,y)=>likeCount(y)-likeCount(x)||y.sev-x.sev||y.ts-x.ts);
+}
+function renderRank(reset){
+  if(reset)rankTope=6;
+  const list=ordenar(ALL()).slice(0,rankTope);
+  $("#rankList").innerHTML=list.map((r,i)=>{
+    const on=LIKES.includes(r.id), alc=AUT[r.dist];
+    return `<article class="rcard${i===0&&rankFiltro==="apoyos"?" rcard--top1":""}">
+      <div class="rcard__n">${String(i+1).padStart(2,"0")}</div>
+      <div class="rcard__b">
+        <div class="rcard__t"><b>${T[r.tipo].l}</b><span class="sevchip" style="background:${SEVC[r.sev]}">${SEVL[r.sev]}</span></div>
+        <div class="rcard__m"><b>${esc(r.dist)}</b>${r.dir?" · "+esc(r.dir):""}<br>
+          ${diasHabiles(r.ts)} días hábiles sin atender${alc&&alc.a?" · responde "+esc(alc.a):""}${r.demo?' · <span class="muted">demo</span>':""}</div>
+        ${r.foto?`<img class="rcard__img" src="${r.foto}" alt="Foto del reporte en ${esc(r.dist)}" loading="lazy">`:""}
+        <div class="rcard__f">
+          <button class="like${on?" on":""}" data-like="${r.id}" aria-pressed="${on}">
+            <svg><use href="#i-apoyo"/></svg><span data-n>${fmt(likeCount(r))}</span>
+            <span style="font-weight:600">${on?"apoyado":"apoyar"}</span>
+          </button>
+          <a class="maplink" href="${mapsUrl(r)}" target="_blank" rel="noopener">Abrir en Maps ↗</a>
+        </div>
+      </div></article>`;
+  }).join("")||`<p class="muted">No hay puntos con este filtro todavía.</p>`;
+  $("#btnMas").style.display=ordenar(ALL()).length>rankTope?"":"none";
+}
+$("#rankbar").addEventListener("click",e=>{
+  const c=e.target.closest(".chip");if(!c)return;
+  $$("#rankbar .chip").forEach(x=>x.classList.remove("on"));c.classList.add("on");
+  rankFiltro=c.dataset.f;renderRank(true);
+});
+$("#btnMas").onclick=()=>{rankTope+=6;renderRank(false);};
+
+/* ==================== FILTROS DASHBOARD ==================== */
+$("#fTipo").innerHTML+=TIPOS.map(t=>`<option value="${t.id}">${t.l}</option>`).join("");
+$("#fDist").innerHTML+=DIST.map(d=>`<option>${d[0]}</option>`).join("");
+function visibles(){
+  const ft=$("#fTipo").value,fd=$("#fDist").value,fs=+$("#fSev").value||0,fi=+$("#fDias").value||0;
+  const lim=fi?Date.now()-fi*864e5:0;
+  return ALL().filter(r=>(!ft||r.tipo===ft)&&(!fd||r.dist===fd)&&(!fs||r.sev>=fs)&&(!lim||r.ts>=lim));
+}
+function renderKpis(){
+  const V=visibles(),A=ALL();
+  const crit=V.filter(r=>r.sev===3).length, ab=V.filter(r=>r.estado!=="resuelto");
+  const prom=ab.length?Math.round(ab.reduce((s,r)=>s+diasHabiles(r.ts),0)/ab.length):0;
+  const porD={};V.forEach(r=>porD[r.dist]=(porD[r.dist]||0)+1);
+  const top=Object.entries(porD).sort((a,b)=>b[1]-a[1]);
+  $("#k1").textContent=fmt(V.length);$("#k2").textContent=fmt(crit);
+  $("#k3").textContent=fmt(prom);$("#k4").textContent=top.length?top[0][0]:"—";
+  $("#s-total").textContent=fmt(A.length);
+  $("#s-apoyos").textContent=fmt(A.reduce((s,r)=>s+likeCount(r),0));
+  $("#s-dist").textContent=fmt(new Set(A.map(r=>r.dist)).size);
+  $("#s-crit").textContent=fmt(A.filter(r=>r.sev===3).length);
+  $("#mapMeta").textContent=fmt(V.length)+" puntos";
+  $("#demoNote").textContent=$("#chkDemo").checked
+    ?`Mostrando ${fmt(DEMO.length)} reportes de demostración + ${fmt(POOL.length)} reportes reales.`
+    :`Mostrando solo reportes reales: ${fmt(POOL.length)}.`;
+}
+function barras(el,pares,color){
+  const mx=pares.length?pares[0][1]:1;
+  el.innerHTML=pares.slice(0,12).map(([n,v,k])=>
+    `<div class="bar" data-k="${esc(k||n)}"><span class="bar__n" title="${esc(n)}">${esc(n)}</span><span class="bar__track"><i class="bar__t" style="width:0${color?";background:"+color(k||n):""}" data-w="${(v/mx*100).toFixed(1)}"></i></span><span class="bar__v">${fmt(v)}</span></div>`
+  ).join("")||`<p class="tiny" style="color:#8E939C">Sin datos con estos filtros.</p>`;
+  requestAnimationFrame(()=>[...el.querySelectorAll(".bar__t")].forEach(b=>b.style.width=b.dataset.w+"%"));
+}
+function renderDash(){
+  const V=visibles();
+  const pd={},pt={},pa={};
+  V.forEach(r=>{pd[r.dist]=(pd[r.dist]||0)+1;pt[r.tipo]=(pt[r.tipo]||0)+1;pa[r.dist]=(pa[r.dist]||0)+likeCount(r);});
+  barras($("#barsDist"),Object.entries(pd).sort((a,b)=>b[1]-a[1]));
+  barras($("#barsTipo"),Object.entries(pt).sort((a,b)=>b[1]-a[1]).map(([k,v])=>[T[k].l,v,k]),k=>T[k]?T[k].c:"#E8541F");
+  barras($("#barsApoyo"),Object.entries(pa).sort((a,b)=>b[1]-a[1]),()=>"#F5B31A");
+  const sem=new Array(12).fill(0),now=Date.now();
+  V.forEach(r=>{const w=Math.floor((now-r.ts)/(7*864e5));if(w>=0&&w<12)sem[11-w]++;});
+  const mx=Math.max(1,...sem),W=320,H=96,pts=sem.map((v,i)=>[i/11*W,H-8-(v/mx)*(H-24)]);
+  const path=pts.map((p,i)=>(i?"L":"M")+p[0].toFixed(1)+" "+p[1].toFixed(1)).join(" ");
+  $("#spark").innerHTML=`<path d="${path} L${W} ${H} L0 ${H} Z" fill="rgba(232,84,31,.18)"/><path d="${path}" fill="none" stroke="#E8541F" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" style="stroke-dasharray:900;stroke-dashoffset:900;animation:dash 1.4s .2s ease forwards"/>${pts.map(p=>`<circle cx="${p[0].toFixed(1)}" cy="${p[1].toFixed(1)}" r="2.6" fill="#F5B31A"/>`).join("")}<style>@keyframes dash{to{stroke-dashoffset:0}}</style>`;
+  drawMap(V);
+}
+$$("#fTipo,#fDist,#fSev,#fDias").forEach(el=>el.addEventListener("change",()=>{renderKpis();renderDash();renderTabla();}));
+$("#chkDemo").addEventListener("change",renderAll);
+document.addEventListener("click",e=>{
+  const b=e.target.closest("#barsDist .bar");if(b){$("#fDist").value=b.dataset.k;renderKpis();renderDash();return;}
+  const t=e.target.closest("#barsTipo .bar");if(t){$("#fTipo").value=t.dataset.k;renderKpis();renderDash();return;}
+  const a=e.target.closest("#barsApoyo .bar");if(a){abrirFicha(a.dataset.k);}
+});
+
+/* ==================== MAPA ==================== */
+const RAMP=[[0,[29,63,82,0]],[.18,[29,63,82,150]],[.38,[46,122,158,205]],[.6,[245,179,26,225]],[.8,[232,84,31,240]],[1,[255,59,48,255]]];
+function ramp(t){for(let i=1;i<RAMP.length;i++){if(t<=RAMP[i][0]){const a=RAMP[i-1],b=RAMP[i],f=(t-a[0])/(b[0]-a[0]||1);return[0,1,2,3].map(k=>a[1][k]+(b[1][k]-a[1][k])*f);}}return RAMP[RAMP.length-1][1];}
+let mapPts=[];
+function drawMap(V){
+  const c=$("#mapa-canvas"),ctx=c.getContext("2d"),r=c.getBoundingClientRect();
+  const dpr=Math.min(devicePixelRatio||1,2),w=r.width,h=r.height;
+  if(!w||!h)return;
+  c.width=w*dpr;c.height=h*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);
+  ctx.fillStyle="#14171C";ctx.fillRect(0,0,w,h);
+  const off=document.createElement("canvas");off.width=w;off.height=h;const o=off.getContext("2d");
+  const R=Math.max(16,w*.075);
+  V.forEach(p=>{const[x,y]=proj(p.lat,p.lng,w,h);
+    const g=o.createRadialGradient(x,y,0,x,y,R),a=.11+p.sev*.055+Math.min(.09,likeCount(p)*.002);
+    g.addColorStop(0,"rgba(0,0,0,"+a+")");g.addColorStop(1,"rgba(0,0,0,0)");
+    o.fillStyle=g;o.beginPath();o.arc(x,y,R,0,6.283);o.fill();});
+  const img=o.getImageData(0,0,w,h),d=img.data;let mx=0;
+  for(let i=3;i<d.length;i+=4)if(d[i]>mx)mx=d[i];
+  if(mx>0)for(let i=0;i<d.length;i+=4){const t=d[i+3]/mx;
+    if(t<=.012){d[i+3]=0;continue;}
+    const col=ramp(Math.min(1,t));d[i]=col[0];d[i+1]=col[1];d[i+2]=col[2];d[i+3]=col[3]*Math.min(1,t*2.6);}
+  o.putImageData(img,0,0);ctx.drawImage(off,0,0,w,h);
+  ctx.strokeStyle="rgba(120,190,220,.45)";ctx.lineWidth=1.4;ctx.beginPath();
+  COSTA.forEach((p,i)=>{const[x,y]=proj(p[0],p[1],w,h);i?ctx.lineTo(x,y):ctx.moveTo(x,y);});
+  ctx.stroke();ctx.fillStyle="rgba(46,122,158,.13)";ctx.lineTo(0,h);ctx.lineTo(0,0);ctx.closePath();ctx.fill();
+  const pd={};V.forEach(p=>pd[p.dist]=(pd[p.dist]||0)+1);
+  Object.entries(pd).sort((a,b)=>b[1]-a[1]).slice(0,13).forEach(([n],i)=>{
+    const d0=DIST.find(x=>x[0]===n);if(!d0)return;
+    const[x,y]=proj(d0[1],d0[2],w,h);
+    ctx.beginPath();ctx.arc(x,y,2.4,0,6.283);ctx.fillStyle="rgba(247,246,242,.85)";ctx.fill();
+    ctx.font=(i<4?"700 11":"500 9.5")+"px system-ui,sans-serif";
+    ctx.fillStyle=i<4?"#F7F6F2":"rgba(247,246,242,.62)";
+    const txt=n.length>19?n.slice(0,18)+"…":n,tw=ctx.measureText(txt).width;
+    ctx.fillText(txt,Math.min(Math.max(4,x-tw/2),w-tw-4),y-6);
+  });
+  mapPts=V.map(p=>{const[x,y]=proj(p.lat,p.lng,w,h);return{x,y,p};});
+}
+$("#mapa-canvas").addEventListener("click",e=>{
+  const r=e.currentTarget.getBoundingClientRect(),mx=e.clientX-r.left,my=e.clientY-r.top;
+  const near=mapPts.filter(q=>Math.hypot(q.x-mx,q.y-my)<26).map(q=>q.p);
+  if(!near.length){$("#mapPop").classList.remove("on");return;}
+  const one=near.sort((a,b)=>likeCount(b)-likeCount(a)||b.sev-a.sev)[0],on=LIKES.includes(one.id),alc=AUT[one.dist];
+  $("#popBody").innerHTML=`<b style="display:block;font-size:14.5px;margin-bottom:3px">${esc(one.dist)}</b>
+    <div class="small">${T[one.tipo].l} · ${SEVL[one.sev]}${one.demo?' · <span class="muted">demo</span>':""}</div>
+    ${one.dir?`<div class="small muted" style="margin-top:3px">${esc(one.dir)}</div>`:""}
+    ${alc&&alc.a?`<div class="tiny muted" style="margin-top:4px">Responde: <b>${esc(alc.a)}</b></div>`:""}
+    <div class="tiny muted" style="margin-top:5px">${near.length} reporte(s) aquí · ${diasHabiles(one.ts)} días hábiles</div>
+    <div class="rcard__f" style="margin-top:10px">
+      <button class="like${on?" on":""}" data-like="${one.id}"><svg><use href="#i-apoyo"/></svg><span data-n>${fmt(likeCount(one))}</span><span style="font-weight:600">${on?"apoyado":"apoyar"}</span></button>
+      <a class="maplink" href="${mapsUrl(one)}" target="_blank" rel="noopener">Abrir en Maps ↗</a></div>`;
+  $("#mapPop").classList.add("on");
+});
+$("#popX").onclick=()=>$("#mapPop").classList.remove("on");
+addEventListener("resize",()=>drawMap(visibles()));
+
+/* ==================== INFORME POR DISTRITO ==================== */
+let sortKey="n", sortAsc=false, fichaDist="";
+function statsDistrito(){
+  const A=ALL(),m={};
+  A.forEach(r=>{
+    const s=m[r.dist]||(m[r.dist]={dist:r.dist,n:0,crit:0,ap:0,dias:0,ab:0,tipos:{}});
+    s.n++;if(r.sev===3)s.crit++;s.ap+=likeCount(r);s.tipos[r.tipo]=(s.tipos[r.tipo]||0)+1;
+    if(r.estado!=="resuelto"){s.dias+=diasHabiles(r.ts);s.ab++;}
+  });
+  return Object.values(m).map(s=>{
+    const t=Object.entries(s.tipos).sort((a,b)=>b[1]-a[1])[0];
+    const al=AUT[s.dist];
+    return{...s,dias:s.ab?Math.round(s.dias/s.ab):0,tipo:t?T[t[0]].l:"—",alc:al&&al.a?al.a:""};
+  });
+}
+function renderTabla(){
+  const rows=statsDistrito().sort((a,b)=>{
+    const x=a[sortKey],y=b[sortKey];
+    const c=typeof x==="string"?String(x).localeCompare(String(y),"es"):(x-y);
+    return sortAsc?c:-c;
+  });
+  const mx=Math.max(1,...rows.map(r=>r.n));
+  $("#tblBody").innerHTML=rows.map(r=>`<tr data-d="${esc(r.dist)}">
+    <td><b>${esc(r.dist)}</b></td>
+    <td class="num">${fmt(r.n)}<div class="mini"><i style="width:${(r.n/mx*100).toFixed(1)}%"></i></div></td>
+    <td class="num crit">${fmt(r.crit)}</td>
+    <td class="num">${fmt(r.ap)}</td>
+    <td class="num">${fmt(r.dias)}</td>
+    <td>${esc(r.tipo)}</td>
+    <td>${r.alc?esc(r.alc):'<span class="muted">por verificar</span>'}</td></tr>`).join("");
+  $$(".tbl th").forEach(th=>{th.classList.toggle("sorted",th.dataset.s===sortKey&&!sortAsc);th.classList.toggle("asc",th.dataset.s===sortKey&&sortAsc);});
+}
+$$(".tbl th").forEach(th=>th.addEventListener("click",()=>{
+  const k=th.dataset.s; if(sortKey===k)sortAsc=!sortAsc; else {sortKey=k;sortAsc=(k==="dist"||k==="tipo"||k==="alc");}
+  renderTabla();
+}));
+$("#tblBody").addEventListener("click",e=>{const tr=e.target.closest("tr");if(tr)abrirFicha(tr.dataset.d);});
+
+function autHtml(d){
+  const a=AUT[d]||{}, met=(d==="Cercado de Lima");
+  const bad=a.v===2?'<span class="badge badge--ok">Confirmado con fuente 2026</span>'
+          :a.v===1?'<span class="badge badge--wa">Dato de inicio de gestión — verificar</span>'
+          :'<span class="badge badge--no">Sin dato — por verificar</span>';
+  return `<div class="aut__top">
+    <div style="flex:1;min-width:220px">
+      <span class="rol">${met?"Alcalde metropolitano de Lima":"Alcalde distrital"} · gestión 2023–2026${Date.now()>=CAMBIO_GESTION?" (concluida)":""}</span>
+      <h3>${a.a?esc(a.a):"Por verificar"}</h3>
+      <div class="small" style="color:#8E939C">${esc(d)}${a.p?" · "+esc(a.p):""}</div>
+      ${bad}
+      ${a.n?`<p>${esc(a.n)}</p>`:`<p>Completa este registro con el dato oficial. La fuente autorizada es InfoGob del JNE.</p>`}
+    </div>
+    <div style="display:flex;flex-direction:column;gap:8px">
+      <button class="btn btn--senal btn--sm" id="btnEdit">Editar autoridad</button>
+      <a class="btn btn--ghost btn--sm" style="color:var(--pintura)" href="https://infogob.jne.gob.pe/" target="_blank" rel="noopener">Verificar en InfoGob ↗</a>
+    </div></div>`;
+}
+function renderAut(d){
+  d=d||fichaDist||"Cercado de Lima";
+  const s=statsDistrito().find(x=>x.dist===d)||{n:0,crit:0,ap:0,dias:0};
+  $("#autCard").innerHTML=autHtml(d)+
+    `<div class="aut__stats">
+      <div class="aut__stat"><b>${fmt(s.n)}</b><span>Reportes</span></div>
+      <div class="aut__stat"><b style="color:var(--cono)">${fmt(s.crit)}</b><span>Críticos</span></div>
+      <div class="aut__stat"><b style="color:var(--senal)">${fmt(s.ap)}</b><span>Apoyos</span></div>
+      <div class="aut__stat"><b>${fmt(s.dias)}</b><span>Días prom.</span></div>
+    </div>
+    <div class="editor" id="editor">
+      <div class="grid2">
+        <div class="field"><label>Nombre del alcalde</label><input class="inp" id="eNom" value="${esc((AUT[d]||{}).a||"")}"></div>
+        <div class="field"><label>Organización política</label><input class="inp" id="ePar" value="${esc((AUT[d]||{}).p||"")}"></div>
+      </div>
+      <div class="field"><label>Nota o fuente</label><input class="inp" id="eNot" value="${esc((AUT[d]||{}).n||"")}"></div>
+      <div class="toolbar"><button class="btn btn--cono btn--sm" id="eSave">Guardar</button><button class="btn btn--ghost btn--sm" style="color:var(--pintura)" id="eCancel">Cancelar</button></div>
+    </div>`;
+  $("#btnEdit").onclick=()=>$("#editor").classList.toggle("on");
+  $("#eCancel").onclick=()=>$("#editor").classList.remove("on");
+  $("#eSave").onclick=async()=>{
+    const n=$("#eNom").value.trim();
+    AUT[d]=Object.assign({},AUT[d],{a:n,p:$("#ePar").value.trim(),n:$("#eNot").value.trim(),v:n?(AUT[d]&&AUT[d].v===2?2:1):0,edit:1});
+    await persistAut(); renderAut(d); renderTabla(); renderRank(false); genEscrito();
+    toast("Autoridad actualizada para "+d+".");
+  };
+}
+function abrirFicha(d){
+  if(!d)return;
+  fichaDist=d; renderAut(d);
+  const A=ALL().filter(r=>r.dist===d), s=statsDistrito().find(x=>x.dist===d);
+  const pt={};A.forEach(r=>pt[r.tipo]=(pt[r.tipo]||0)+1);
+  const top=A.slice().sort((a,b)=>likeCount(b)-likeCount(a)||b.sev-a.sev).slice(0,5);
+  const a=AUT[d]||{};
+  $("#ficha").innerHTML=`<span class="plate">Ficha del distrito</span>
+    <h3 style="margin-top:14px">${esc(d)}</h3>
+    <div class="small muted">Responsable: <b>${a.a?esc(a.a):"por verificar"}</b>${a.p?" · "+esc(a.p):""} · gestión hasta el 31 de diciembre de 2026</div>
+    <div class="ficha__g">
+      <div class="ficha__c"><b>${fmt(s?s.n:0)}</b><span>Reportes</span></div>
+      <div class="ficha__c"><b style="color:var(--cono)">${fmt(s?s.crit:0)}</b><span>Críticos</span></div>
+      <div class="ficha__c"><b style="color:var(--senal)">${fmt(s?s.ap:0)}</b><span>Apoyos</span></div>
+      <div class="ficha__c"><b>${fmt(s?s.dias:0)}</b><span>Días hábiles prom.</span></div>
+    </div>
+    <h4 class="h-md" style="font-size:15px;margin-bottom:10px">Composición por tipo</h4>
+    <div class="bars" style="margin-bottom:18px">${Object.entries(pt).sort((x,y)=>y[1]-x[1]).map(([k,v])=>{
+      const mx=Math.max(...Object.values(pt));
+      return `<div class="bar"><span class="bar__n" style="color:var(--gris)">${T[k].l}</span><span class="bar__track" style="background:rgba(18,21,26,.1)"><i class="bar__t" style="width:${(v/mx*100).toFixed(1)}%;background:${T[k].c}"></i></span><span class="bar__v" style="color:var(--gris)">${v}</span></div>`;
+    }).join("")}</div>
+    <h4 class="h-md" style="font-size:15px;margin-bottom:10px">Puntos más apoyados</h4>
+    <ol style="margin-left:18px;font-size:13.5px;line-height:1.7">${top.map(r=>
+      `<li><b>${T[r.tipo].l}</b> — ${esc(r.dir||"sin referencia")} · ${fmt(likeCount(r))} apoyos · ${SEVL[r.sev]} · <a class="maplink" href="${mapsUrl(r)}" target="_blank" rel="noopener">Maps ↗</a></li>`).join("")||"<li>Sin reportes.</li>"}</ol>
+    <div class="toolbar" style="margin-top:18px">
+      <button class="btn btn--cono btn--sm" data-ficha-esc="${esc(d)}">Generar escrito para este distrito</button>
+      <button class="btn btn--ghost btn--sm" style="color:var(--tinta)" data-ficha-cerrar>Cerrar ficha</button>
+    </div>`;
+  $("#ficha").classList.add("on");
+  $("#ficha").scrollIntoView({behavior:"smooth",block:"nearest"});
+}
+document.addEventListener("click",e=>{
+  if(e.target.closest("[data-ficha-cerrar]"))$("#ficha").classList.remove("on");
+  const g=e.target.closest("[data-ficha-esc]");
+  if(g){
+    const d=g.dataset.fichaEsc, a=AUT[d]||{};
+    $("#gEnt").value=(d==="Cercado de Lima"?"Municipalidad Metropolitana de Lima":"Municipalidad Distrital de "+d);
+    genEscrito(); $("#gen").scrollIntoView({behavior:"smooth"});
+  }
+});
+
+/* informes descargables */
+$("#btnInf").onclick=()=>{
+  const rows=statsDistrito().sort((a,b)=>b.n-a.n), A=ALL();
+  const l=[];
+  l.push("# Informe ciudadano de la vía pública — Huecómetro");
+  l.push("");
+  l.push("Generado el "+new Date().toLocaleString("es-PE"));
+  l.push("");
+  l.push("Total de reportes: "+A.length+" · Apoyos ciudadanos: "+A.reduce((s,r)=>s+likeCount(r),0)+" · Distritos con reportes: "+rows.length);
+  l.push("");
+  l.push("| Distrito | Reportes | Críticos | Apoyos | Días hábiles prom. | Tipo dominante | Alcalde responsable |");
+  l.push("|---|---:|---:|---:|---:|---|---|");
+  rows.forEach(r=>l.push("| "+r.dist+" | "+r.n+" | "+r.crit+" | "+r.ap+" | "+r.dias+" | "+r.tipo+" | "+(r.alc||"por verificar")+" |"));
+  l.push("");
+  l.push("## Puntos más apoyados de la ciudad");
+  l.push("");
+  ordenar(A).slice(0,15).forEach((r,i)=>{
+    l.push((i+1)+". **"+T[r.tipo].l+"** — "+r.dist+(r.dir?", "+r.dir:"")+" · "+SEVL[r.sev]+" · "+likeCount(r)+" apoyos · "+diasHabiles(r.ts)+" días hábiles · "+mapsUrl(r));
+  });
+  l.push("");
+  l.push("---");
+  l.push("");
+  l.push("Los nombres de las autoridades provienen de un registro editable y algunos están pendientes de verificación en InfoGob (JNE). El conjunto puede incluir reportes de demostración; revísalo antes de difundir.");
+  download("informe-huecometro-"+new Date().toISOString().slice(0,10)+".md",l.join("\n"),"text/markdown;charset=utf-8");
+};
+$("#btnInfCsv").onclick=()=>{
+  const rows=statsDistrito().sort((a,b)=>b.n-a.n);
+  const head=["distrito","reportes","criticos","apoyos","dias_habiles_promedio","tipo_dominante","alcalde"];
+  const csv=[head.join(",")].concat(rows.map(r=>[r.dist,r.n,r.crit,r.ap,r.dias,r.tipo,r.alc||"por verificar"].map(v=>`"${String(v).replace(/"/g,'""')}"`).join(","))).join("\n");
+  download("informe-distritos.csv","\uFEFF"+csv,"text/csv;charset=utf-8");
+};
+$("#btnAutExp").onclick=()=>download("autoridades.json",JSON.stringify(AUT,null,2),"application/json");
+$("#btnAutImp").onclick=()=>$("#autFile").click();
+$("#autFile").addEventListener("change",e=>{
+  const f=e.target.files&&e.target.files[0];if(!f)return;
+  const rd=new FileReader();
+  rd.onload=async()=>{
+    try{
+      const o=JSON.parse(rd.result);
+      if(!o||typeof o!=="object")throw new Error("formato");
+      Object.keys(o).forEach(k=>{const v=o[k];if(v&&typeof v==="object")AUT[k]=Object.assign({},AUT[k],{a:v.a||v.alcalde||"",p:v.p||v.partido||"",n:v.n||v.nota||"",v:v.v!=null?v.v:1});});
+      await persistAut();renderAut(fichaDist);renderTabla();renderRank(false);
+      toast("Autoridades importadas: "+Object.keys(o).length+" distritos.");
+    }catch(err){toast("El archivo no tiene el formato esperado.");}
+    e.target.value="";
+  };
+  rd.readAsText(f);
+});
+
+/* ==================== DESCARGAS DASHBOARD ==================== */
+$("#btnCsv").onclick=()=>{
+  const V=visibles();
+  const head=["id","fecha","tipo","gravedad","distrito","lat","lng","enlace_maps","tipo_via","referencia","apoyos","estado","es_demo"];
+  const rows=V.map(r=>[r.id,new Date(r.ts).toISOString().slice(0,10),T[r.tipo].l,SEVL[r.sev],r.dist,r.lat,r.lng,mapsUrl(r),r.via,r.dir||"",likeCount(r),r.estado,r.demo?"si":"no"]);
+  download("huecometro-reportes.csv","\uFEFF"+[head.join(",")].concat(rows.map(r=>r.map(v=>`"${String(v).replace(/"/g,'""')}"`).join(","))).join("\n"),"text/csv;charset=utf-8");
+};
+$("#btnJson").onclick=()=>download("huecometro-reportes.json",JSON.stringify(visibles().map(({foto,...r})=>({...r,apoyos:likeCount(r),maps:mapsUrl(r)})),null,2),"application/json");
+
+/* ==================== RECLAMAR ==================== */
+$("#wizard").innerHTML=RESP.map(r=>`<button class="wq" data-r="${r.id}"><svg><use href="#${r.ic}"/></svg><span><b>${r.t}</b><small>${r.s}</small></span></button>`).join("");
+$("#wizard").addEventListener("click",e=>{
+  const b=e.target.closest(".wq");if(!b)return;
+  $$(".wq").forEach(x=>x.classList.remove("on"));b.classList.add("on");
+  const r=RESP.find(x=>x.id===b.dataset.r);
+  $("#respBox").innerHTML=`<p class="eyebrow">Responde</p><h4>${r.e}</h4><p>${r.p}</p><ul>${r.l.map(i=>`<li>${i}</li>`).join("")}</ul>`;
+  $("#answer").classList.add("on");
+  if(!$("#gEnt").value)$("#gEnt").value=r.e.replace(/ · .*$/,"");
+  genEscrito();
+});
+
+function llenarPuntos(){
+  const mios=POOL.filter(r=>MIOS.includes(r.id));
+  $("#gPunto").innerHTML=`<option value="">— elige uno de tus reportes —</option>`+mios.map(r=>`<option value="${r.id}">${r.id} · ${T[r.tipo].l} · ${esc(r.dist)}</option>`).join("");
+}
+function hoyLargo(){const M=["enero","febrero","marzo","abril","mayo","junio","julio","agosto","septiembre","octubre","noviembre","diciembre"],d=new Date();return d.getDate()+" de "+M[d.getMonth()]+" de "+d.getFullYear();}
+function genEscrito(){
+  const nom=$("#gNom").value.trim()||"[NOMBRES Y APELLIDOS]",dni=$("#gDni").value.trim()||"[DNI]",
+        dom=$("#gDom").value.trim()||"[DOMICILIO]",mail=$("#gMail").value.trim()||"[CORREO ELECTRÓNICO]",
+        ent=$("#gEnt").value.trim()||"[ENTIDAD COMPETENTE]";
+  const r=POOL.find(x=>x.id===$("#gPunto").value);
+  const dist=r?r.dist:"[DISTRITO]", a=AUT[dist]||{};
+  const dest=a.a?"SEÑOR(A) ALCALDE(SA)\n"+ent.toUpperCase()+"\n(Sr./Sra. "+a.a+")":"SEÑOR(A) ALCALDE(SA)\n"+ent.toUpperCase();
+  const lugar=r?(r.dir||"["+r.dist+", referencia por precisar]"):"[DIRECCIÓN EXACTA DEL PUNTO]";
+  const tipo=r?T[r.tipo].l.toLowerCase():"[bache / semáforo malogrado / vereda rota]";
+  const coord=r?r.lat+", "+r.lng:"[COORDENADAS]", grav=r?SEVL[r.sev].toLowerCase():"[gravedad]";
+  const cod=r?r.id:"[CÓDIGO DE REPORTE]", fech=r?new Date(r.ts).toLocaleDateString("es-PE"):"[FECHA]";
+  const ap=r?likeCount(r):0;
+  const maps=r?mapsUrl(r):"[ENLACE DE UBICACIÓN]";
+  const respaldo=ap>0?"\n4. El punto cuenta con "+ap+" apoyo(s) de vecinos registrados en la plataforma ciudadana, lo que evidencia que el riesgo afecta a un colectivo y no a un caso aislado.":"";
+
+  let t;
+  if($("#gTipoDoc").value==="queja"){
+t=`SUMILLA: Formulo QUEJA POR DEFECTO DE TRAMITACIÓN por infracción del plazo legal.
+
+SEÑOR(A) [CARGO DEL SUPERIOR JERÁRQUICO — p. ej. Gerente Municipal]
+${ent.toUpperCase()}
+
+${nom}, identificado(a) con DNI N° ${dni}, con domicilio en ${dom} y correo electrónico ${mail} para efectos de notificación, ante usted respetuosamente me presento y digo:
+
+I. PETITORIO
+Formulo queja por defecto de tramitación contra la unidad orgánica que viene tramitando mi solicitud, por haberse infringido el plazo legal para resolver, a fin de que se dicten las medidas correctivas correspondientes y se me otorgue respuesta escrita.
+
+II. FUNDAMENTOS DE HECHO
+1. Con fecha [FECHA DE PRESENTACIÓN] presenté ante su entidad la solicitud registrada con Expediente N° [NÚMERO DE EXPEDIENTE], por la cual pedí la intervención sobre ${tipo} ubicado en ${lugar}, distrito de ${dist}.
+2. A la fecha ha transcurrido en exceso el plazo de treinta (30) días hábiles previsto para los procedimientos de evaluación previa, sin que se me haya notificado pronunciamiento alguno.
+3. La omisión mantiene un riesgo vigente para la seguridad de conductores y peatones en la vía señalada.${respaldo}
+
+III. FUNDAMENTOS DE DERECHO
+- Artículo 2, inciso 20, de la Constitución Política del Perú: derecho de petición ante la autoridad competente y a obtener respuesta.
+- TUO de la Ley N° 27444, Ley del Procedimiento Administrativo General: queja por defectos de tramitación, en especial por infracción de los plazos legalmente establecidos, que se presenta ante el superior jerárquico de la autoridad que tramita el procedimiento y se resuelve en tres (3) días hábiles.
+  (Verifica la numeración vigente del artículo en el TUO aprobado por D.S. 006-2026-JUS.)
+
+IV. MEDIOS PROBATORIOS Y ANEXOS
+1-A. Copia de mi Documento Nacional de Identidad.
+1-B. Cargo de la solicitud presentada con fecha [FECHA], que acredita el inicio del cómputo del plazo.
+1-C. Ficha georreferenciada del reporte ciudadano ${cod} (coordenadas ${coord}; ubicación: ${maps}).
+
+POR TANTO:
+Pido a usted declarar FUNDADA la presente queja y disponer las medidas correctivas que correspondan.
+
+${dist}, ${hoyLargo()}
+
+
+_______________________________
+${nom}
+DNI N° ${dni}`;
+  }else{
+t=`SUMILLA: SOLICITO INTERVENCIÓN INMEDIATA POR ${tipo.toUpperCase()} EN LA VÍA PÚBLICA
+
+${dest}
+
+${nom}, identificado(a) con DNI N° ${dni}, con domicilio en ${dom} y correo electrónico ${mail} para efectos de notificación, ante usted respetuosamente me presento y digo:
+
+I. PETITORIO
+Solicito que su representada disponga la inspección técnica y la reparación de ${tipo} ubicado en ${lugar}, distrito de ${dist}, así como la señalización preventiva del punto mientras se ejecuta la intervención.
+
+II. FUNDAMENTOS DE HECHO
+1. En la ubicación señalada existe ${tipo}, de gravedad ${grav}, verificado y registrado el ${fech} con código de reporte ciudadano ${cod}, coordenadas ${coord} y ubicación consultable en ${maps}.
+2. La condición actual de la vía representa un riesgo concreto para conductores, motociclistas y peatones, y ha generado o puede generar daños materiales y personales.
+3. A la fecha, el punto no ha sido intervenido pese al tiempo transcurrido.${respaldo}
+
+III. FUNDAMENTOS DE DERECHO
+- Artículo 2, inciso 20, de la Constitución Política del Perú: derecho de petición ante la autoridad competente y a obtener respuesta por escrito dentro del plazo legal.
+- TUO de la Ley N° 27444, Ley del Procedimiento Administrativo General: régimen del procedimiento administrativo, requisitos de los escritos y plazo máximo de treinta (30) días hábiles para resolver en procedimientos de evaluación previa.
+  (Verifica la numeración vigente del artículo en el TUO aprobado por D.S. 006-2026-JUS.)
+- Ley N° 27972, Ley Orgánica de Municipalidades, en lo referido a las competencias sobre vialidad y ornato en la jurisdicción.
+
+IV. MEDIOS PROBATORIOS Y ANEXOS
+1-A. Copia de mi Documento Nacional de Identidad.
+1-B. Registro fotográfico del punto con fecha de captura.
+1-C. Ficha georreferenciada del reporte ciudadano ${cod}.
+
+POR TANTO:
+Pido a usted acceder a mi solicitud y disponer la atención del punto reportado, notificándome por escrito las acciones adoptadas y el cronograma de intervención. En caso su representada no sea competente, solicito expresamente que el presente escrito sea derivado a la entidad que corresponda, comunicándomelo.
+
+${dist}, ${hoyLargo()}
+
+
+_______________________________
+${nom}
+DNI N° ${dni}`;
+  }
+  $("#gOut").value=t;
+}
+["gNom","gDni","gDom","gMail","gEnt","gPunto","gTipoDoc"].forEach(id=>{const el=$("#"+id);el.addEventListener("input",genEscrito);el.addEventListener("change",genEscrito);});
+$("#btnCopy").onclick=async()=>{try{await navigator.clipboard.writeText($("#gOut").value);toast("Escrito copiado.");}catch(e){$("#gOut").select();document.execCommand("copy");toast("Escrito copiado.");}};
+$("#btnTxt").onclick=()=>download("escrito-huecometro.txt",$("#gOut").value);
+
+/* ==================== ENLACES + REVEAL ==================== */
+$("#links").innerHTML=ENLACES.map(l=>`<a class="link${l.video?" link--video":""}" href="${l.u}" target="_blank" rel="noopener noreferrer"><span><span class="link__k">${l.k}</span><b>${l.t}</b><p>${l.d}</p></span><span class="link__arrow">↗</span></a>`).join("");
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("on");io.unobserve(e.target);}}),{threshold:.1});
+$$(".rv").forEach((el,i)=>{el.style.transitionDelay=(i%4*60)+"ms";io.observe(el);});
+
+/* ==================== ARRANQUE ==================== */
+function renderAll(){renderKpis();renderDash();renderRank(true);renderTabla();renderAut(fichaDist);}
+(async function init(){
+  AUT=Object.assign({},AUT_SEED);
+  try{
+    if(await initFirebase()){
+      BACKEND="firebase";
+      await loadRemote();
+      $("#pill").classList.add("on");$("#pillTxt").textContent="Firebase";
+      $("#storeNote").innerHTML="<b>Firebase conectado.</b> Los reportes y apoyos se guardan en tu proyecto de Firestore y se sincronizan en vivo entre todos los dispositivos.";
+    }
+  }catch(e){ console.warn("Firebase no disponible:",e); }
+  if(BACKEND!=="firebase"){
+    if(hayLocalStorage()){
+      BACKEND="local";
+      $("#pillTxt").textContent="Este equipo";
+      $("#storeNote").innerHTML="<b>Fase de prueba.</b> Todavía no hay base de datos compartida: tus reportes y apoyos se guardan en este navegador y no los ven otras personas. En cuanto conectemos Firebase, los reportes pasarán a ser públicos y se sincronizarán entre todos los dispositivos. Mientras tanto, descarga el CSV si no quieres perder lo que registres.";
+    }else{
+      $("#pillTxt").textContent="Sin guardar";
+      $("#storeNote").innerHTML="<b>Modo temporal.</b> Tu navegador no permite guardar datos de este sitio, así que lo que registres vive solo mientras esta pestaña esté abierta. Descarga el CSV antes de cerrar.";
+    }
+    const p=await lsGet(KP,true); if(Array.isArray(p))POOL=p;
+    const a=await lsGet(KA,true); if(a&&typeof a==="object")AUT=Object.assign({},AUT_SEED,a);
+  }
+  const m=await lsGet(KM,false); if(Array.isArray(m))MIOS=m;
+  const l=await lsGet(KL,false); if(Array.isArray(l))LIKES=l;
+  llenarPuntos(); genEscrito(); renderAll();
+})();
+})();
+</script>
+</body>
+</html>
