@@ -5,123 +5,71 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Alertas de participación ciudadana · POLITON</title>
 <meta name="description" content="Elecciones, normas y espacios de participación ciudadana en el Perú: qué puedes hacer y hasta cuándo.">
+<script>try{var t=localStorage.getItem("tema");if(t)document.documentElement.setAttribute("data-theme",t);}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Fraunces:opsz,wght@9..144,700&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#f7f5f0;--card:#fff;--ink:#1d1b18;--muted:#625d55;--line:#e3ded4;--accent:#c53030;--soft:#fbf3e6;--chip:#efebe3}
-@media (prefers-color-scheme:dark){:root{--bg:#141311;--card:#1e1c19;--ink:#f1ede6;--muted:#a8a197;--line:#35312b;--accent:#f56565;--soft:#2a241b;--chip:#2a2723}}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Source Sans 3",system-ui,sans-serif}
-a{color:inherit}
-.wrap{max-width:1040px;margin:0 auto;padding:0 16px}
-header{padding:40px 0 24px;border-bottom:1px solid var(--line)}
-.marca{font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:13px;color:var(--accent)}
-h1{font-family:Fraunces,Georgia,serif;font-size:clamp(30px,5vw,46px);line-height:1.1;margin:8px 0 10px}
-.lead{color:var(--muted);max-width:640px;margin:0}
-h2{font-family:Fraunces,Georgia,serif;font-size:24px;margin:36px 0 14px}
-.semana{display:grid;gap:10px}
-.accion{background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:flex;gap:12px;align-items:flex-start}
-.accion b{white-space:nowrap;color:var(--accent)}
-.filtros{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 18px}
-.filtros button{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:6px 12px;font:inherit;font-size:14px;cursor:pointer}
-.filtros button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:10px}
-.card.dest{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent) inset}
-.cat{font-size:13px;font-weight:600;display:flex;gap:6px;align-items:center;flex-wrap:wrap}
-.cat .pill{background:var(--chip);border-radius:999px;padding:2px 9px}
-.card h3{margin:0;font-size:19px;line-height:1.3}
-.meta{font-size:14px;color:var(--muted)}
-.card p{margin:0}
-.participa{background:var(--soft);border-left:4px solid var(--accent);border-radius:8px;padding:10px 12px;font-size:15px}
-.participa strong{display:block;font-size:13px;text-transform:uppercase;letter-spacing:.05em;color:var(--accent)}
-.rel{font-size:14px;margin:0;padding-left:18px;color:var(--muted)}
-.fuente{font-weight:600;font-size:15px;margin-top:auto}
-table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:15px}
-th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
-th{font-size:13px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
-.tabla{overflow-x:auto}
-.vacio{color:var(--muted)}
-footer{margin:48px 0 32px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
-@media (max-width:560px){.accion{flex-direction:column;gap:2px}.grid{grid-template-columns:1fr}}
-</style>
+<link rel="stylesheet" href="assets/estilos.css">
 </head>
 <body>
 <header><div class="wrap">
-  <div class="marca">POLITON · Fortaleciendo la Democracia</div>
+  <div class="top">
+    <div class="marca">POLITON · Fortaleciendo la Democracia</div>
+    <button class="tema" id="tema" type="button" aria-label="Cambiar entre modo día y noche">🌙 Noche</button>
+  </div>
   <h1>Alertas de participación ciudadana</h1>
   <p class="lead">Elecciones, normas y espacios para participar en las decisiones públicas del Perú. Cada alerta te dice qué puedes hacer y hasta cuándo.</p>
+  <nav class="menu" aria-label="Secciones">
+    <a href="#semana-h">Esta semana</a><a href="#agenda-h">Agenda</a><a href="#alertas-h">Alertas</a><a href="#noticias-h">Noticias</a><a href="#boletin-h">Boletín del día</a><a href="#suscribete-h">Suscríbete</a><a href="#tareas-h">Cómo se actualiza</a>
+  </nav>
 </div></header>
 
 <main class="wrap">
-  <section><h2>🙋 Participa esta semana</h2><div id="semana" class="semana"></div></section>
-  <section><h2>📅 Agenda de eventos</h2><div class="tabla"><table><thead><tr><th>Fecha</th><th>Evento</th><th>Lugar y modalidad</th><th>Dirigido a</th></tr></thead><tbody id="agenda"></tbody></table></div></section>
-  <section><h2>Alertas</h2><div id="filtros" class="filtros" role="group" aria-label="Filtrar por categoría"></div><div id="alertas" class="grid"></div></section>
-  <section><h2>📰 Noticias</h2><div id="noticias" class="grid"></div></section>
+  <section><h2 id="semana-h">🙋 Participa esta semana</h2><div id="semana" class="semana"></div></section>
+
+  <section><h2 id="agenda-h">📅 Agenda de eventos</h2><div class="tabla"><table><thead><tr><th>Fecha</th><th>Evento</th><th>Lugar y modalidad</th><th>Dirigido a</th></tr></thead><tbody id="agenda"></tbody></table></div></section>
+
+  <section><h2 id="alertas-h">Alertas</h2><div id="filtros" class="filtros" role="group" aria-label="Filtrar por categoría"></div><div id="alertas" class="grid"></div></section>
+
+  <section><h2 id="noticias-h">📰 Noticias</h2><div id="noticias" class="grid"></div></section>
+
+  <section>
+    <h2 id="boletin-h">🗞️ Boletín del día</h2>
+    <div class="boletin-sel"><label for="boletin-fecha">Edición:</label><select id="boletin-fecha"></select></div>
+    <article id="boletin" class="boletin"><p class="vacio">Cargando…</p></article>
+  </section>
+
+  <section>
+    <h2 id="suscribete-h">✉️ Recibe las alertas en tu correo</h2>
+    <div class="suscribir">
+      <p style="margin:0">Deja tu correo y te avisaremos de elecciones, plazos y espacios para participar. Puedes darte de baja cuando quieras.</p>
+      <form id="form-suscribir" novalidate>
+        <input type="email" name="email" id="email" placeholder="tu@correo.com" required autocomplete="email" aria-label="Correo electrónico">
+        <input type="text" name="sitio" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button class="btn" type="submit">Suscribirme</button>
+        <label class="ok"><input type="checkbox" name="acepto" id="acepto" required> Acepto que POLITON use mi correo solo para enviarme estas alertas.</label>
+      </form>
+      <div id="suscribir-msg" class="msg" role="status"></div>
+    </div>
+  </section>
+
+  <section>
+    <h2 id="tareas-h">⚙️ Cómo se actualiza esta web</h2>
+    <div id="tareas" class="tareas"></div>
+  </section>
 </main>
 
 <footer class="wrap">Elaborado por POLITON con información de El Peruano, JNE, ONPE, RENIEC, Poder Judicial y otras fuentes oficiales. Verifica siempre plazos y requisitos en la fuente.</footer>
 
+<button class="bot-btn" id="bot-btn" type="button" aria-expanded="false" aria-controls="bot">💬 ¿Preguntas?</button>
+<div class="bot" id="bot" role="dialog" aria-label="Asistente de participación">
+  <div class="bot-head"><span>Asistente POLITON</span><button type="button" id="bot-cerrar" aria-label="Cerrar">×</button></div>
+  <div class="bot-log" id="bot-log" aria-live="polite"></div>
+  <div class="b-sug" id="bot-sug"></div>
+  <form id="bot-form"><input type="text" id="bot-in" placeholder="Escribe tu pregunta o una palabra (p. ej. Arequipa)" aria-label="Tu pregunta"><button class="btn" type="submit">Enviar</button></form>
+</div>
+
 <script src="assets/contenido.js"></script>
-<script>
-(function(){
-  const $ = s => document.querySelector(s);
-  const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-  const MESES = ["ene","feb","mar","abr","may","jun","jul","ago","set","oct","nov","dic"];
-  const fecha = f => { if(!f) return ""; const [a,m,d] = f.split("-").map(Number); return `${d} ${MESES[m-1]} ${a}`; };
-  const hoy = new Date(); hoy.setHours(0,0,0,0);
-  const dias = f => f ? Math.round((new Date(f+"T00:00:00") - hoy)/864e5) : null;
-  const cat = id => (window.CATEGORIAS||{})[id] || {nombre:id, icono:"•", color:"#555"};
-  let todas = [], filtro = "";
-
-  function tarjeta(a){
-    const c = cat(a.categoria);
-    const rel = (a.relacionados||[]).filter(r=>r.enlace).map(r=>`<li><a href="${esc(r.enlace)}" target="_blank" rel="noopener">${esc(r.titulo)}</a> · ${esc(r.fuente)}</li>`).join("");
-    const meta = [a.entidad, a.lugar, a.fecha_clave ? `${a.fecha_clave_texto||"Fecha clave"}: ${fecha(a.fecha_clave)}` : "", a.hora, a.modalidad].filter(Boolean).map(esc).join(" · ");
-    return `<article class="card${a.destacado?" dest":""}">
-      <div class="cat" style="color:${c.color}"><span>${c.icono} ${esc(c.nombre)}</span><span class="pill">${esc((window.TIPOS||{})[a.tipo]||a.tipo)}</span>${a.actualizado?`<span class="pill">Actualizado ${fecha(a.actualizado)}</span>`:""}</div>
-      <h3>${esc(a.titulo)}</h3>
-      <div class="meta">${meta}</div>
-      <p>${esc(a.resumen)}</p>
-      ${a.como_participar?`<div class="participa"><strong>Cómo participar</strong>${esc(a.como_participar)}</div>`:""}
-      ${a.dirigido_a?`<div class="meta">Dirigido a: ${esc(a.dirigido_a)}</div>`:""}
-      ${rel?`<div class="meta">También informan:</div><ul class="rel">${rel}</ul>`:""}
-      <a class="fuente" href="${esc(a.enlace)}" target="_blank" rel="noopener">Ver fuente: ${esc(a.fuente)}${a.norma?` · ${esc(a.norma)}`:""} →</a>
-    </article>`;
-  }
-
-  function orden(a,b){
-    if(a.destacado!==b.destacado) return a.destacado?-1:1;
-    const da=dias(a.fecha_clave), db=dias(b.fecha_clave);
-    const fa = da!==null && da>=0, fb = db!==null && db>=0;
-    if(fa!==fb) return fa?-1:1;
-    if(fa&&fb) return da-db;
-    return (b.actualizado||b.agregado||"").localeCompare(a.actualizado||a.agregado||"");
-  }
-
-  function pintar(){
-    const alertas = todas.filter(a=>a.tipo!=="noticia" && (!filtro || a.categoria===filtro)).sort(orden);
-    $("#alertas").innerHTML = alertas.map(tarjeta).join("") || `<p class="vacio">No hay alertas en esta categoría.</p>`;
-    const noticias = todas.filter(a=>a.tipo==="noticia" && (!filtro || a.categoria===filtro)).sort((a,b)=>(b.actualizado||b.agregado).localeCompare(a.actualizado||a.agregado));
-    $("#noticias").innerHTML = noticias.map(tarjeta).join("") || `<p class="vacio">Sin noticias por ahora.</p>`;
-  }
-
-  function filtros(){
-    const usadas = [...new Set(todas.map(a=>a.categoria))];
-    const btn = (id,txt) => `<button type="button" data-cat="${esc(id)}" aria-pressed="${filtro===id}">${txt}</button>`;
-    $("#filtros").innerHTML = btn("","Todas") + usadas.map(id=>btn(id, `${cat(id).icono} ${esc(cat(id).nombre)}`)).join("");
-    $("#filtros").querySelectorAll("button").forEach(b=>b.onclick=()=>{filtro=b.dataset.cat; filtros(); pintar();});
-  }
-
-  fetch("datos/alertas.json",{cache:"no-store"}).then(r=>r.json()).then(datos=>{
-    todas = datos;
-    const semana = todas.filter(a=>{const d=dias(a.fecha_clave); return d!==null && d>=0 && d<=7 && a.como_participar;}).sort((a,b)=>a.fecha_clave.localeCompare(b.fecha_clave)).slice(0,5);
-    $("#semana").innerHTML = semana.map(a=>`<div class="accion"><b>${fecha(a.fecha_clave)}</b><span>${esc(a.como_participar)} <a href="${esc(a.enlace)}" target="_blank" rel="noopener">(${esc(a.titulo)})</a></span></div>`).join("") || `<p class="vacio">No hay plazos en los próximos 7 días. Revisa la agenda y las alertas.</p>`;
-    const eventos = todas.filter(a=>a.tipo==="evento" && dias(a.fecha_clave)!==null && dias(a.fecha_clave)>=0).sort((a,b)=>a.fecha_clave.localeCompare(b.fecha_clave));
-    $("#agenda").innerHTML = eventos.map(a=>`<tr><td>${fecha(a.fecha_clave)}${a.hora?`<br>${esc(a.hora)}`:""}</td><td><a href="${esc(a.enlace)}" target="_blank" rel="noopener">${esc(a.titulo)}</a></td><td>${esc(a.lugar)}${a.modalidad?` · ${esc(a.modalidad)}`:""}</td><td>${esc(a.dirigido_a||"Público en general")}</td></tr>`).join("") || `<tr><td colspan="4" class="vacio">No hay eventos próximos registrados.</td></tr>`;
-    filtros(); pintar();
-  }).catch(()=>{ $("#alertas").innerHTML = `<p class="vacio">No se pudieron cargar las alertas.</p>`; });
-})();
-</script>
+<script src="assets/app.js"></script>
+<script src="assets/chatbot.js"></script>
 </body>
 </html>
