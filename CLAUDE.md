@@ -31,6 +31,13 @@ presupuesto, rendicion, concertacion, vecinal, consulta, prepublicacion, juventu
 - Imágenes vacías por defecto; nunca fotos de prensa ni de menores. Sin datos personales de particulares.
 - Antes de cada commit: `git pull --rebase` (la tarea diaria publica cerca de las 7 a. m.).
 
+## SEO, íconos y presentación
+- `<head>` de `index.html`: título y descripción, canonical, Open Graph/Twitter (imagen `assets/img/og-participacion.png`, 1200×630), JSON-LD (Organization, WebSite, CollectionPage) y `<noscript>` con un resumen. Si cambias el enfoque del sitio, actualiza esos textos.
+- Íconos: `favicon.svg` (campana sobre rojo #c53030), `favicon.ico`, `assets/img/apple-touch-icon.png`, `assets/img/icono-192.png`, `assets/img/icono-512.png` y `site.webmanifest`.
+- `sitemap.xml`: agrega ahí cada página nueva.
+- `presentacion/`: diapositivas (JPG + PDF) de la ponencia en la Semana de la Integridad 2026 (11/12/2026). Es contenido fijo; no lo toca la tarea diaria.
+
 ## Registro de cambios
+- 2026-12-11 (noche): favicon nuevo y manifiesto, SEO (canonical, Open Graph, JSON-LD, sitemap) y página `presentacion/` con la ponencia de la Semana de la Integridad 2026.
 - 2026-12-11 (tarde): modo día/noche, boletín del día con archivo, sección de tareas, suscripción por correo (PHP) y asistente sin IA. Secretos FTP configurados (cuenta FTP limitada a politon.pe/participacion, FTP_DIR=./).
 - 2026-12-11: creación del repositorio con la web inicial (index.html, contenido.js, validar.py, workflow FTP) y las primeras 7 alertas.

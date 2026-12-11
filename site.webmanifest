@@ -1,0 +1,16 @@
+{
+  "name": "Alertas de participación ciudadana · POLITON",
+  "short_name": "Participación",
+  "description": "Elecciones, normas y espacios para participar en las decisiones públicas del Perú.",
+  "lang": "es-PE",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f5f0",
+  "theme_color": "#c53030",
+  "icons": [
+    {"src": "assets/img/icono-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "assets/img/icono-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "favicon.svg", "sizes": "any", "type": "image/svg+xml"}
+  ]
+}
