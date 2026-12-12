@@ -105,6 +105,8 @@
     e.preventDefault();
     const email = form.email.value.trim();
     msg.className = "msg";
+    if(!form.nombre.value.trim()){ msg.textContent = "Escribe tu nombre."; msg.classList.add("mal"); return; }
+    if(!form.distrito.value.trim()){ msg.textContent = "Escribe tu distrito."; msg.classList.add("mal"); return; }
     if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)){ msg.textContent = "Escribe un correo válido."; msg.classList.add("mal"); return; }
     if(!form.acepto.checked){ msg.textContent = "Marca la casilla para aceptar el uso de tu correo."; msg.classList.add("mal"); return; }
     msg.textContent = "Enviando…";
