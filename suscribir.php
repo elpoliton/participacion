@@ -23,19 +23,23 @@ if (!filter_var($email, FILTER_VALIDATE_EMAIL) || strlen($email) > 254) {
 if (empty($_POST['acepto'])) {
     responder(false, 'Marca la casilla para aceptar el uso de tu correo.', 400);
 }
-// Nombre y distrito: texto simple, sin saltos de línea ni caracteres de fórmula al inicio (evita inyección en hojas de cálculo)
+// Nombre y ubigeo: texto simple, sin saltos de línea ni caracteres de fórmula al inicio (evita inyección en hojas de cálculo)
 function limpiar($v, $max) {
     $v = trim(preg_replace('/[\r\n\t]+/', ' ', strip_tags((string)$v)));
     $v = ltrim($v, "=+-@");
     return mb_substr($v, 0, $max);
 }
 $nombre = limpiar($_POST['nombre'] ?? '', 80);
+$region = limpiar($_POST['region'] ?? '', 80);
+$provincia = limpiar($_POST['provincia'] ?? '', 80);
 $distrito = limpiar($_POST['distrito'] ?? '', 80);
 if ($nombre === '') {
     responder(false, 'Escribe tu nombre.', 400);
 }
-if ($distrito === '') {
-    responder(false, 'Escribe tu distrito.', 400);
+// Región, provincia y distrito deben existir en el ubigeo (assets/ubigeo.json)
+$ubigeo = json_decode(@file_get_contents(__DIR__ . '/assets/ubigeo.json'), true) ?: [];
+if (!isset($ubigeo[$region][$provincia]) || !in_array($distrito, $ubigeo[$region][$provincia], true)) {
+    responder(false, 'Elige tu región, provincia y distrito de la lista.', 400);
 }
 
 // Carpeta privada: dos niveles arriba de /politon.pe/participacion (es decir, /home/<usuario>/datos_privados)
@@ -75,9 +79,9 @@ while (($fila = fgetcsv($fp)) !== false) {
 if (!$existe) {
     fseek($fp, 0, SEEK_END);
     if (ftell($fp) === 0) {
-        fputcsv($fp, ['email', 'fecha', 'token_baja', 'estado', 'nombre', 'distrito']);
+        fputcsv($fp, ['email', 'fecha', 'token_baja', 'estado', 'nombre', 'distrito', 'region', 'provincia']);
     }
-    fputcsv($fp, [$email, date('c'), bin2hex(random_bytes(16)), 'activo', $nombre, $distrito]);
+    fputcsv($fp, [$email, date('c'), bin2hex(random_bytes(16)), 'activo', $nombre, $distrito, $region, $provincia]);
 }
 flock($fp, LOCK_UN);
 fclose($fp);
