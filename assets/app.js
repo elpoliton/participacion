@@ -101,12 +101,19 @@
 
   // Suscripción por correo
   const form = $("#form-suscribir"), msg = $("#suscribir-msg");
+  // Región → provincia → distrito (ubigeo INEI, assets/ubigeo.json)
+  const selR = $("#region"), selP = $("#provincia"), selD = $("#distrito");
+  const opciones = (sel, lista, rotulo) => { sel.innerHTML = `<option value="">${rotulo}</option>` + lista.map(x=>`<option>${esc(x)}</option>`).join(""); sel.disabled = !lista.length; };
+  let UBIGEO = {};
+  cargar("assets/ubigeo.json").then(u=>{ UBIGEO = u; opciones(selR, Object.keys(u), "Región"); }).catch(()=>{});
+  selR.onchange = () => { opciones(selP, selR.value ? Object.keys(UBIGEO[selR.value]||{}) : [], "Provincia"); opciones(selD, [], "Distrito"); };
+  selP.onchange = () => { opciones(selD, selP.value ? ((UBIGEO[selR.value]||{})[selP.value]||[]) : [], "Distrito"); };
   form.onsubmit = e => {
     e.preventDefault();
     const email = form.email.value.trim();
     msg.className = "msg";
     if(!form.nombre.value.trim()){ msg.textContent = "Escribe tu nombre."; msg.classList.add("mal"); return; }
-    if(!form.distrito.value.trim()){ msg.textContent = "Escribe tu distrito."; msg.classList.add("mal"); return; }
+    if(!selR.value || !selP.value || !selD.value){ msg.textContent = "Elige tu región, provincia y distrito."; msg.classList.add("mal"); return; }
     if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)){ msg.textContent = "Escribe un correo válido."; msg.classList.add("mal"); return; }
     if(!form.acepto.checked){ msg.textContent = "Marca la casilla para aceptar el uso de tu correo."; msg.classList.add("mal"); return; }
     msg.textContent = "Enviando…";
@@ -114,7 +121,7 @@
     fetch("suscribir.php",{method:"POST",body:datos}).then(r=>r.json()).then(r=>{
       msg.textContent = r.mensaje || (r.ok ? "¡Listo! Ya estás suscrito." : "No se pudo registrar tu correo.");
       msg.classList.add(r.ok ? "bien" : "mal");
-      if(r.ok) form.reset();
+      if(r.ok){ form.reset(); opciones(selP, [], "Provincia"); opciones(selD, [], "Distrito"); }
     }).catch(()=>{ msg.textContent = "No se pudo conectar. Inténtalo de nuevo más tarde."; msg.classList.add("mal"); });
   };
 })();
