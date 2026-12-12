@@ -16,6 +16,11 @@
       ]
     },
     {
+      "nombre": "Envío del boletín por correo",
+      "descripcion": "Cada mañana, después de publicar, el servidor envía el boletín del día a las personas suscritas, con su enlace para darse de baja.",
+      "horario": "Todos los días, 8:30 a. m. (hora de Lima)"
+    },
+    {
       "nombre": "Publicación automática",
       "descripcion": "Cada cambio en el repositorio se valida y se sube por FTP a politon.pe/participacion en uno o dos minutos.",
       "horario": "Con cada actualización",
