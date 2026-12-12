@@ -23,6 +23,20 @@ if (!filter_var($email, FILTER_VALIDATE_EMAIL) || strlen($email) > 254) {
 if (empty($_POST['acepto'])) {
     responder(false, 'Marca la casilla para aceptar el uso de tu correo.', 400);
 }
+// Nombre y distrito: texto simple, sin saltos de línea ni caracteres de fórmula al inicio (evita inyección en hojas de cálculo)
+function limpiar($v, $max) {
+    $v = trim(preg_replace('/[\r\n\t]+/', ' ', strip_tags((string)$v)));
+    $v = ltrim($v, "=+-@");
+    return mb_substr($v, 0, $max);
+}
+$nombre = limpiar($_POST['nombre'] ?? '', 80);
+$distrito = limpiar($_POST['distrito'] ?? '', 80);
+if ($nombre === '') {
+    responder(false, 'Escribe tu nombre.', 400);
+}
+if ($distrito === '') {
+    responder(false, 'Escribe tu distrito.', 400);
+}
 
 // Carpeta privada: dos niveles arriba de /politon.pe/participacion (es decir, /home/<usuario>/datos_privados)
 $dir = dirname(__DIR__, 2) . '/datos_privados';
@@ -61,9 +75,9 @@ while (($fila = fgetcsv($fp)) !== false) {
 if (!$existe) {
     fseek($fp, 0, SEEK_END);
     if (ftell($fp) === 0) {
-        fputcsv($fp, ['email', 'fecha', 'token_baja', 'estado']);
+        fputcsv($fp, ['email', 'fecha', 'token_baja', 'estado', 'nombre', 'distrito']);
     }
-    fputcsv($fp, [$email, date('c'), bin2hex(random_bytes(16)), 'activo']);
+    fputcsv($fp, [$email, date('c'), bin2hex(random_bytes(16)), 'activo', $nombre, $distrito]);
 }
 flock($fp, LOCK_UN);
 fclose($fp);

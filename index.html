@@ -3,38 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Alertas de participación ciudadana en el Perú · Elecciones, normas y convocatorias · POLITON</title>
-<meta name="description" content="Alertas diarias de participación ciudadana en el Perú: presupuesto participativo, rendición de cuentas, consejos de coordinación, elecciones (JNE, ONPE, Poder Judicial) y normas. Qué puedes hacer y hasta cuándo.">
-<meta name="keywords" content="participación ciudadana, Perú, presupuesto participativo, rendición de cuentas, CCL, elecciones, JNE, ONPE, RENIEC, Poder Judicial, normas legales, El Peruano, gobierno abierto, POLITON">
-<meta name="author" content="POLITON — Fortaleciendo la Democracia">
-<meta name="robots" content="index, follow, max-image-preview:large">
-<link rel="canonical" href="https://politon.pe/participacion/">
-<meta name="theme-color" content="#c53030">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="icon" href="favicon.ico" sizes="32x32">
-<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
-<link rel="manifest" href="site.webmanifest">
-<meta property="og:type" content="website">
-<meta property="og:locale" content="es_PE">
-<meta property="og:site_name" content="POLITON · Alertas de participación ciudadana">
-<meta property="og:title" content="Alertas de participación ciudadana en el Perú">
-<meta property="og:description" content="Qué puedes hacer y hasta cuándo: elecciones, normas y espacios para participar en las decisiones públicas del Perú. Actualizado cada mañana.">
-<meta property="og:url" content="https://politon.pe/participacion/">
-<meta property="og:image" content="https://politon.pe/participacion/assets/img/og-participacion.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Alertas de participación ciudadana · POLITON">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Alertas de participación ciudadana en el Perú">
-<meta name="twitter:description" content="Elecciones, normas y espacios para participar en las decisiones públicas del Perú. Qué puedes hacer y hasta cuándo.">
-<meta name="twitter:image" content="https://politon.pe/participacion/assets/img/og-participacion.png">
-<script type="application/ld+json">
-{"@context":"https://schema.org","@graph":[
-{"@type":"Organization","@id":"https://politon.pe/#org","name":"POLITON — Fortaleciendo la Democracia","url":"https://politon.pe/","logo":"https://politon.pe/participacion/assets/img/icono-512.png"},
-{"@type":"WebSite","@id":"https://politon.pe/participacion/#web","name":"Alertas de participación ciudadana","url":"https://politon.pe/participacion/","inLanguage":"es-PE","publisher":{"@id":"https://politon.pe/#org"}},
-{"@type":"CollectionPage","name":"Alertas de participación ciudadana en el Perú","url":"https://politon.pe/participacion/","inLanguage":"es-PE","isPartOf":{"@id":"https://politon.pe/participacion/#web"},"about":["Participación ciudadana","Elecciones en el Perú","Presupuesto participativo","Rendición de cuentas","Gobierno abierto"],"spatialCoverage":{"@type":"Country","name":"Perú"}}
-]}
-</script>
+<title>Alertas de participación ciudadana · POLITON</title>
+<meta name="description" content="Elecciones, normas y espacios de participación ciudadana en el Perú: qué puedes hacer y hasta cuándo.">
 <script>try{var t=localStorage.getItem("tema");if(t)document.documentElement.setAttribute("data-theme",t);}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Fraunces:opsz,wght@9..144,700&display=swap" rel="stylesheet">
@@ -49,9 +19,8 @@
   <h1>Alertas de participación ciudadana</h1>
   <p class="lead">Elecciones, normas y espacios para participar en las decisiones públicas del Perú. Cada alerta te dice qué puedes hacer y hasta cuándo.</p>
   <nav class="menu" aria-label="Secciones">
-    <a href="#semana-h">Esta semana</a><a href="#agenda-h">Agenda</a><a href="#alertas-h">Alertas</a><a href="#noticias-h">Noticias</a><a href="#boletin-h">Boletín del día</a><a href="#suscribete-h">Suscríbete</a><a href="#tareas-h">Cómo se actualiza</a><a href="huecometro/">Huecómetro</a><a href="presentacion/">Presentación</a>
+    <a href="#semana-h">Esta semana</a><a href="#agenda-h">Agenda</a><a href="#alertas-h">Alertas</a><a href="#noticias-h">Noticias</a><a href="#boletin-h">Boletín del día</a><a href="#suscribete-h">Suscríbete</a><a href="#tareas-h">Cómo se actualiza</a>
   </nav>
-  <noscript><p class="lead">Esta página muestra alertas de participación ciudadana en el Perú (presupuesto participativo, rendición de cuentas, consejos de coordinación local y regional, elecciones del JNE, ONPE y el Poder Judicial, y nuevas normas), cada una con su plazo, su fuente oficial y cómo participar. Activa JavaScript para verlas.</p></noscript>
 </div></header>
 
 <main class="wrap">
@@ -74,7 +43,10 @@
     <div class="suscribir">
       <p style="margin:0">Deja tu correo y te avisaremos de elecciones, plazos y espacios para participar. Puedes darte de baja cuando quieras.</p>
       <form id="form-suscribir" novalidate>
+        <input type="text" name="nombre" id="nombre" placeholder="Tu nombre" required autocomplete="name" maxlength="80" aria-label="Nombre">
+        <input type="text" name="distrito" id="distrito" list="distritos" placeholder="Tu distrito (p. ej. San Juan de Lurigancho)" required maxlength="80" aria-label="Distrito">
         <input type="email" name="email" id="email" placeholder="tu@correo.com" required autocomplete="email" aria-label="Correo electrónico">
+        <datalist id="distritos"><option>Ancón</option><option>Ate</option><option>Barranco</option><option>Breña</option><option>Carabayllo</option><option>Chaclacayo</option><option>Chorrillos</option><option>Cieneguilla</option><option>Comas</option><option>El Agustino</option><option>Independencia</option><option>Jesús María</option><option>La Molina</option><option>La Victoria</option><option>Lima (Cercado)</option><option>Lince</option><option>Los Olivos</option><option>Lurigancho-Chosica</option><option>Lurín</option><option>Magdalena del Mar</option><option>Miraflores</option><option>Pachacámac</option><option>Pucusana</option><option>Pueblo Libre</option><option>Puente Piedra</option><option>Punta Hermosa</option><option>Punta Negra</option><option>Rímac</option><option>San Bartolo</option><option>San Borja</option><option>San Isidro</option><option>San Juan de Lurigancho</option><option>San Juan de Miraflores</option><option>San Luis</option><option>San Martín de Porres</option><option>San Miguel</option><option>Santa Anita</option><option>Santa María del Mar</option><option>Santa Rosa</option><option>Santiago de Surco</option><option>Surquillo</option><option>Villa El Salvador</option><option>Villa María del Triunfo</option><option>Callao</option><option>Bellavista</option><option>Carmen de la Legua-Reynoso</option><option>La Perla</option><option>La Punta</option><option>Ventanilla</option><option>Mi Perú</option></datalist>
         <input type="text" name="sitio" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
         <button class="btn" type="submit">Suscribirme</button>
         <label class="ok"><input type="checkbox" name="acepto" id="acepto" required> Acepto que POLITON use mi correo solo para enviarme estas alertas.</label>
@@ -89,7 +61,7 @@
   </section>
 </main>
 
-<footer class="wrap">Elaborado por POLITON con información de El Peruano, JNE, ONPE, RENIEC, Poder Judicial y otras fuentes oficiales. Verifica siempre plazos y requisitos en la fuente. · <a href="huecometro/">Huecómetro: reporta baches y semáforos malogrados</a> · <a href="presentacion/">Presentación en la Semana de la Integridad 2026</a></footer>
+<footer class="wrap">Elaborado por POLITON con información de El Peruano, JNE, ONPE, RENIEC, Poder Judicial y otras fuentes oficiales. Verifica siempre plazos y requisitos en la fuente.</footer>
 
 <button class="bot-btn" id="bot-btn" type="button" aria-expanded="false" aria-controls="bot">💬 ¿Preguntas?</button>
 <div class="bot" id="bot" role="dialog" aria-label="Asistente de participación">
