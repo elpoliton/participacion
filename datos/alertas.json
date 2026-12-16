@@ -1,5 +1,123 @@
 [
   {
+    "id": "2026-12-16-onpe-pago-miembros-de-mesa-31-dic",
+    "publicado": "2026-12-15",
+    "agregado": "2026-12-16",
+    "tipo": "convocatoria",
+    "categoria": "elecciones",
+    "titulo": "Miembros de mesa: la ONPE paga S/ 165 por la segunda vuelta regional y hay plazo hasta el 31 de diciembre para cobrar",
+    "resumen": "La Oficina Nacional de Procesos Electorales (ONPE) deposita desde hoy la compensación de S/ 165 a quienes fueron miembros de mesa en la Segunda Elección Regional del 6 de diciembre, incluidos los electores que reemplazaron a los sorteados desde la fila. El depósito llega el 16 o 17/12 a cuentas del BCP, BBVA, Scotiabank o a Yape; quien eligió cobro presencial o tuvo un rechazo puede cobrar en el Banco de la Nación. El mismo plazo vale para unas 33 000 personas que aún no cobran por las elecciones de abril, junio y octubre de 2026.",
+    "como_participar": "Si fuiste miembro de mesa en 2026, consulta con tu DNI el estado de tu pago en gestionpagomiembromesa.onpe.gob.pe; si te toca cobro presencial, acércate con tu DNI a cualquier ventanilla del Banco de la Nación hasta el jueves 31/12. Pasa la voz a quienes reemplazaron a un miembro de mesa: también cobran.",
+    "dirigido_a": "Miembros de mesa de las elecciones de 2026 (titulares, suplentes y reemplazos de la fila)",
+    "modalidad": "",
+    "hora": "",
+    "entidad": "Oficina Nacional de Procesos Electorales (ONPE)",
+    "norma": "",
+    "ambito": "nacional",
+    "departamento": "Lima",
+    "lugar": "Todo el país",
+    "lat": -12.046,
+    "lng": -77.043,
+    "fecha_clave": "2026-12-31",
+    "fecha_clave_texto": "Último día para cobrar en el Banco de la Nación",
+    "fuente": "Gestión",
+    "enlace": "https://gestion.pe/peru/onpe-pagara-compensacion-economica-a-miembros-de-mesa-el-16-y-el-17-de-diciembre-por-segunda-vuelta-regional-noticia/",
+    "relacionados": [
+      {
+        "titulo": "ONPE pagará S/ 165 a miembros de mesa de la segunda elección regional: cómo cobrar",
+        "fuente": "Infobae",
+        "enlace": "https://www.infobae.com/peru/2026/12/15/onpe-pagara-s-165-a-miembros-de-mesa-de-la-segunda-eleccion-regional-desde-este-16-de-diciembre-conoce-como-cobrar/",
+        "fecha": "2026-12-15"
+      },
+      {
+        "titulo": "Consulta del pago a miembros de mesa (ONPE)",
+        "fuente": "ONPE",
+        "enlace": "https://gestionpagomiembromesa.onpe.gob.pe/",
+        "fecha": ""
+      }
+    ],
+    "imagen": "",
+    "imagen_credito": "",
+    "etiquetas": [
+      "miembros de mesa",
+      "ONPE",
+      "compensación",
+      "segunda vuelta regional"
+    ],
+    "acceso": "libre",
+    "destacado": true
+  },
+  {
+    "id": "2026-12-16-independencia-huaraz-rendicion-cuentas-18-dic",
+    "publicado": "2026-12-02",
+    "agregado": "2026-12-16",
+    "tipo": "evento",
+    "categoria": "rendicion",
+    "titulo": "Independencia (Huaraz) rinde cuentas de sus cuatro años de gestión el viernes 18 de diciembre",
+    "resumen": "La Municipalidad Distrital de Independencia, en Huaraz (Áncash), hará su audiencia pública de rendición de cuentas el 18 de diciembre desde las 9:00. El alcalde Ladislao Cruz Villachica presentará el balance de la gestión 2023-2026: el nuevo palacio municipal, la planta de residuos sólidos de Shecta, el local para comerciantes del mercado, el proyecto Monte Everest y vías en Cariampampa, Aclla y Yaca. Están invitados la población, las organizaciones sociales y el equipo de la gestión entrante.",
+    "como_participar": "Asiste el viernes 18/12 a las 9:00 con tu DNI y lleva tus preguntas por escrito sobre obras y gastos de tu barrio. Antes, pide a la municipalidad (mesa de partes o portal de transparencia) el informe de la audiencia y el reglamento para saber cómo inscribir tus preguntas.",
+    "dirigido_a": "Vecinos, organizaciones sociales y sociedad civil de Independencia (Huaraz)",
+    "modalidad": "presencial",
+    "hora": "09:00",
+    "entidad": "Municipalidad Distrital de Independencia (Huaraz)",
+    "norma": "",
+    "ambito": "distrital",
+    "departamento": "Áncash",
+    "lugar": "Independencia (Huaraz, Áncash), instalaciones de Telemática de la universidad",
+    "lat": -9.5167,
+    "lng": -77.5333,
+    "fecha_clave": "2026-12-18",
+    "fecha_clave_texto": "Fecha de la audiencia",
+    "fuente": "Áncash Noticias",
+    "enlace": "https://ancashnoticias.com/2026/12/02/independencia-realizara-audiencia-publica-de-rendicion-de-cuentas-el-18-de-diciembre",
+    "relacionados": [],
+    "imagen": "",
+    "imagen_credito": "",
+    "etiquetas": [
+      "rendición de cuentas",
+      "audiencia pública",
+      "Huaraz",
+      "Áncash"
+    ],
+    "acceso": "libre",
+    "destacado": true
+  },
+  {
+    "id": "2026-12-16-jne-restablece-credencial-alcalde-yuracmarca",
+    "publicado": "2026-12-12",
+    "agregado": "2026-12-16",
+    "tipo": "norma",
+    "categoria": "normativa-electoral",
+    "titulo": "JNE devuelve la credencial al alcalde de Yuracmarca (Huaylas) tras el cese de su prisión preventiva",
+    "resumen": "El Jurado Nacional de Elecciones (JNE) restableció la credencial de Lenin Cladimer Montes Huiza como alcalde de Yuracmarca (Huaylas, Áncash), que estaba suspendido porque tenía prisión preventiva. Una sala penal de Áncash levantó esa medida en setiembre, y con ello quedan sin efecto las credenciales provisionales de la alcaldesa y la regidora que lo reemplazaban. La gestión 2023-2026 termina el 31 de diciembre.",
+    "como_participar": "Los vecinos de Yuracmarca pueden pedir por transparencia el estado de la transferencia de gestión a las nuevas autoridades, cuya acta se firma hasta el 5/01/2027, y revisar la resolución completa en El Peruano.",
+    "dirigido_a": "Vecinos de Yuracmarca",
+    "modalidad": "",
+    "hora": "",
+    "entidad": "Jurado Nacional de Elecciones (JNE)",
+    "norma": "Resolución N° 4613-2026-JNE",
+    "ambito": "distrital",
+    "departamento": "Áncash",
+    "lugar": "Yuracmarca (Huaylas, Áncash)",
+    "lat": -8.733,
+    "lng": -77.9,
+    "fecha_clave": "",
+    "fecha_clave_texto": "",
+    "fuente": "El Peruano",
+    "enlace": "https://busquedas.elperuano.pe/dispositivo/NL/2583091-1",
+    "relacionados": [],
+    "imagen": "",
+    "imagen_credito": "",
+    "etiquetas": [
+      "JNE",
+      "credencial",
+      "suspensión",
+      "Áncash"
+    ],
+    "acceso": "libre",
+    "destacado": false
+  },
+  {
     "id": "2026-12-15-tumbes-gobierno-regional-121-votos",
     "publicado": "2026-12-14",
     "agregado": "2026-12-15",
@@ -319,7 +437,7 @@
       "San Martín de Porres"
     ],
     "acceso": "libre",
-    "destacado": true
+    "destacado": false
   },
   {
     "id": "2026-12-13-brena-eleccion-sociedad-civil-ccld-14-dic",
@@ -367,6 +485,12 @@
     "fecha_clave_texto": "Jornada electoral",
     "relacionados": [
       {
+        "titulo": "Seis mil electores elegirán hoy al nuevo rector de la UNS",
+        "fuente": "Diario de Chimbote",
+        "enlace": "https://diariodechimbote.com/2026/12/16/seis-mil-electores-elegiran-hoy-al-nuevo-rector-de-la-uns/",
+        "fecha": "2026-12-16"
+      },
+      {
         "titulo": "Juzgado ordena suspender elección de rector y vicerrectores en la UNS",
         "fuente": "Chimbote en Línea",
         "enlace": "https://chimbotenlinea.com/index.php/noticias/locales/24/11/2026/juzgado-ordena-suspender-eleccion-de-rector-y-vicerrectores-en-la-universidad-nacional-del-santa",
@@ -394,8 +518,8 @@
     "tipo": "eleccion",
     "categoria": "universidades",
     "titulo": "Universidad Nacional del Santa elige rector y vicerrectores el miércoles 16 de diciembre",
-    "resumen": "La Universidad Nacional del Santa (UNS, Nuevo Chimbote) vota el 16 de diciembre, de 9:00 a 16:00, para elegir a su rector y vicerrectores. El proceso siguió pese a una medida cautelar de un Juzgado Constitucional del Santa que objetó el cronograma; por mandato judicial se inscribió una quinta lista. Las listas definitivas se publican el 12/12, el debate y los planes de gestión el 14/12 y, si hace falta, la segunda vuelta será el 22/12.",
-    "como_participar": "Si eres docente o estudiante de la UNS, revisa en el Comité Electoral Universitario (CEU) si figuras en el padrón y dónde votas; sigue el debate del 14/12 y vota el 16/12 de 9:00 a 16:00.",
+    "resumen": "Hoy, 16 de diciembre, la Universidad Nacional del Santa (UNS, Nuevo Chimbote) elige rector y vicerrectores entre cinco listas, una de ellas inscrita por mandato judicial. Votan 6122 docentes y estudiantes en 30 mesas instaladas en el edificio de la Facultad de Educación y Humanidades, de 9:00 a 16:00, con un veedor del sindicato y resguardo policial. Si ninguna lista alcanza la votación necesaria, habrá segunda vuelta el 22/12.",
+    "como_participar": "Si eres docente o estudiante de la UNS, vota hoy de 9:00 a 16:00 con tu DNI en el edificio de la Facultad de Educación y Humanidades (1.er piso: docentes, posgrado y Ciencias; 2.º: Ingeniería; 3.º: Educación). Luego revisa los resultados que publique el Comité Electoral Universitario (CEU) y, si hay segunda vuelta, vuelve a votar el 22/12.",
     "entidad": "Comité Electoral Universitario de la Universidad Nacional del Santa",
     "ambito": "institucional",
     "lugar": "Nuevo Chimbote (Santa, Áncash)",
@@ -408,7 +532,8 @@
       "rector",
       "elecciones universitarias",
       "Chimbote"
-    ]
+    ],
+    "actualizado": "2026-12-16"
   },
   {
     "publicado": "2026-12-12",
@@ -442,7 +567,7 @@
     "imagen": "",
     "imagen_credito": "",
     "acceso": "libre",
-    "destacado": true,
+    "destacado": false,
     "dirigido_a": "Alcaldes provinciales y distritales electos 2027-2030 y sus equipos",
     "id": "2026-12-12-pcm-induccion-autoridades-electas-lima-15-dic",
     "tipo": "evento",
@@ -750,11 +875,11 @@
     "id": "2026-11-11-segunda-eleccion-regional-6-dic",
     "publicado": "2026-11-11",
     "agregado": "2026-12-01",
-    "actualizado": "2026-12-15",
+    "actualizado": "2026-12-16",
     "tipo": "eleccion",
     "categoria": "elecciones",
     "titulo": "Segunda Elección Regional 2026: los JEE siguen revisando actas en Loreto y Tumbes; el JNE proclamará antes del 31/12",
-    "resumen": "El 6 de diciembre se eligió gobernador y vicegobernador en 15 regiones. La Oficina Nacional de Procesos Electorales (ONPE) ya procesó las 42 929 actas y 143 siguen en los Jurados Electorales Especiales (JEE) por errores u observaciones. El 14/12 el Jurado Nacional de Elecciones (JNE) informó que en Loreto los JEE todavía revisan actas observadas y hacen recuentos de votos, y que su Pleno sigue en sesión permanente hasta cerrar el proceso. Las definiciones más ajustadas son Tumbes (121 votos), Moquegua, Piura y Loreto. Ninguna región tiene aún proclamación oficial: el JNE la hará antes del 31/12 y los ganadores gobiernan del 1/01/2027 al 31/12/2030.",
+    "resumen": "El 6 de diciembre se eligió gobernador y vicegobernador en 15 regiones. La Oficina Nacional de Procesos Electorales (ONPE) ya procesó las 42 929 actas y 143 siguen en los Jurados Electorales Especiales (JEE) por errores u observaciones. El 14/12 el Jurado Nacional de Elecciones (JNE) informó que en Loreto los JEE todavía revisan actas observadas y hacen recuentos de votos, y que su Pleno sigue en sesión permanente hasta cerrar el proceso. Al 15/12 los JEE habían resuelto 113 de 256 documentos observados. Las definiciones más ajustadas son Tumbes (121 votos), Moquegua, Piura y Loreto. Ninguna región tiene aún proclamación oficial: el JNE la hará antes del 31/12 y los ganadores gobiernan del 1/01/2027 al 31/12/2030.",
     "entidad": "JNE / ONPE",
     "norma": "Decreto Supremo N° 150-2026-PCM",
     "ambito": "nacional",
@@ -767,6 +892,12 @@
     "fuente": "El Peruano",
     "enlace": "https://elperuano.pe/noticia/308752-elecciones-regionales-2026-conoce-cuando-se-elegira-a-gobernadores-y-vicegobernadores-en-segunda-vuelta",
     "relacionados": [
+      {
+        "titulo": "ONPE pagará S/ 165 a miembros de mesa de la segunda elección regional desde el 16 de diciembre",
+        "fuente": "Infobae",
+        "enlace": "https://www.infobae.com/peru/2026/12/15/onpe-pagara-s-165-a-miembros-de-mesa-de-la-segunda-eleccion-regional-desde-este-16-de-diciembre-conoce-como-cobrar/",
+        "fecha": "2026-12-15"
+      },
       {
         "titulo": "ONPE terminó el procesamiento del 100 % de actas: resultados en las 15 regiones",
         "fuente": "Infobae",
