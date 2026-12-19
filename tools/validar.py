@@ -91,6 +91,22 @@ def main():
             json.loads(ruta_t.read_text(encoding="utf-8"))
         except Exception as e:
             errores.append(f"tareas.json no es JSON válido: {e}")
+    ruta_pp = ARCHIVO.parent / "pp-lima.json"
+    if ruta_pp.exists():
+        try:
+            pp = json.loads(ruta_pp.read_text(encoding="utf-8"))
+            for p in pp.get("procesos", []):
+                n = p.get("nombre", "?")
+                if p.get("tipo") not in {"metropolitano", "distrital"}:
+                    errores.append(f"pp-lima.json {n}: tipo inválido")
+                if p.get("estado") not in {"documentado", "sin_datos"}:
+                    errores.append(f"pp-lima.json {n}: estado inválido")
+                if not all(isinstance(p.get(c), (int, float)) for c in ("lat", "lng")):
+                    errores.append(f"pp-lima.json {n}: lat/lng deben ser números")
+                if p.get("estado") == "documentado" and not str(p.get("enlace", "")).startswith("http"):
+                    errores.append(f"pp-lima.json {n}: un proceso documentado necesita «enlace»")
+        except Exception as e:
+            errores.append(f"pp-lima.json no es JSON válido: {e}")
     if errores:
         print(f"{len(errores)} error(es):")
         for e in errores:

@@ -41,21 +41,46 @@
 <link rel="stylesheet" href="assets/estilos.css">
 </head>
 <body>
-<header><div class="wrap">
+<header class="hero"><div class="hero-bg" aria-hidden="true"><span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span></div><div class="wrap">
   <div class="top">
     <div class="marca">POLITON · Fortaleciendo la Democracia</div>
     <button class="tema" id="tema" type="button" aria-label="Cambiar entre modo día y noche">🌙 Noche</button>
   </div>
-  <h1>Alertas de participación ciudadana</h1>
+  <h1><span class="campana" aria-hidden="true">🔔</span> Alertas de <span class="subraya">participación ciudadana</span></h1>
   <p class="lead">Elecciones, normas y espacios para participar en las decisiones públicas del Perú. Cada alerta te dice qué puedes hacer y hasta cuándo.</p>
   <nav class="menu" aria-label="Secciones">
-    <a href="#semana-h">Esta semana</a><a href="#agenda-h">Agenda</a><a href="#alertas-h">Alertas</a><a href="#noticias-h">Noticias</a><a href="#boletin-h">Boletín del día</a><a href="#suscribete-h">Suscríbete</a><a href="#tareas-h">Cómo se actualiza</a><a href="huecometro/">Huecómetro</a><a href="presentacion/">Presentación</a>
+    <a href="#semana-h">Esta semana</a><a href="#pp-h">Presupuesto participativo</a><a href="#agenda-h">Agenda</a><a href="#alertas-h">Alertas</a><a href="#noticias-h">Noticias</a><a href="#boletin-h">Boletín del día</a><a href="#suscribete-h">Suscríbete</a><a href="#tareas-h">Cómo se actualiza</a><a href="huecometro/">Huecómetro</a><a href="presentacion/">Presentación</a>
   </nav>
+  <div class="stats" id="stats" aria-label="Resumen">
+    <div class="stat"><b data-cuenta="0" id="st-alertas">0</b><span>alertas activas</span></div>
+    <div class="stat"><b data-cuenta="0" id="st-semana">0</b><span>plazos en 7 días</span></div>
+    <div class="stat"><b data-cuenta="0" id="st-cats">0</b><span>temas</span></div>
+    <div class="stat"><b data-cuenta="0" id="st-lugares">0</b><span>lugares</span></div>
+  </div>
   <noscript><p class="lead">Esta página muestra alertas de participación ciudadana en el Perú (presupuesto participativo, rendición de cuentas, consejos de coordinación local y regional, elecciones del JNE, ONPE y el Poder Judicial, y nuevas normas), cada una con su plazo, su fuente oficial y cómo participar. Activa JavaScript para verlas.</p></noscript>
 </div></header>
+<div class="ticker" aria-label="Próximas fechas"><div class="ticker-track" id="ticker"></div></div>
 
 <main class="wrap">
   <section><h2 id="semana-h">🙋 Participa esta semana</h2><div id="semana" class="semana"></div></section>
+
+  <section>
+    <h2 id="pp-h">💰 Presupuesto participativo en Lima</h2>
+    <a class="pp-teaser reveal" href="presupuesto-participativo/">
+      <div class="pp-txt">
+        <span class="pp-chip">Nuevo · Mapa y propuestas</span>
+        <h3>¿Y si los vecinos decidieran de verdad en qué se gasta?</h3>
+        <p>Más de 7 000 ciudades del mundo dejan que su gente decida parte del presupuesto. En el Perú es obligatorio desde 2003, pero en Lima casi nadie se entera. Mira el mapa de los 43 distritos, cómo lo hacen en Norteamérica y qué podríamos implementar.</p>
+        <span class="pp-cta">Ver el mapa de Lima Metropolitana →</span>
+      </div>
+      <svg class="pp-anim" viewBox="0 0 200 160" aria-hidden="true">
+        <g class="pp-ciclo"><circle cx="100" cy="80" r="58" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="6 8" opacity=".35"/></g>
+        <g class="pp-nodos"><circle cx="100" cy="22" r="13"/><circle cx="155" cy="62" r="13"/><circle cx="134" cy="128" r="13"/><circle cx="66" cy="128" r="13"/><circle cx="45" cy="62" r="13"/></g>
+        <g class="pp-emo" font-size="13" text-anchor="middle"><text x="100" y="27">💡</text><text x="155" y="67">🛠️</text><text x="134" y="133">🗳️</text><text x="66" y="133">🏗️</text><text x="45" y="67">📋</text></g>
+        <text x="100" y="86" text-anchor="middle" class="pp-sol">S/</text>
+      </svg>
+    </a>
+  </section>
 
   <section><h2 id="agenda-h">📅 Agenda de eventos</h2><div class="tabla"><table><thead><tr><th>Fecha</th><th>Evento</th><th>Lugar y modalidad</th><th>Dirigido a</th></tr></thead><tbody id="agenda"></tbody></table></div></section>
 
@@ -93,7 +118,7 @@
   </section>
 </main>
 
-<footer class="wrap">Elaborado por POLITON con información de El Peruano, JNE, ONPE, RENIEC, Poder Judicial y otras fuentes oficiales. Verifica siempre plazos y requisitos en la fuente. · <a href="huecometro/">Huecómetro: reporta baches y semáforos malogrados</a> · <a href="presentacion/">Presentación en la Semana de la Integridad 2026</a></footer>
+<footer class="wrap">Elaborado por POLITON con información de El Peruano, JNE, ONPE, RENIEC, Poder Judicial y otras fuentes oficiales. Verifica siempre plazos y requisitos en la fuente. · <a href="huecometro/">Huecómetro: reporta baches y semáforos malogrados</a> · <a href="presupuesto-participativo/">Presupuesto participativo en Lima: mapa y propuestas</a> · <a href="presentacion/">Presentación en la Semana de la Integridad 2026</a></footer>
 
 <button class="bot-btn" id="bot-btn" type="button" aria-expanded="false" aria-controls="bot">💬 ¿Preguntas?</button>
 <div class="bot" id="bot" role="dialog" aria-label="Asistente de participación">

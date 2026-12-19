@@ -13,7 +13,7 @@
     { claves:["resultado","quien gano","conteo","actas"],
       resp:'Los resultados oficiales están en la plataforma de la ONPE: <a href="https://resultadoelectoral.onpe.gob.pe" target="_blank" rel="noopener">resultadoelectoral.onpe.gob.pe</a>. La proclamación la hacen los Jurados Electorales Especiales (JEE) y el JNE.' },
     { claves:["presupuesto participativo","agente participante"],
-      resp:'En el presupuesto participativo los vecinos proponen y priorizan obras con su municipalidad. Para participar, inscríbete como agente participante cuando tu municipalidad abra la convocatoria. Mira las alertas de la categoría «Presupuesto participativo».' , cat:"presupuesto"},
+      resp:'En el presupuesto participativo los vecinos proponen y priorizan obras con su municipalidad. Para participar, inscríbete como agente participante cuando tu municipalidad abra la convocatoria. Mira las alertas de la categoría «Presupuesto participativo» y el <a href="presupuesto-participativo/">mapa del presupuesto participativo en Lima</a>.' , cat:"presupuesto"},
     { claves:["rendicion de cuentas","audiencia publica","audiencia"],
       resp:'En las audiencias de rendición de cuentas el alcalde o gobernador informa qué hizo y los vecinos pueden preguntar. Suelen pedir inscripción previa y DNI. Revisa las alertas de «Rendición de cuentas y audiencias».', cat:"rendicion"},
     { claves:["ccl","ccr","consejo de coordinacion","sociedad civil"],

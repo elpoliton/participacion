@@ -1,0 +1,353 @@
+{
+ "actualizado": "2026-12-19",
+ "ciclo": "PP 2027 (se decidió durante 2026)",
+ "nota": "Recopilación inicial de POLITON con fuentes oficiales. Que un distrito figure «sin información recopilada» no significa que no haga su presupuesto participativo (es obligatorio por ley): significa que aún no lo hemos verificado.",
+ "procesos": [
+  {
+   "nombre": "Municipalidad Metropolitana de Lima",
+   "tipo": "metropolitano",
+   "lat": -12.0464,
+   "lng": -77.03,
+   "estado": "documentado",
+   "hito": "Reglamento del proceso del PP metropolitano aprobado con la Ordenanza N.° 2349-2021. Tiene sistema informático en el que los agentes participantes se registran y votan las propuestas de inversión, en dos ámbitos: Lima Metropolitana y Cercado de Lima.",
+   "fuente": "El Peruano",
+   "enlace": "https://busquedas.elperuano.pe/dispositivo/NL/1956061-2",
+   "fecha": "2021-05-20"
+  },
+  {
+   "nombre": "Ancón",
+   "tipo": "distrital",
+   "lat": -11.775,
+   "lng": -77.175,
+   "estado": "sin_datos"
+  },
+  {
+   "nombre": "Ate",
+   "tipo": "distrital",
+   "lat": -12.026,
+   "lng": -76.92,
+   "estado": "sin_datos"
+  },
+  {
+   "nombre": "Barranco",
+   "tipo": "distrital",
+   "lat": -12.145,
+   "lng": -77.02,
+   "estado": "documentado",
+   "hito": "Campaña «Inscríbete y participa en el PP 2027»: registro de agentes de la sociedad civil organizada y fichas de proyecto por mesa de partes.",
+   "fuente": "gob.pe · Municipalidad de Barranco",
+   "enlace": "https://www.gob.pe/institucion/munibarranco/campa%C3%B1as/142013-presupuesto-participativo-2027",
+   "fecha": ""
+  },
+  {
+   "nombre": "Breña",
+   "tipo": "distrital",
+   "lat": -12.058,
+   "lng": -77.05,
+   "estado": "documentado",
+   "hito": "Publicó la documentación del PP 2027: cronograma y matriz de priorización de proyectos.",
+   "fuente": "gob.pe · Municipalidad de Breña",
+   "enlace": "https://www.gob.pe/institucion/munibrena/informes-publicaciones/7987173-documentacion-del-proceso-de-presupuesto-participativo-basado-en-resultados-2027",
+   "fecha": ""
+  },
+  {
+   "nombre": "Carabayllo",
+   "tipo": "distrital",
+   "lat": -11.86,
+   "lng": -77.035,
+   "estado": "documentado",
+   "hito": "Reglamento del PP basado en resultados para el año fiscal 2027 (cinco títulos y 28 artículos).",
+   "fuente": "El Peruano",
+   "enlace": "https://busquedas.elperuano.pe/dispositivo/NL/2531026-1",
+   "fecha": ""
+  },
+  {
+   "nombre": "Cercado de Lima",
+   "tipo": "distrital",
+   "lat": -12.0464,
+   "lng": -77.0428,
+   "estado": "sin_datos"
+  },
+  {
+   "nombre": "Chaclacayo",
+   "tipo": "distrital",
+   "lat": -11.98,
+   "lng": -76.77,
+   "estado": "sin_datos"
+  },
+  {
+   "nombre": "Chorrillos",
+   "tipo": "distrital",
+   "lat": -12.17,
+   "lng": -77.02,
+   "estado": "sin_datos"
+  },
+  {
+   "nombre": "Cieneguilla",
+   "tipo": "distrital",
+   "lat": -12.115,
+   "lng": -76.81,
+   "estado": "sin_datos"
+  },
+  {
+   "nombre": "Comas",
+   "tipo": "distrital",
+   "lat": -11.94,
+   "lng": -77.05,
+   "estado": "sin_datos"
+  },
+  {
+   "nombre": "El Agustino",
+   "tipo": "distrital",
+   "lat": -12.043,
+   "lng": -76.995,
+   "estado": "sin_datos"
+  },
+  {
+   "nombre": "Independencia",
+   "tipo": "distrital",
+   "lat": -11.99,
+   "lng": -77.055,
+   "estado": "documentado",
+   "hito": "Más de 300 vecinos de sus ejes zonales priorizaron obras por S/ 4.5 millones en el taller de priorización del PP 2027.",
+   "fuente": "gob.pe · Municipalidad de Independencia",
+   "enlace": "https://www.gob.pe/institucion/muniindependencia-lima/noticias/1411178-mas-de-300-vecinos-de-independencia-priorizan-obras-por-s-4-5-millones-para-el-presupuesto-participativo-2027",
+   "fecha": "",
+   "monto": 4500000,
+   "participantes": 300
+  },
+  {
+   "nombre": "Jesús María",
+   "tipo": "distrital",
+   "lat": -12.074,
+   "lng": -77.048,
+   "estado": "sin_datos"
+  },
+  {
+   "nombre": "La Molina",
+   "tipo": "distrital",
+   "lat": -12.08,
+   "lng": -76.94,
+   "estado": "documentado",
+   "hito": "Apertura del PP 2027 y aprobación de su reglamento con la Ordenanza N.° 495/MDLM (24/02/2026, publicada el 06/03/2026).",
+   "fuente": "El Peruano",
+   "enlace": "https://busquedas.elperuano.pe/dispositivo/NL/2492270-1",
+   "fecha": "2026-03-06"
+  },
+  {
+   "nombre": "La Victoria",
+   "tipo": "distrital",
+   "lat": -12.067,
+   "lng": -77.017,
+   "estado": "sin_datos"
+  },
+  {
+   "nombre": "Lince",
+   "tipo": "distrital",
+   "lat": -12.085,
+   "lng": -77.035,
+   "estado": "sin_datos"
+  },
+  {
+   "nombre": "Los Olivos",
+   "tipo": "distrital",
+   "lat": -11.97,
+   "lng": -77.07,
+   "estado": "sin_datos"
+  },
+  {
+   "nombre": "Lurigancho-Chosica",
+   "tipo": "distrital",
+   "lat": -11.94,
+   "lng": -76.7,
+   "estado": "sin_datos"
+  },
+  {
+   "nombre": "Lurín",
+   "tipo": "distrital",
+   "lat": -12.275,
+   "lng": -76.88,
+   "estado": "sin_datos"
+  },
+  {
+   "nombre": "Magdalena del Mar",
+   "tipo": "distrital",
+   "lat": -12.09,
+   "lng": -77.073,
+   "estado": "sin_datos"
+  },
+  {
+   "nombre": "Miraflores",
+   "tipo": "distrital",
+   "lat": -12.12,
+   "lng": -77.03,
+   "estado": "sin_datos"
+  },
+  {
+   "nombre": "Pachacámac",
+   "tipo": "distrital",
+   "lat": -12.228,
+   "lng": -76.85,
+   "estado": "sin_datos"
+  },
+  {
+   "nombre": "Pucusana",
+   "tipo": "distrital",
+   "lat": -12.482,
+   "lng": -76.797,
+   "estado": "sin_datos"
+  },
+  {
+   "nombre": "Pueblo Libre",
+   "tipo": "distrital",
+   "lat": -12.074,
+   "lng": -77.063,
+   "estado": "documentado",
+   "hito": "Proceso del PP 2027 aprobado con el Decreto de Alcaldía N.° 003-2026-MPL (27/04/2026). Publicó agenda, lista definitiva de agentes participantes y talleres de capacitación y de rendición de cuentas.",
+   "fuente": "gob.pe · Municipalidad de Pueblo Libre",
+   "enlace": "https://www.gob.pe/institucion/munipueblolibre-lima/informes-publicaciones/8117019-presupuesto-participativo-2027",
+   "fecha": "2026-05-29"
+  },
+  {
+   "nombre": "Puente Piedra",
+   "tipo": "distrital",
+   "lat": -11.865,
+   "lng": -77.075,
+   "estado": "sin_datos"
+  },
+  {
+   "nombre": "Punta Hermosa",
+   "tipo": "distrital",
+   "lat": -12.335,
+   "lng": -76.825,
+   "estado": "sin_datos"
+  },
+  {
+   "nombre": "Punta Negra",
+   "tipo": "distrital",
+   "lat": -12.366,
+   "lng": -76.795,
+   "estado": "sin_datos"
+  },
+  {
+   "nombre": "Rímac",
+   "tipo": "distrital",
+   "lat": -12.027,
+   "lng": -77.03,
+   "estado": "sin_datos"
+  },
+  {
+   "nombre": "San Bartolo",
+   "tipo": "distrital",
+   "lat": -12.389,
+   "lng": -76.78,
+   "estado": "sin_datos"
+  },
+  {
+   "nombre": "San Borja",
+   "tipo": "distrital",
+   "lat": -12.1,
+   "lng": -76.995,
+   "estado": "documentado",
+   "hito": "Convocatoria al PP 2027 (31/07/2026), lista de agentes participantes (31/08/2026) y cuatro talleres entre setiembre y el 5 de octubre de 2026.",
+   "fuente": "gob.pe · Municipalidad de San Borja",
+   "enlace": "https://www.gob.pe/institucion/munisanborja/colecciones/97759-presupuesto-participativo-2027",
+   "fecha": "2026-10-05"
+  },
+  {
+   "nombre": "San Isidro",
+   "tipo": "distrital",
+   "lat": -12.097,
+   "lng": -77.035,
+   "estado": "sin_datos"
+  },
+  {
+   "nombre": "San Juan de Lurigancho",
+   "tipo": "distrital",
+   "lat": -11.9754,
+   "lng": -76.996,
+   "estado": "sin_datos"
+  },
+  {
+   "nombre": "San Juan de Miraflores",
+   "tipo": "distrital",
+   "lat": -12.156,
+   "lng": -76.97,
+   "estado": "sin_datos"
+  },
+  {
+   "nombre": "San Luis",
+   "tipo": "distrital",
+   "lat": -12.075,
+   "lng": -76.995,
+   "estado": "sin_datos"
+  },
+  {
+   "nombre": "San Martín de Porres",
+   "tipo": "distrital",
+   "lat": -12.0,
+   "lng": -77.08,
+   "estado": "sin_datos"
+  },
+  {
+   "nombre": "San Miguel",
+   "tipo": "distrital",
+   "lat": -12.077,
+   "lng": -77.09,
+   "estado": "sin_datos"
+  },
+  {
+   "nombre": "Santa Anita",
+   "tipo": "distrital",
+   "lat": -12.045,
+   "lng": -76.97,
+   "estado": "sin_datos"
+  },
+  {
+   "nombre": "Santa María del Mar",
+   "tipo": "distrital",
+   "lat": -12.405,
+   "lng": -76.775,
+   "estado": "sin_datos"
+  },
+  {
+   "nombre": "Santa Rosa",
+   "tipo": "distrital",
+   "lat": -11.8,
+   "lng": -77.17,
+   "estado": "sin_datos"
+  },
+  {
+   "nombre": "Santiago de Surco",
+   "tipo": "distrital",
+   "lat": -12.145,
+   "lng": -76.995,
+   "estado": "sin_datos"
+  },
+  {
+   "nombre": "Surquillo",
+   "tipo": "distrital",
+   "lat": -12.112,
+   "lng": -77.01,
+   "estado": "sin_datos"
+  },
+  {
+   "nombre": "Villa El Salvador",
+   "tipo": "distrital",
+   "lat": -12.213,
+   "lng": -76.935,
+   "estado": "sin_datos"
+  },
+  {
+   "nombre": "Villa María del Triunfo",
+   "tipo": "distrital",
+   "lat": -12.165,
+   "lng": -76.94,
+   "estado": "documentado",
+   "hito": "Reglamento y cronograma del PP 2027 basado en resultados, publicados en El Peruano el 05/07/2026.",
+   "fuente": "El Peruano",
+   "enlace": "https://busquedas.elperuano.pe/dispositivo/NL/2530709-1",
+   "fecha": "2026-07-05"
+  }
+ ]
+}
