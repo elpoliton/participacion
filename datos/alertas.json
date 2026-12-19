@@ -24,6 +24,12 @@
     "enlace": "https://elperuano.pe/noticia/311281-jne-declara-concluido-el-proceso-de-elecciones-municipales-2026-y-establece-la-continuidad-de-autoridades",
     "relacionados": [
       {
+        "titulo": "Resolución N° 4903-2026-JNE (texto oficial en El Peruano)",
+        "fuente": "El Peruano",
+        "enlace": "https://busquedas.elperuano.pe/dispositivo/NL/2584211-1",
+        "fecha": "2026-12-17"
+      },
+      {
         "titulo": "Elecciones municipales 2027: estos son los 14 distritos que deberán volver a las urnas",
         "fuente": "RPP",
         "enlace": "https://rpp.pe/politica/elecciones/elecciones-municipales-2027-estos-son-los-14-distritos-del-peru-que-deberan-volver-a-las-urnas-segun-el-jne-noticia-1723050",
@@ -46,6 +52,12 @@
         "fuente": "Noticias Piura 3.0",
         "enlace": "https://noticiaspiura30.pe/piura-san-juan-de-bigote-tendra-elecciones-complementarias-en-2027/",
         "fecha": ""
+      },
+      {
+        "titulo": "JNE oficializa la conclusión del proceso de elecciones municipales 2026",
+        "fuente": "Andina",
+        "enlace": "https://andina.pe/agencia/noticia-jne-oficializa-conclusion-proceso-elecciones-municipales-2026-1104094.aspx",
+        "fecha": "2026-12-17"
       }
     ],
     "imagen": "",
@@ -59,7 +71,8 @@
       "Arequipa"
     ],
     "acceso": "libre",
-    "destacado": true
+    "destacado": true,
+    "actualizado": "2026-12-19"
   },
   {
     "id": "2026-12-17-moquegua-proclaman-gobernador-244-votos",
@@ -198,7 +211,7 @@
       "Áncash"
     ],
     "acceso": "libre",
-    "destacado": true
+    "destacado": false
   },
   {
     "id": "2026-12-16-jne-restablece-credencial-alcalde-yuracmarca",
@@ -1019,11 +1032,11 @@
     "id": "2026-11-11-segunda-eleccion-regional-6-dic",
     "publicado": "2026-11-11",
     "agregado": "2026-12-01",
-    "actualizado": "2026-12-18",
+    "actualizado": "2026-12-19",
     "tipo": "eleccion",
     "categoria": "elecciones",
-    "titulo": "Segunda Elección Regional 2026: Tacna, Moquegua y Puno ya proclamaron; Loreto proclama el 18/12 y Tumbes sigue en el JEE",
-    "resumen": "El 6 de diciembre se eligió gobernador y vicegobernador en 15 regiones. La Oficina Nacional de Procesos Electorales (ONPE) procesó todas las actas y los Jurados Electorales Especiales (JEE) ya proclaman: el 17/12 se oficializó a Mario Ruiz Rubio en Tacna y a Juan Luis Herrera en Moquegua, y los cuatro JEE de Puno proclamaron el 16 y 17/12. En Loreto, con el 100 % de actas, Fernando Meléndez (Alianza para el Progreso) supera a Vladimir Chong (Somos Perú) por 3015 votos (50,44 % contra 49,56 %); el JEE de Maynas convocó la audiencia de proclamación para el viernes 18/12 a las 10:00. Tumbes (121 votos) sigue en revisión. Tras cada proclamación hay tres días para impugnar; el Jurado Nacional de Elecciones (JNE) ha ofrecido cerrar todo antes del 31/12.",
+    "titulo": "Segunda Elección Regional 2026: Loreto proclamaría a su gobernador antes del 23/12 y Tumbes sigue en el JEE",
+    "resumen": "El 6 de diciembre se eligió gobernador y vicegobernador en 15 regiones; Tacna, Moquegua y Puno ya proclamaron el 16 y 17/12. En Loreto, el Jurado Nacional de Elecciones (JNE) informó el 18/12 que ya se resolvieron los 314 pedidos de nulidad de mesa (incluidas las apelaciones) y venció el plazo para recursos: faltan las proclamaciones de los cinco Jurados Electorales Especiales (JEE) de la región y luego el acta general del JEE de Maynas, que podría emitirse antes del miércoles 23/12. Fernando Meléndez (Alianza para el Progreso) lidera el conteo al 100 % sobre Vladimir Chong (Somos Perú). Tumbes, con 121 votos de diferencia y actas impugnadas, sigue en revisión. Las nuevas autoridades asumen el 1/01/2027.",
     "entidad": "JNE / ONPE",
     "norma": "Decreto Supremo N° 150-2026-PCM",
     "ambito": "nacional",
@@ -1037,7 +1050,13 @@
     "enlace": "https://elperuano.pe/noticia/308752-elecciones-regionales-2026-conoce-cuando-se-elegira-a-gobernadores-y-vicegobernadores-en-segunda-vuelta",
     "relacionados": [
       {
-        "titulo": "Loreto: en conteo final APP obtiene 50,437 % y Somos Perú 49,563 %; proclamación el 18/12",
+        "titulo": "JNE señala que la proclamación del gobernador regional de Loreto podría realizarse antes del 23 de diciembre",
+        "fuente": "Diario La Región",
+        "enlace": "https://diariolaregion.com/jne-senala-que-proclamacion-del-gobernador-regional-de-loreto-podria-realizarse-antes-del-23-de-diciembre/",
+        "fecha": "2026-12-18"
+      },
+      {
+        "titulo": "Loreto: en conteo final APP obtiene 50,437 % y Somos Perú 49,563 %",
         "fuente": "Diario La Región",
         "enlace": "https://diariolaregion.com/en-conteo-final-para-gobernacion-regional-app-obtiene-mayor-votacion-con-50-437-y-somos-peru-con-49-563/",
         "fecha": "2026-12-18"
@@ -1183,7 +1202,7 @@
     ],
     "acceso": "libre",
     "destacado": true,
-    "como_participar": "Las audiencias de proclamación de los JEE y del Pleno del JNE son públicas: síguelas en JNE Media (YouTube y Facebook del JNE), como la de Loreto el 18/12 a las 10:00. Compara el resultado con los datos por mesa de la ONPE y, si fuiste personero y tienes pruebas de irregularidades, preséntalas dentro de los tres días de la proclamación.",
+    "como_participar": "Las audiencias de proclamación de los JEE y del Pleno del JNE son públicas: síguelas en JNE Media (YouTube y Facebook del JNE); la de Loreto se espera antes del 23/12. Compara el resultado con los datos por mesa de la ONPE y, si fuiste personero y tienes pruebas de irregularidades, preséntalas dentro de los tres días de la proclamación.",
     "dirigido_a": ""
   },
   {

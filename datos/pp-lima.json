@@ -287,7 +287,11 @@
    "tipo": "distrital",
    "lat": -12.0,
    "lng": -77.08,
-   "estado": "sin_datos"
+   "estado": "documentado",
+   "hito": "Con el Decreto de Alcaldía N.° 015-2026/MDSMP (7/12/2026, publicado el 9/12/2026) amplió hasta el 15/12/2026 el plazo para que los agentes participantes paguen el cofinanciamiento de los proyectos priorizados en el PP 2027.",
+   "fuente": "El Peruano",
+   "enlace": "https://busquedas.elperuano.pe/dispositivo/NL/2582389-1",
+   "fecha": "2026-12-09"
   },
   {
    "nombre": "San Miguel",
