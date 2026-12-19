@@ -301,7 +301,7 @@
   $("#props").innerHTML=PROPS.map(p=>`<article class="prop reveal"><span class="ico" aria-hidden="true">${p.ico}</span><span class="plazo">${esc(p.plazo)}</span><h3>${esc(p.t)}</h3><p style="margin:0">${esc(p.r)}</p><details><summary><span class="t"></span></summary><div><ul>${p.m.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div></details></article>`).join("");
 
   // Mapa
-  const mapa=L.map("mapa",{scrollWheelZoom:false,zoomControl:true}).setView([-12.08,-76.97],10);
+  const mapa=L.map("mapa",{scrollWheelZoom:false,zoomControl:true,zoomSnap:0.25}).setView([-12.08,-76.97],10);
   let teselas=null;
   function ponerTeselas(){
     if(teselas) return;
@@ -349,7 +349,7 @@
       capas.push({p,m});
       if(!reducir) setTimeout(()=>{let r=0;const T=radio(p),s=setInterval(()=>{r+=T/8;m.setRadius(Math.min(r,T));if(r>=T)clearInterval(s);},24);},300+i*35);
     });
-    try{ mapa.fitBounds(L.latLngBounds(procesos.map(p=>[p.lat,p.lng])),{padding:[24,24]}); }catch(e){}
+    try{ mapa.invalidateSize(); mapa.fitBounds(L.latLngBounds(procesos.map(p=>[p.lat,p.lng])),{padding:[16,16]}); }catch(e){}
     filtrar();
   }).catch(()=>{$("#mapa").innerHTML='<p class="vacio" style="padding:20px">No se pudo cargar el mapa.</p>';});
   $$("[data-f]").forEach(x=>x.onchange=filtrar); $("#buscar").oninput=filtrar;
