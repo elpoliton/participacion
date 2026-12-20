@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19",
+ "actualizado": "2026-12-20",
  "ciclo": "PP 2027 (se decidió durante 2026)",
  "nota": "Recopilación inicial de POLITON con fuentes oficiales. Que un distrito figure «sin información recopilada» no significa que no haga su presupuesto participativo (es obligatorio por ley): significa que aún no lo hemos verificado.",
  "procesos": [
@@ -326,7 +326,11 @@
    "tipo": "distrital",
    "lat": -12.145,
    "lng": -76.995,
-   "estado": "sin_datos"
+   "estado": "documentado",
+   "hito": "Convocó al presupuesto participativo 2027 con el Decreto de Alcaldía N.° 006-2026-MSS (27/02/2026) y capacitó a los agentes participantes en el Taller I, con el cronograma de fases y el marco de inversión del distrito.",
+   "fuente": "Municipalidad de Santiago de Surco",
+   "enlace": "https://www.munisurco.gob.pe/wp-content/uploads/2020/07/TALLER-I-PP-2027.pdf",
+   "fecha": "2026-02-27"
   },
   {
    "nombre": "Surquillo",
@@ -340,7 +344,11 @@
    "tipo": "distrital",
    "lat": -12.213,
    "lng": -76.935,
-   "estado": "sin_datos"
+   "estado": "documentado",
+   "hito": "Publicó en su página de gob.pe la campaña «Talleres del Presupuesto Participativo Específico 2027» para que los vecinos prioricen proyectos del distrito.",
+   "fuente": "Municipalidad de Villa El Salvador (gob.pe)",
+   "enlace": "https://www.gob.pe/institucion/munivillaelsalvador/campa%C3%B1as/143317-talleres-del-presupuesto-participativo-especifico-2027",
+   "fecha": ""
   },
   {
    "nombre": "Villa María del Triunfo",

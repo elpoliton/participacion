@@ -5,24 +5,42 @@
     "agregado": "2026-12-18",
     "tipo": "eleccion",
     "categoria": "elecciones",
-    "titulo": "14 distritos volverán a votar por alcalde en 2027: el JNE cierra las Elecciones Municipales 2026",
-    "resumen": "El Jurado Nacional de Elecciones (JNE) declaró concluidas las Elecciones Municipales 2026 y pidió a la Presidencia de la República convocar Elecciones Municipales Complementarias 2027 en 14 distritos donde los Jurados Electorales Especiales (JEE) anularon la votación del 4 de octubre (por graves irregularidades, ausentismo mayor al 50 % o votos nulos y blancos por encima de dos tercios). Son Pebas, Yavarí, Parinari, Santa Cruz y Balsapuerto (Loreto); Pataz, Urpay y Lucma (La Libertad); Chachas y Lari (Arequipa); Yurúa (Ucayali); Fitzcarrald (Madre de Dios); San Juan de Bigote (Piura) y Chicla (Huarochirí, Lima). Mientras tanto, el alcalde y los regidores 2023-2026 siguen en funciones; por ley la votación sería el primer domingo de julio, el 4/07/2027.",
-    "como_participar": "Si vives en uno de estos distritos, revisa que tu DNI tenga tu dirección actual (el padrón del RENIEC se cierra meses antes de la elección) y espera el decreto de convocatoria con el cronograma. Si quieres postular, consulta con tu partido o movimiento los plazos de inscripción de listas que fijará ese cronograma, y exige a tu autoridad actual que rinda cuentas mientras siga en el cargo.",
+    "titulo": "Elecciones complementarias 2027 en 14 distritos: el padrón se cierra el 5 de enero y se vota el 4 de julio",
+    "resumen": "El Jurado Nacional de Elecciones (JNE) aprobó el cronograma de las Elecciones Municipales Complementarias 2027 (Resolución N° 4952-2026-JNE, publicada el 19/12): el padrón electoral se cierra el 5 de enero, las primarias de afiliados son el 28 de febrero y las de delegados el 7 de marzo, las listas se presentan hasta el 16 de marzo y la votación es el domingo 4 de julio de 2027. Se repite la elección de alcalde y regidores en 14 distritos donde se anuló la votación del 4 de octubre: Pebas, Yavarí, Parinari, Santa Cruz y Balsapuerto (Loreto); Pataz, Urpay y Lucma (La Libertad); Chachas y Lari (Arequipa); Yurúa (Ucayali); Fitzcarrald (Madre de Dios); San Juan de Bigote (Piura) y Chicla (Huarochirí, Lima). Hasta que asuman los nuevos, siguen en funciones el alcalde y los regidores 2023-2026 (Resolución N° 4903-2026-JNE).",
+    "como_participar": "Si vives en uno de estos 14 distritos y tu DNI tiene otra dirección, actualízala en el Registro Nacional de Identificación y Estado Civil (RENIEC) a más tardar el martes 5 de enero de 2027, fecha límite del cierre del padrón; un cambio posterior ya no cuenta para esta elección. Si quieres postular, tu organización política debe entregar sus candidaturas a la ONPE hasta el 9 de febrero y presentar la lista ante el Jurado Electoral Especial (JEE) hasta el 16 de marzo.",
     "dirigido_a": "Electores de los 14 distritos y organizaciones políticas locales",
     "modalidad": "presencial",
     "hora": "",
     "entidad": "JNE",
-    "norma": "Resolución N° 4903-2026-JNE",
+    "norma": "Resolución N° 4952-2026-JNE (cronograma) y Resolución N° 4903-2026-JNE",
     "ambito": "nacional",
     "departamento": "Lima",
     "lugar": "14 distritos de 7 departamentos",
     "lat": -12.046,
     "lng": -77.043,
-    "fecha_clave": "2027-07-04",
-    "fecha_clave_texto": "Fecha prevista de la elección complementaria (a confirmar en la convocatoria)",
+    "fecha_clave": "2027-01-05",
+    "fecha_clave_texto": "Cierre del padrón electoral (actualiza la dirección de tu DNI) · elección el 4/07/2027",
     "fuente": "El Peruano",
     "enlace": "https://elperuano.pe/noticia/311281-jne-declara-concluido-el-proceso-de-elecciones-municipales-2026-y-establece-la-continuidad-de-autoridades",
     "relacionados": [
+      {
+        "titulo": "Resolución N° 4952-2026-JNE: cronograma de las Elecciones Municipales Complementarias 2027 (texto oficial)",
+        "fuente": "El Peruano",
+        "enlace": "https://busquedas.elperuano.pe/dispositivo/NL/2585313-1",
+        "fecha": "2026-12-19"
+      },
+      {
+        "titulo": "JNE aprueba el cronograma electoral de Elecciones Municipales Complementarias 2027",
+        "fuente": "Andina",
+        "enlace": "https://andina.pe/agencia/noticia-jne-aprueba-cronograma-electoral-elecciones-municipales-complementarias-2027-1104386.aspx",
+        "fecha": "2026-12-19"
+      },
+      {
+        "titulo": "Elecciones Municipales Complementarias 2027: JNE fija fecha de votación en 14 distritos del país",
+        "fuente": "Diario Correo",
+        "enlace": "https://diariocorreo.pe/peru/elecciones-municipales-complementarias-2027-jne-fija-fecha-de-votacion-en-14-distritos-del-pais-noticia/",
+        "fecha": "2026-12-19"
+      },
       {
         "titulo": "Resolución N° 4903-2026-JNE (texto oficial en El Peruano)",
         "fuente": "El Peruano",
@@ -68,11 +86,13 @@
       "ERM 2026",
       "Loreto",
       "La Libertad",
-      "Arequipa"
+      "Arequipa",
+      "cronograma electoral",
+      "padrón electoral"
     ],
     "acceso": "libre",
     "destacado": true,
-    "actualizado": "2026-12-19"
+    "actualizado": "2026-12-20"
   },
   {
     "id": "2026-12-17-moquegua-proclaman-gobernador-244-votos",
@@ -713,6 +733,18 @@
         "fuente": "El Peruano",
         "enlace": "https://elperuano.pe/noticia/309432-pcm-fortalece-capacidades-de-185-municipalidades-del-norte-del-pais-para-el-inicio-de-la-gestion-2027-2030",
         "fecha": ""
+      },
+      {
+        "titulo": "SERVIR orienta a nuevas autoridades municipales sobre contratación y gestión de recursos humanos (IV Jornada Macrorregional Sur, Arequipa)",
+        "fuente": "El Peruano",
+        "enlace": "https://www.elperuano.pe/noticia/311038-servir-orienta-a-nuevas-autoridades-municipales-sobre-contratacion-y-gestion-de-recursos-humanos",
+        "fecha": "2026-12-15"
+      },
+      {
+        "titulo": "SERVIR ofrece apoyo a nuevas alcaldesas para conformar sus equipos técnicos (Laboratorio de Alcaldesas 2026)",
+        "fuente": "El Peruano",
+        "enlace": "https://www.elperuano.pe/noticia/311409-servir-ofrece-apoyo-a-nuevas-alcaldesas-para-conformar-sus-equipos-tecnicos",
+        "fecha": "2026-12-18"
       }
     ],
     "imagen": "",
@@ -738,7 +770,8 @@
       "autoridades electas",
       "inducción",
       "descentralización"
-    ]
+    ],
+    "actualizado": "2026-12-20"
   },
   {
     "publicado": "2026-12-12",

@@ -4,7 +4,7 @@
       "nombre": "Alertas diarias de participación ciudadana",
       "descripcion": "Cada mañana revisa el boletín de Normas Legales de El Peruano, las webs del JNE, ONPE, RENIEC y Poder Judicial, la prensa y las redes de autoridades; agrega o actualiza las alertas, publica el boletín del día en esta web.",
       "horario": "Todos los días, 7:01 a. m. (hora de Lima)",
-      "ultima_actualizacion": "2026-12-19",
+      "ultima_actualizacion": "2026-12-20",
       "fuentes": [
         "El Peruano (Normas Legales)",
         "JNE",
