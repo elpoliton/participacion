@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20",
+ "actualizado": "2026-12-21",
  "ciclo": "PP 2027 (se decidió durante 2026)",
  "nota": "Recopilación inicial de POLITON con fuentes oficiales. Que un distrito figure «sin información recopilada» no significa que no haga su presupuesto participativo (es obligatorio por ley): significa que aún no lo hemos verificado.",
  "procesos": [
@@ -26,7 +26,11 @@
    "tipo": "distrital",
    "lat": -12.026,
    "lng": -76.92,
-   "estado": "sin_datos"
+   "estado": "documentado",
+   "hito": "Nueva ordenanza que regula su presupuesto participativo basado en resultados (Ordenanza N.° 652-MDA, publicada el 24/11/2026): reglas para los agentes participantes en siete zonas. Reemplaza las ordenanzas 272 y 399.",
+   "fuente": "El Peruano",
+   "enlace": "https://busquedas.elperuano.pe/dispositivo/NL/2577415-1",
+   "fecha": "2026-11-24"
   },
   {
    "nombre": "Barranco",
@@ -94,7 +98,11 @@
    "tipo": "distrital",
    "lat": -11.94,
    "lng": -77.05,
-   "estado": "sin_datos"
+   "estado": "documentado",
+   "hito": "Reglamento del PP 2027 con la Ordenanza N.° 737/MDC y convocatoria con el Decreto de Alcaldía N.° 006-2026-AL/MDC; inscribió agentes participantes del 20 al 22 de abril de 2026 y publicó los resultados.",
+   "fuente": "Municipalidad de Comas",
+   "enlace": "https://www.municomas.gob.pe/gestion-municipal/presupuesto-participativo",
+   "fecha": ""
   },
   {
    "nombre": "El Agustino",
@@ -181,7 +189,13 @@
    "tipo": "distrital",
    "lat": -12.12,
    "lng": -77.03,
-   "estado": "sin_datos"
+   "estado": "documentado",
+   "hito": "451 vecinos priorizaron tres proyectos por S/ 6.5 millones para 2027: contenedores soterrados, mejora de cinco parques y dos buses inclusivos (acta del 24/03/2026). También eligieron a su comité de vigilancia.",
+   "fuente": "Municipalidad de Miraflores",
+   "enlace": "https://www.miraflores.gob.pe/vecinos-priorizaron-tres-proyectos-que-se-ejecutaran-con-presupuesto-participativo-2027/",
+   "fecha": "2026-03-25",
+   "monto": 6500000,
+   "participantes": 451
   },
   {
    "nombre": "Pachacámac",
@@ -213,7 +227,11 @@
    "tipo": "distrital",
    "lat": -11.865,
    "lng": -77.075,
-   "estado": "sin_datos"
+   "estado": "documentado",
+   "hito": "Reglamento del PP 2027 con la Ordenanza N.° 484-MDPP y el Decreto de Alcaldía N.° 003-2026-ALC_MDPP. Publicó talleres, evaluación técnica y actas de las zonas Norte, Centro y Sur.",
+   "fuente": "Municipalidad de Puente Piedra",
+   "enlace": "https://weboficial.munipuentepiedra.gob.pe/presupuesto-participativo/",
+   "fecha": ""
   },
   {
    "nombre": "Punta Hermosa",
