@@ -111,9 +111,9 @@
     "tipo": "eleccion",
     "categoria": "elecciones",
     "titulo": "Elecciones complementarias 2027 en 14 distritos: el padrón se cierra el 5 de enero y se vota el 4 de julio",
-    "resumen": "El Jurado Nacional de Elecciones (JNE) aprobó el cronograma de las Elecciones Municipales Complementarias 2027 (Resolución N° 4952-2026-JNE, publicada el 19/12): el padrón electoral se cierra el 5 de enero, las primarias de afiliados son el 28 de febrero y las de delegados el 7 de marzo, las listas se presentan hasta el 16 de marzo y la votación es el domingo 4 de julio de 2027. Se repite la elección de alcalde y regidores en 14 distritos donde se anuló la votación del 4 de octubre: Pebas, Yavarí, Parinari, Santa Cruz y Balsapuerto (Loreto); Pataz, Urpay y Lucma (La Libertad); Chachas y Lari (Arequipa); Yurúa (Ucayali); Fitzcarrald (Madre de Dios); San Juan de Bigote (Piura) y Chicla (Huarochirí, Lima). Hasta que asuman los nuevos, siguen en funciones el alcalde y los regidores 2023-2026 (Resolución N° 4903-2026-JNE).",
-    "como_participar": "Si vives en uno de estos 14 distritos y tu DNI tiene otra dirección, actualízala en el Registro Nacional de Identificación y Estado Civil (RENIEC) a más tardar el martes 5 de enero de 2027, fecha límite del cierre del padrón; un cambio posterior ya no cuenta para esta elección. Si quieres postular, hazlo con una organización política con inscripción vigente: debe comunicar a la ONPE su modalidad de primarias hasta el 8 de enero, entregar sus candidaturas hasta el 9 de febrero y presentar la lista ante el Jurado Electoral Especial (JEE) hasta el 16 de marzo.",
-    "dirigido_a": "Electores de los 14 distritos y organizaciones políticas locales",
+    "resumen": "El Jurado Nacional de Elecciones (JNE) aprobó el cronograma de las Elecciones Municipales Complementarias 2027 (Resolución N° 4952-2026-JNE, publicada el 19/12): el padrón electoral se cierra el 5 de enero, las primarias de afiliados son el 28 de febrero y las de delegados el 7 de marzo, las listas se presentan hasta el 16 de marzo y la votación es el domingo 4 de julio de 2027. Se repite la elección de alcalde y regidores en 14 distritos donde se anuló la votación del 4 de octubre: Pebas, Yavarí, Parinari, Santa Cruz y Balsapuerto (Loreto); Pataz, Urpay y Lucma (La Libertad); Chachas y Lari (Arequipa); Yurúa (Ucayali); Fitzcarrald (Madre de Dios); San Juan de Bigote (Piura) y Chicla (Huarochirí, Lima). Hasta que asuman los nuevos, siguen en funciones el alcalde y los regidores 2023-2026 (Resolución N° 4903-2026-JNE). Novedad del 21/12: el Registro Nacional de Identificación y Estado Civil (RENIEC) abrió el registro de extranjeros residentes que quieran votar en 12 de estos distritos (no en Yurúa ni Yavarí, por ser zonas de frontera).",
+    "como_participar": "Si vives en uno de estos 14 distritos y tu DNI tiene otra dirección, actualízala en el Registro Nacional de Identificación y Estado Civil (RENIEC) a más tardar el martes 5 de enero de 2027, fecha límite del cierre del padrón; un cambio posterior ya no cuenta para esta elección. Si quieres postular, hazlo con una organización política con inscripción vigente: debe comunicar a la ONPE su modalidad de primarias hasta el 8 de enero, entregar sus candidaturas hasta el 9 de febrero y presentar la lista ante el Jurado Electoral Especial (JEE) hasta el 16 de marzo. Si eres extranjero, tienes 18 años o más y más de dos años de residencia continua en el Perú, inscríbete en persona en una agencia del RENIEC para poder votar en tu distrito.",
+    "dirigido_a": "Electores de los 14 distritos (incluidos extranjeros residentes en 12 de ellos) y organizaciones políticas locales",
     "modalidad": "presencial",
     "hora": "",
     "entidad": "JNE",
@@ -128,6 +128,12 @@
     "fuente": "El Peruano",
     "enlace": "https://elperuano.pe/noticia/311281-jne-declara-concluido-el-proceso-de-elecciones-municipales-2026-y-establece-la-continuidad-de-autoridades",
     "relacionados": [
+      {
+        "titulo": "Elecciones municipales complementarias 2027: Reniec abre inscripción de extranjeros residentes",
+        "fuente": "Gestión",
+        "enlace": "https://gestion.pe/peru/politica/elecciones-municipales-complementarias-2027-reniec-abre-inscripcion-de-extranjeros-residentes-noticia",
+        "fecha": "2026-12-21"
+      },
       {
         "titulo": "JNE aprobó cronograma electoral de Elecciones Municipales Complementarias 2027 (todas las fechas)",
         "fuente": "La República",
@@ -205,11 +211,12 @@
       "La Libertad",
       "Arequipa",
       "cronograma electoral",
-      "padrón electoral"
+      "padrón electoral",
+      "extranjeros residentes"
     ],
     "acceso": "libre",
     "destacado": true,
-    "actualizado": "2026-12-21"
+    "actualizado": "2026-12-22"
   },
   {
     "id": "2026-12-17-moquegua-proclaman-gobernador-244-votos",
@@ -759,12 +766,18 @@
     "publicado": "2026-12-12",
     "agregado": "2026-12-12",
     "modalidad": "presencial",
-    "hora": "",
+    "hora": "09:00",
     "norma": "",
     "departamento": "Áncash",
     "fecha_clave": "2026-12-22",
     "fecha_clave_texto": "Segunda vuelta",
     "relacionados": [
+      {
+        "titulo": "Universidad Nacional del Santa elige hoy a su nuevo rector en segunda vuelta",
+        "fuente": "Diario de Chimbote",
+        "enlace": "https://diariodechimbote.com/2026/12/22/universidad-nacional-del-santa-elige-hoy-a-su-nuevo-rector-en-segunda-vuelta/",
+        "fecha": "2026-12-22"
+      },
       {
         "titulo": "Seis mil electores elegirán hoy al nuevo rector de la UNS",
         "fuente": "Diario de Chimbote",
@@ -805,11 +818,11 @@
     "tipo": "eleccion",
     "categoria": "universidades",
     "titulo": "Universidad Nacional del Santa: Sixto Díaz y José Ángeles Gariza van a segunda vuelta por el rectorado el martes 22 de diciembre",
-    "resumen": "Ninguna de las cinco listas ganó en la primera vuelta del 16 de diciembre en la Universidad Nacional del Santa (UNS, Nuevo Chimbote). Según la prensa local, la Lista 4 «UNS Transforma la Historia», de Sixto Díaz Tello, quedó primera con 29,56 %, y la Lista 3 «Somos UNS», de José Ángeles Gariza Cuzquipoma, segunda con 25,37 %; el voto estudiantil desplazó al tercer lugar a Rómulo Loayza. Ambas listas se enfrentan en segunda vuelta el martes 22/12.",
-    "como_participar": "Si eres docente o estudiante de la UNS, vuelve a votar el martes 22/12 con tu DNI. Revisa antes en los canales del Comité Electoral Universitario (CEU) la hora, las mesas y los resultados oficiales de la primera vuelta, y compara los planes de trabajo de las dos listas.",
+    "resumen": "Hoy, martes 22 de diciembre, docentes y estudiantes de la Universidad Nacional del Santa (UNS, Nuevo Chimbote) eligen rector en segunda vuelta, de 9:00 a 16:00, en la Facultad de Educación y Humanidades: hay 6122 electores en 30 mesas. Compiten la Lista 4 «UNS Transforma la Historia», de Sixto Díaz Tello (29,56 % en la primera vuelta del 16/12), y la Lista 3 «Somos UNS», de José Ángeles Gariza Cuzquipoma (25,37 %). El resultado se conocerá al cierre de la jornada.",
+    "como_participar": "Si eres docente o estudiante de la UNS, vota hoy de 9:00 a 16:00 en la Facultad de Educación y Humanidades con tu DNI. Luego revisa el acta de resultados del Comité Electoral Universitario (CEU) y, si viste irregularidades, preséntalas por escrito ante el CEU.",
     "entidad": "Comité Electoral Universitario de la Universidad Nacional del Santa",
     "ambito": "institucional",
-    "lugar": "Nuevo Chimbote (Santa, Áncash)",
+    "lugar": "Nuevo Chimbote (Santa, Áncash) · Facultad de Educación y Humanidades de la UNS",
     "lat": -9.125,
     "lng": -78.522,
     "fuente": "Diario de Chimbote",
@@ -821,7 +834,7 @@
       "elecciones universitarias",
       "Chimbote"
     ],
-    "actualizado": "2026-12-17"
+    "actualizado": "2026-12-22"
   },
   {
     "publicado": "2026-12-12",
@@ -901,6 +914,18 @@
     "fecha_clave_texto": "Plazo para firmar el acta de transferencia",
     "relacionados": [
       {
+        "titulo": "SERVIR orienta a nuevas autoridades municipales sobre contratación y recursos humanos (jornada de inducción de la PCM en Arequipa)",
+        "fuente": "El Peruano",
+        "enlace": "https://www.elperuano.pe/noticia/311038-servir-orienta-a-nuevas-autoridades-municipales-sobre-contratacion-y-gestion-de-recursos-humanos",
+        "fecha": "2026-12-15"
+      },
+      {
+        "titulo": "SERVIR ofrece apoyo a nuevas alcaldesas para conformar sus equipos técnicos (Laboratorio de Alcaldesas 2026)",
+        "fuente": "El Peruano",
+        "enlace": "https://www.elperuano.pe/noticia/311409-servir-ofrece-apoyo-a-nuevas-alcaldesas-para-conformar-sus-equipos-tecnicos",
+        "fecha": "2026-12-18"
+      },
+      {
         "titulo": "Cieneguilla: alcalde entrante Ronald Salazar pide intervención de la Contraloría",
         "fuente": "Andina",
         "enlace": "https://andina.pe/agencia/noticia-cieneguilla-alcalde-entrante-ronald-salazar-pide-intervencion-de-contraloria-1101442.aspx",
@@ -955,7 +980,7 @@
       "autoridades electas",
       "transparencia"
     ],
-    "actualizado": "2026-12-21"
+    "actualizado": "2026-12-22"
   },
   {
     "publicado": "2026-12-12",

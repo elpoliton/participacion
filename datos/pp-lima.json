@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21",
+ "actualizado": "2026-12-22",
  "ciclo": "PP 2027 (se decidió durante 2026)",
  "nota": "Recopilación inicial de POLITON con fuentes oficiales. Que un distrito figure «sin información recopilada» no significa que no haga su presupuesto participativo (es obligatorio por ley): significa que aún no lo hemos verificado.",
  "procesos": [
@@ -175,7 +175,11 @@
    "tipo": "distrital",
    "lat": -12.275,
    "lng": -76.88,
-   "estado": "sin_datos"
+   "estado": "documentado",
+   "hito": "Convocó su presupuesto participativo 2027 y aprobó el reglamento del proceso (Ordenanza Municipal N.° 535-2026/MDL, publicada el 10/03/2026), con el cronograma como anexo.",
+   "fuente": "El Peruano",
+   "enlace": "https://busquedas.elperuano.pe/dispositivo/NL/2492178-1",
+   "fecha": "2026-03-10"
   },
   {
    "nombre": "Magdalena del Mar",
@@ -284,7 +288,11 @@
    "tipo": "distrital",
    "lat": -11.9754,
    "lng": -76.996,
-   "estado": "sin_datos"
+   "estado": "documentado",
+   "hito": "Aprobó el reglamento de su presupuesto participativo 2027 (Ordenanza N.° 532-MDSJL, publicada el 17/02/2026): registro de agentes participantes del 16 al 20 de marzo y taller de priorización y formalización de acuerdos el 20 de mayo de 2026.",
+   "fuente": "El Peruano",
+   "enlace": "https://busquedas.elperuano.pe/dispositivo/NL/2487627-1",
+   "fecha": "2026-02-17"
   },
   {
    "nombre": "San Juan de Miraflores",
