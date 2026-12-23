@@ -766,12 +766,24 @@
     "publicado": "2026-12-12",
     "agregado": "2026-12-12",
     "modalidad": "presencial",
-    "hora": "09:00",
+    "hora": "",
     "norma": "",
     "departamento": "Áncash",
     "fecha_clave": "2026-12-22",
-    "fecha_clave_texto": "Segunda vuelta",
+    "fecha_clave_texto": "Segunda vuelta (ya realizada: ganó Sixto Díaz Tello)",
     "relacionados": [
+      {
+        "titulo": "Sixto Díaz Tello: «Capacidad de gestión tenemos, tenemos experiencia»",
+        "fuente": "Diario de Chimbote",
+        "enlace": "https://diariodechimbote.com/2026/12/23/sixto-diaz-tello-capacidad-de-gestion-tenemos-tenemos-experiencia/",
+        "fecha": "2026-12-23"
+      },
+      {
+        "titulo": "Sixto Díaz y José Ángeles Gariza disputarán segunda vuelta por el rectorado de la UNS",
+        "fuente": "Diario de Chimbote",
+        "enlace": "https://diariodechimbote.com/2026/12/17/sixto-diaz-y-jose-angeles-gariza-disputaran-segunda-vuelta-por-el-rectorado-de-la-uns/",
+        "fecha": "2026-12-17"
+      },
       {
         "titulo": "Universidad Nacional del Santa elige hoy a su nuevo rector en segunda vuelta",
         "fuente": "Diario de Chimbote",
@@ -812,29 +824,30 @@
     "imagen": "",
     "imagen_credito": "",
     "acceso": "libre",
-    "destacado": true,
+    "destacado": false,
     "dirigido_a": "Docentes y estudiantes de la UNS",
     "id": "2026-12-12-uns-eleccion-rector-16-dic",
     "tipo": "eleccion",
     "categoria": "universidades",
-    "titulo": "Universidad Nacional del Santa: Sixto Díaz y José Ángeles Gariza van a segunda vuelta por el rectorado el martes 22 de diciembre",
-    "resumen": "Hoy, martes 22 de diciembre, docentes y estudiantes de la Universidad Nacional del Santa (UNS, Nuevo Chimbote) eligen rector en segunda vuelta, de 9:00 a 16:00, en la Facultad de Educación y Humanidades: hay 6122 electores en 30 mesas. Compiten la Lista 4 «UNS Transforma la Historia», de Sixto Díaz Tello (29,56 % en la primera vuelta del 16/12), y la Lista 3 «Somos UNS», de José Ángeles Gariza Cuzquipoma (25,37 %). El resultado se conocerá al cierre de la jornada.",
-    "como_participar": "Si eres docente o estudiante de la UNS, vota hoy de 9:00 a 16:00 en la Facultad de Educación y Humanidades con tu DNI. Luego revisa el acta de resultados del Comité Electoral Universitario (CEU) y, si viste irregularidades, preséntalas por escrito ante el CEU.",
+    "titulo": "Universidad Nacional del Santa: Sixto Díaz Tello gana la segunda vuelta y será rector 2027-2031",
+    "resumen": "Sixto Díaz Tello (Lista 4 «UNS Transforma») ganó la segunda vuelta del 22 de diciembre por el rectorado de la Universidad Nacional del Santa (UNS, Nuevo Chimbote), con el 57,64 % de los votos válidos ponderados frente al 42,36 % de José Ángeles Gariza Cuzquipoma (Lista 3). Gariza tuvo más votos de estudiantes (2361 contra 1754), pero Díaz Tello ganó con amplitud entre los docentes (129 contra 69), cuyo voto pesa dos tercios. Según la prensa local, el Comité Electoral confirmó el conteo de los personeros, ninguna lista presentó reclamos y el perdedor aceptó el resultado.",
+    "como_participar": "Si eres docente o estudiante de la UNS, pide al Comité Electoral Universitario (CEU) el acta final y la resolución de proclamación, y guarda el plan de trabajo de la lista ganadora para exigir sus compromisos durante la gestión 2027-2031.",
     "entidad": "Comité Electoral Universitario de la Universidad Nacional del Santa",
     "ambito": "institucional",
     "lugar": "Nuevo Chimbote (Santa, Áncash) · Facultad de Educación y Humanidades de la UNS",
     "lat": -9.125,
     "lng": -78.522,
     "fuente": "Diario de Chimbote",
-    "enlace": "https://diariodechimbote.com/2026/12/17/sixto-diaz-y-jose-angeles-gariza-disputaran-segunda-vuelta-por-el-rectorado-de-la-uns/",
+    "enlace": "https://diariodechimbote.com/2026/12/23/sixto-diaz-tello-es-el-nuevo-rector-de-la-uns/",
     "etiquetas": [
       "UNS",
       "rector",
       "segunda vuelta",
       "elecciones universitarias",
-      "Chimbote"
+      "Chimbote",
+      "resultado"
     ],
-    "actualizado": "2026-12-22"
+    "actualizado": "2026-12-23"
   },
   {
     "publicado": "2026-12-12",
@@ -1239,13 +1252,13 @@
     "id": "2026-11-11-segunda-eleccion-regional-6-dic",
     "publicado": "2026-11-11",
     "agregado": "2026-12-01",
-    "actualizado": "2026-12-19",
+    "actualizado": "2026-12-23",
     "tipo": "eleccion",
     "categoria": "elecciones",
-    "titulo": "Segunda Elección Regional 2026: Loreto proclamaría a su gobernador antes del 23/12 y Tumbes sigue en el JEE",
-    "resumen": "El 6 de diciembre se eligió gobernador y vicegobernador en 15 regiones; Tacna, Moquegua y Puno ya proclamaron el 16 y 17/12. En Loreto, el Jurado Nacional de Elecciones (JNE) informó el 18/12 que ya se resolvieron los 314 pedidos de nulidad de mesa (incluidas las apelaciones) y venció el plazo para recursos: faltan las proclamaciones de los cinco Jurados Electorales Especiales (JEE) de la región y luego el acta general del JEE de Maynas, que podría emitirse antes del miércoles 23/12. Fernando Meléndez (Alianza para el Progreso) lidera el conteo al 100 % sobre Vladimir Chong (Somos Perú). Tumbes, con 121 votos de diferencia y actas impugnadas, sigue en revisión. Las nuevas autoridades asumen el 1/01/2027.",
+    "titulo": "Segunda Elección Regional 2026: el JNE dio conformidad a 47 actas de proclamación; Loreto y Tumbes, sin proclamación conocida",
+    "resumen": "El Pleno del Jurado Nacional de Elecciones (JNE) revisó de oficio y declaró conformes 47 actas de proclamación de la segunda vuelta regional del 6 de diciembre (Resoluciones N° 4995-2026-JNE, del 17/12, y N° 5001-2026-JNE, del 21/12), una revisión que no impide que las partes apelen dentro del plazo legal. Tacna, Moquegua y Puno proclamaron el 16 y 17/12. En Loreto, donde Fernando Meléndez (Alianza para el Progreso) ganó el conteo al 100 % sobre Vladimir Chong (Somos Perú), el JNE esperaba el acta general del Jurado Electoral Especial (JEE) de Maynas antes del 23/12, pero al cierre de esta edición no encontramos su publicación; Tumbes, con 121 votos de diferencia, tampoco tiene novedades públicas. El JNE debe cerrar el proceso antes del 31/12 y las nuevas autoridades asumen el 1/01/2027.",
     "entidad": "JNE / ONPE",
-    "norma": "Decreto Supremo N° 150-2026-PCM",
+    "norma": "Decreto Supremo N° 150-2026-PCM; Resoluciones N° 4995-2026-JNE y N° 5001-2026-JNE",
     "ambito": "nacional",
     "departamento": "Lima",
     "lugar": "15 regiones",
@@ -1256,6 +1269,12 @@
     "fuente": "El Peruano",
     "enlace": "https://elperuano.pe/noticia/308752-elecciones-regionales-2026-conoce-cuando-se-elegira-a-gobernadores-y-vicegobernadores-en-segunda-vuelta",
     "relacionados": [
+      {
+        "titulo": "JNE revisó de oficio 47 actas de proclamación de resultados de la Segunda Elección Regional",
+        "fuente": "El Peruano",
+        "enlace": "https://elperuano.pe/noticia/311658-jne-reviso-de-oficio-47-actas-de-proclamacion-de-resultados-de-la-segunda-eleccion-regional",
+        "fecha": "2026-12-22"
+      },
       {
         "titulo": "JNE señala que la proclamación del gobernador regional de Loreto podría realizarse antes del 23 de diciembre",
         "fuente": "Diario La Región",
@@ -1409,7 +1428,7 @@
     ],
     "acceso": "libre",
     "destacado": true,
-    "como_participar": "Las audiencias de proclamación de los JEE y del Pleno del JNE son públicas: síguelas en JNE Media (YouTube y Facebook del JNE); la de Loreto se espera antes del 23/12. Compara el resultado con los datos por mesa de la ONPE y, si fuiste personero y tienes pruebas de irregularidades, preséntalas dentro de los tres días de la proclamación.",
+    "como_participar": "Las audiencias de proclamación de los JEE y del Pleno del JNE son públicas: síguelas en JNE Media (YouTube y Facebook del JNE), en especial las de Loreto y Tumbes, que siguen pendientes. Compara el resultado con los datos por mesa de la ONPE y, si fuiste personero y tienes pruebas de irregularidades, apela dentro de los tres días siguientes a la proclamación.",
     "dirigido_a": ""
   },
   {
