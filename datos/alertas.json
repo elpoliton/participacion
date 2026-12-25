@@ -1,5 +1,83 @@
 [
   {
+    "id": "2026-12-24-mininter-prepublicacion-camaras-corporales-serenazgo",
+    "publicado": "2026-12-24",
+    "agregado": "2026-12-25",
+    "tipo": "norma",
+    "categoria": "prepublicacion",
+    "titulo": "Serenos con pistolas eléctricas usarán cámaras corporales: el Mininter recibe comentarios hasta el 8 de enero",
+    "resumen": "El Ministerio del Interior (Mininter) prepublicó el proyecto que fija las características de las cámaras de video corporales que deberán llevar los serenos municipales autorizados a portar pistolas eléctricas o de electrochoque. Esas cámaras graban imagen y sonido durante el servicio, así que la norma toca a la vez la seguridad ciudadana, el control de posibles abusos y la protección de los datos personales de los vecinos grabados. Cualquier persona, municipalidad o junta vecinal puede opinar durante 15 días calendario.",
+    "como_participar": "Lee el proyecto y su exposición de motivos en la sede digital del Mininter (gob.pe/mininter) y envía tus comentarios hasta el viernes 8 de enero de 2027 al correo recursosparalaseguridad@mininter.gob.pe o por la Mesa de Partes del Mininter. Puedes proponer, por ejemplo, cuándo debe encenderse la cámara, cuánto tiempo se guardan las grabaciones y cómo puede pedirlas un vecino.",
+    "dirigido_a": "Vecinos, juntas vecinales de seguridad ciudadana, municipalidades y gerencias de seguridad ciudadana, especialistas en derechos y datos personales",
+    "modalidad": "virtual",
+    "hora": "",
+    "entidad": "Ministerio del Interior",
+    "norma": "Resolución Ministerial N° 2019-2026-IN (23/12/2026)",
+    "ambito": "nacional",
+    "departamento": "Lima",
+    "lugar": "Todo el país",
+    "lat": -12.046,
+    "lng": -77.043,
+    "fecha_clave": "2027-01-08",
+    "fecha_clave_texto": "Último día para enviar comentarios",
+    "fuente": "El Peruano",
+    "enlace": "https://busquedas.elperuano.pe/dispositivo/NL/2586694-1",
+    "relacionados": [
+      {
+        "titulo": "El Peruano te informa: principales normas legales del jueves 24 de diciembre de 2026",
+        "fuente": "El Peruano",
+        "enlace": "https://elperuano.pe/noticia/311809-el-peruano-te-informa-consulta-aqui-las-principales-normas-legales-para-hoy-jueves-24-de-diciembre-del-2026",
+        "fecha": "2026-12-24"
+      }
+    ],
+    "imagen": "",
+    "imagen_credito": "",
+    "etiquetas": [
+      "prepublicación",
+      "serenazgo",
+      "seguridad ciudadana",
+      "cámaras corporales",
+      "datos personales"
+    ],
+    "acceso": "libre",
+    "destacado": false
+  },
+  {
+    "id": "2026-12-24-mml-ordenanza-2884-participacion-prevencion-delito",
+    "publicado": "2026-12-24",
+    "agregado": "2026-12-25",
+    "tipo": "norma",
+    "categoria": "vecinal",
+    "titulo": "Lima Metropolitana aprueba una ordenanza para que vecinos y empresas colaboren en la prevención del delito",
+    "resumen": "La Ordenanza N° 2884 de la Municipalidad Metropolitana de Lima (MML), vigente desde hoy 25/12, promueve que ciudadanos y empresas participen de forma voluntaria en la prevención de delitos: informando por los canales oficiales (Policía, Fiscalía u otras autoridades), difundiendo esos canales, sumándose a campañas y colaborando con las juntas vecinales de seguridad ciudadana. No crea comités ni inscripciones, y deroga el antiguo programa municipal de recompensas (Ordenanza N° 2544): si hay recompensas, las pagarán empresas privadas con sus propios fondos, no la MML. El alcalde debe aprobar un reglamento por decreto de alcaldía.",
+    "como_participar": "Si integras una junta vecinal de seguridad ciudadana, pide a la Gerencia de Seguridad Ciudadana de la MML (o de tu distrito) cómo se coordinará la colaboración y cuándo saldrá el reglamento. Cualquier vecino puede seguir su publicación en transparencia.munlima.gob.pe y pedir información por la Ley de Transparencia.",
+    "dirigido_a": "Vecinos de Lima Metropolitana, juntas vecinales de seguridad ciudadana y empresas",
+    "modalidad": "",
+    "hora": "",
+    "entidad": "Municipalidad Metropolitana de Lima",
+    "norma": "Ordenanza N° 2884 (17/12/2026)",
+    "ambito": "provincial",
+    "departamento": "Lima",
+    "lugar": "Lima Metropolitana",
+    "lat": -12.046,
+    "lng": -77.043,
+    "fecha_clave": "",
+    "fecha_clave_texto": "",
+    "fuente": "El Peruano",
+    "enlace": "https://busquedas.elperuano.pe/dispositivo/NL/2585930-1",
+    "relacionados": [],
+    "imagen": "",
+    "imagen_credito": "",
+    "etiquetas": [
+      "juntas vecinales",
+      "seguridad ciudadana",
+      "Lima Metropolitana",
+      "ordenanza"
+    ],
+    "acceso": "libre",
+    "destacado": false
+  },
+  {
     "id": "2026-12-20-mml-prepublicacion-ordenanza-areas-verdes",
     "publicado": "2026-12-20",
     "agregado": "2026-12-24",
@@ -435,7 +513,7 @@
     "tipo": "noticia",
     "categoria": "elecciones",
     "titulo": "Tumbes: 121 votos separan a los candidatos al Gobierno Regional y hay actas impugnadas en el JEE",
-    "resumen": "En la segunda vuelta regional de Tumbes, Luis Arévalo (Somos Perú) suma 58 778 votos y Carlos Feijóo (Fe en el Perú) 58 657, según el conteo de la ONPE: la diferencia es de solo 121 votos. Fe en el Perú impugnó 31 actas y pidió la nulidad de algunas mesas, que ahora revisa el Jurado Electoral Especial (JEE) de Tumbes. La prensa local informa además de la detención de una personera acusada de marcar cédulas y de chats atribuidos a personeros que ya fueron denunciados ante la Fiscalía; son acusaciones aún no probadas.",
+    "resumen": "En la segunda vuelta regional de Tumbes, Luis Arévalo (Somos Perú) suma 58 778 votos y Carlos Feijóo (Fe en el Perú) 58 657, según el conteo de la ONPE: la diferencia es de solo 121 votos. Fe en el Perú impugnó 31 actas y pidió la nulidad de algunas mesas, que ahora revisa el Jurado Electoral Especial (JEE) de Tumbes. La prensa local informa además de la detención de una personera acusada de marcar cédulas y de chats atribuidos a personeros que ya fueron denunciados ante la Fiscalía; son acusaciones aún no probadas. Actualización 25/12: Tumbes no figura en ninguna de las resoluciones de conformidad del JNE publicadas hasta hoy (N° 4995, 5001 y 5096-2026-JNE) y la prensa la cuenta entre las regiones que aún esperan su proclamación.",
     "como_participar": "Sigue las audiencias del JEE de Tumbes y del Pleno del JNE en JNE Media, y revisa el resultado de tu mesa en la web de la ONPE. Si viste irregularidades el 6/12, preséntalas con pruebas ante el JEE o la Fiscalía; el JNE debe proclamar antes del 31/12.",
     "dirigido_a": "Electores de la región Tumbes",
     "modalidad": "",
@@ -452,6 +530,12 @@
     "fuente": "Diario UNO",
     "enlace": "https://diariouno.pe/2026/12/14/tumbes-batalla-electoral-121-votos-separan-a-candidatos-en-elecciones-a-gobierno-regional/",
     "relacionados": [
+      {
+        "titulo": "JNE inicia proclamación de resultados de la segunda vuelta a 9 días del cambio de gestión (Piura y Tumbes, a la espera)",
+        "fuente": "La República",
+        "enlace": "https://larepublica.pe/politica/2026/12/22/jne-inicia-proclamacion-de-resultados-de-la-segunda-vuelta-a-9-dias-del-cambio-de-gestion-hnews-914650",
+        "fecha": "2026-12-22"
+      },
       {
         "titulo": "Chats filtrados, una detenida y apenas 121 votos de diferencia: la crítica definición por el Gobierno Regional de Tumbes",
         "fuente": "Diario UNO",
@@ -480,7 +564,8 @@
       "actas impugnadas"
     ],
     "acceso": "libre",
-    "destacado": true
+    "destacado": true,
+    "actualizado": "2026-12-25"
   },
   {
     "id": "2026-12-14-jne-restablece-credencial-gobernadora-region-lima",
@@ -1288,13 +1373,13 @@
     "id": "2026-11-11-segunda-eleccion-regional-6-dic",
     "publicado": "2026-11-11",
     "agregado": "2026-12-01",
-    "actualizado": "2026-12-23",
+    "actualizado": "2026-12-25",
     "tipo": "eleccion",
     "categoria": "elecciones",
-    "titulo": "Segunda Elección Regional 2026: el JNE dio conformidad a 47 actas de proclamación; Loreto y Tumbes, sin proclamación conocida",
-    "resumen": "El Pleno del Jurado Nacional de Elecciones (JNE) revisó de oficio y declaró conformes 47 actas de proclamación de la segunda vuelta regional del 6 de diciembre (Resoluciones N° 4995-2026-JNE, del 17/12, y N° 5001-2026-JNE, del 21/12), una revisión que no impide que las partes apelen dentro del plazo legal. Tacna, Moquegua y Puno proclamaron el 16 y 17/12. En Loreto, donde Fernando Meléndez (Alianza para el Progreso) ganó el conteo al 100 % sobre Vladimir Chong (Somos Perú), el JNE esperaba el acta general del Jurado Electoral Especial (JEE) de Maynas antes del 23/12, pero al cierre de esta edición no encontramos su publicación; Tumbes, con 121 votos de diferencia, tampoco tiene novedades públicas. El JNE debe cerrar el proceso antes del 31/12 y las nuevas autoridades asumen el 1/01/2027.",
+    "titulo": "Segunda Elección Regional 2026: el JNE ya dio conformidad a 56 actas de proclamación; faltan las actas generales de Loreto y Tumbes",
+    "resumen": "El Pleno del Jurado Nacional de Elecciones (JNE) revisa de oficio las actas de proclamación de la segunda vuelta regional del 6 de diciembre. Actualización 25/12: la Resolución N° 5096-2026-JNE (del 22/12, publicada hoy) declaró conformes otras nueve actas, entre ellas las actas generales de Junín, Piura, Arequipa, Áncash, Cajamarca, Amazonas y Pasco, y dos actas descentralizadas de Loreto (Alto Amazonas y Mariscal Ramón Castilla). Antes, las Resoluciones N° 4995 (39 actas) y N° 5001-2026-JNE (8 actas, con las generales de Lambayeque y La Libertad) cubrieron Tacna, Moquegua, Puno y otras regiones. En Loreto (Fernando Meléndez, de APP, ganó el conteo al 100 %) y en Tumbes (121 votos de diferencia) todavía no se publica la conformidad del acta general. El JNE debe cerrar el proceso antes del 31/12 y las nuevas autoridades asumen el 1/01/2027.",
     "entidad": "JNE / ONPE",
-    "norma": "Decreto Supremo N° 150-2026-PCM; Resoluciones N° 4995-2026-JNE y N° 5001-2026-JNE",
+    "norma": "Decreto Supremo N° 150-2026-PCM; Resoluciones N° 4995, 5001 y 5096-2026-JNE",
     "ambito": "nacional",
     "departamento": "Lima",
     "lugar": "15 regiones",
@@ -1305,6 +1390,30 @@
     "fuente": "El Peruano",
     "enlace": "https://elperuano.pe/noticia/308752-elecciones-regionales-2026-conoce-cuando-se-elegira-a-gobernadores-y-vicegobernadores-en-segunda-vuelta",
     "relacionados": [
+      {
+        "titulo": "Res. N° 4995-2026-JNE: conformidad de 39 actas de proclamación",
+        "fuente": "El Peruano",
+        "enlace": "https://busquedas.elperuano.pe/dispositivo/NL/2585314-1",
+        "fecha": "2026-12-19"
+      },
+      {
+        "titulo": "Res. N° 5001-2026-JNE: conformidad de ocho actas de proclamación (Lambayeque, La Libertad y JEE descentralizados)",
+        "fuente": "El Peruano",
+        "enlace": "https://busquedas.elperuano.pe/dispositivo/NL/2585630-1",
+        "fecha": "2026-12-22"
+      },
+      {
+        "titulo": "JNE inicia proclamación de resultados de la segunda vuelta a 9 días del cambio de gestión",
+        "fuente": "La República",
+        "enlace": "https://larepublica.pe/politica/2026/12/22/jne-inicia-proclamacion-de-resultados-de-la-segunda-vuelta-a-9-dias-del-cambio-de-gestion-hnews-914650",
+        "fecha": "2026-12-22"
+      },
+      {
+        "titulo": "Res. N° 5096-2026-JNE: el JNE declara conformes nueve actas de proclamación de diversos JEE",
+        "fuente": "El Peruano",
+        "enlace": "https://busquedas.elperuano.pe/dispositivo/NL/2586766-1",
+        "fecha": "2026-12-25"
+      },
       {
         "titulo": "JNE revisó de oficio 47 actas de proclamación de resultados de la Segunda Elección Regional",
         "fuente": "El Peruano",
@@ -1464,7 +1573,7 @@
     ],
     "acceso": "libre",
     "destacado": true,
-    "como_participar": "Las audiencias de proclamación de los JEE y del Pleno del JNE son públicas: síguelas en JNE Media (YouTube y Facebook del JNE), en especial las de Loreto y Tumbes, que siguen pendientes. Compara el resultado con los datos por mesa de la ONPE y, si fuiste personero y tienes pruebas de irregularidades, apela dentro de los tres días siguientes a la proclamación.",
+    "como_participar": "Las audiencias de proclamación de los Jurados Electorales Especiales (JEE) y del Pleno del JNE son públicas: síguelas en JNE Media (YouTube y Facebook del JNE), en especial las de Loreto y Tumbes, que siguen pendientes. Compara el resultado con los datos por mesa de la ONPE y, si fuiste personero y tienes pruebas de irregularidades, apela dentro de los tres días siguientes a la proclamación.",
     "dirigido_a": ""
   },
   {
