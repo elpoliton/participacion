@@ -1,5 +1,66 @@
 [
   {
+    "id": "2026-12-26-asumen-autoridades-2027-2030-1-enero",
+    "publicado": "2026-12-03",
+    "agregado": "2026-12-26",
+    "tipo": "evento",
+    "categoria": "elecciones",
+    "titulo": "1 de enero: asumen los alcaldes, regidores, gobernadores y consejeros regionales 2027-2030",
+    "resumen": "El viernes 1 de enero de 2027 empiezan su mandato las autoridades municipales y regionales elegidas el 4 de octubre y en la segunda vuelta regional del 6 de diciembre; las actuales terminan el 31 de diciembre de 2026. Para asumir necesitan la credencial que entrega el Jurado Electoral Especial (JEE) y jurar el cargo; en cada municipalidad, el concejo se instala en su sede. En los 14 distritos donde se anuló la elección, siguen las autoridades actuales hasta las elecciones complementarias del 4 de julio de 2027.",
+    "como_participar": "Asiste a la juramentación y a la primera sesión del concejo de tu distrito o del consejo regional: las sesiones del concejo municipal son públicas, salvo excepciones (art. 13 de la Ley Orgánica de Municipalidades). Pregunta en la web o redes de tu municipalidad la hora y el lugar, y guarda el plan de gobierno de la nueva gestión (está en la plataforma Voto Informado del JNE) para hacerle seguimiento.",
+    "dirigido_a": "Vecinos de todo el país, organizaciones sociales y autoridades electas",
+    "modalidad": "presencial",
+    "hora": "",
+    "entidad": "Municipalidades y gobiernos regionales / JNE",
+    "norma": "",
+    "ambito": "nacional",
+    "departamento": "Lima",
+    "lugar": "Todo el país",
+    "lat": -12.046,
+    "lng": -77.043,
+    "fecha_clave": "2027-01-01",
+    "fecha_clave_texto": "Inicio del mandato 2027-2030",
+    "fuente": "Infobae",
+    "enlace": "https://www.infobae.com/peru/2026/12/03/nuevos-alcaldes-de-lima-cuando-asumiran-sus-funciones-y-desde-que-fecha-gobernaran-los-distritos/",
+    "relacionados": [
+      {
+        "titulo": "Segunda vuelta regional: JEE iniciaron entrega de credenciales a autoridades elegidas",
+        "fuente": "Andina",
+        "enlace": "https://andina.pe/agencia/noticia-segunda-vuelta-regional-jee-iniciaron-entrega-credenciales-a-autoridades-elegidas-1104856.aspx",
+        "fecha": "2026-12-23"
+      },
+      {
+        "titulo": "JNE declara concluido el proceso de Elecciones Municipales 2026 y establece la continuidad de autoridades",
+        "fuente": "El Peruano",
+        "enlace": "https://elperuano.pe/noticia/311281-jne-declara-concluido-el-proceso-de-elecciones-municipales-2026-y-establece-la-continuidad-de-autoridades",
+        "fecha": "2026-12-17"
+      },
+      {
+        "titulo": "Elecciones 2026: ¿qué alcaldes de Lima ya recibieron sus credenciales para gobernar en 2027?",
+        "fuente": "Imasolu",
+        "enlace": "https://imasolu.com/elecciones-2026-que-alcaldes-de-lima-ya-recibieron-sus-credenciales-para-gobernar-en-2027/",
+        "fecha": "2026-11-27"
+      },
+      {
+        "titulo": "Autoridades electas asumirán funciones el 1 de enero de 2027",
+        "fuente": "Jornada",
+        "enlace": "https://jornada.com.pe/autoridades-electas-en-2026-asumiran-funciones-desde-enero-de-2027/",
+        "fecha": "2026-10-08"
+      }
+    ],
+    "imagen": "",
+    "imagen_credito": "",
+    "etiquetas": [
+      "juramentación",
+      "nuevas autoridades",
+      "2027-2030",
+      "concejo municipal",
+      "consejo regional"
+    ],
+    "acceso": "libre",
+    "destacado": true
+  },
+  {
     "id": "2026-12-24-mininter-prepublicacion-camaras-corporales-serenazgo",
     "publicado": "2026-12-24",
     "agregado": "2026-12-25",
@@ -1373,11 +1434,11 @@
     "id": "2026-11-11-segunda-eleccion-regional-6-dic",
     "publicado": "2026-11-11",
     "agregado": "2026-12-01",
-    "actualizado": "2026-12-25",
+    "actualizado": "2026-12-26",
     "tipo": "eleccion",
     "categoria": "elecciones",
-    "titulo": "Segunda Elección Regional 2026: el JNE ya dio conformidad a 56 actas de proclamación; faltan las actas generales de Loreto y Tumbes",
-    "resumen": "El Pleno del Jurado Nacional de Elecciones (JNE) revisa de oficio las actas de proclamación de la segunda vuelta regional del 6 de diciembre. Actualización 25/12: la Resolución N° 5096-2026-JNE (del 22/12, publicada hoy) declaró conformes otras nueve actas, entre ellas las actas generales de Junín, Piura, Arequipa, Áncash, Cajamarca, Amazonas y Pasco, y dos actas descentralizadas de Loreto (Alto Amazonas y Mariscal Ramón Castilla). Antes, las Resoluciones N° 4995 (39 actas) y N° 5001-2026-JNE (8 actas, con las generales de Lambayeque y La Libertad) cubrieron Tacna, Moquegua, Puno y otras regiones. En Loreto (Fernando Meléndez, de APP, ganó el conteo al 100 %) y en Tumbes (121 votos de diferencia) todavía no se publica la conformidad del acta general. El JNE debe cerrar el proceso antes del 31/12 y las nuevas autoridades asumen el 1/01/2027.",
+    "titulo": "Segunda Elección Regional 2026: empieza la entrega de credenciales a gobernadores electos; Loreto y Tumbes siguen pendientes",
+    "resumen": "Los Jurados Electorales Especiales (JEE) empezaron el 23/12 a entregar las credenciales a los gobernadores y vicegobernadores elegidos en la segunda vuelta regional del 6 de diciembre: ese día recibieron la suya Tacna, La Libertad (Aldo Carlos Mariños, junto con 21 consejeros regionales), Cajamarca (Edison Carrasco), Moquegua y Lambayeque; las demás ceremonias siguen en los próximos días. El Pleno del Jurado Nacional de Elecciones (JNE) ya dio conformidad a 56 actas de proclamación (Resoluciones N° 4995, 5001 y 5096-2026-JNE), pero en Loreto (Fernando Meléndez, de APP, ganó el conteo al 100 %) y en Tumbes (121 votos de diferencia) todavía no se publica la conformidad del acta general. El JNE debe cerrar el proceso antes del 31/12 y las nuevas autoridades asumen el 1/01/2027.",
     "entidad": "JNE / ONPE",
     "norma": "Decreto Supremo N° 150-2026-PCM; Resoluciones N° 4995, 5001 y 5096-2026-JNE",
     "ambito": "nacional",
@@ -1557,6 +1618,30 @@
         "fuente": "Revelación.pe",
         "enlace": "https://revelacion.pe/nacional/1-moquegua/2026/12/17/jne-proclama-a-herrera-como-gobernador-regional-electo-de-moquegua-147738",
         "fecha": "2026-12-17"
+      },
+      {
+        "titulo": "Segunda vuelta regional: JEE iniciaron entrega de credenciales a autoridades elegidas",
+        "fuente": "Andina",
+        "enlace": "https://andina.pe/agencia/noticia-segunda-vuelta-regional-jee-iniciaron-entrega-credenciales-a-autoridades-elegidas-1104856.aspx",
+        "fecha": "2026-12-23"
+      },
+      {
+        "titulo": "JEE Trujillo entrega credencial a Aldo Carlos Mariños como nuevo gobernador de La Libertad",
+        "fuente": "Andina",
+        "enlace": "https://andina.pe/agencia/noticia-jee-trujillo-entrega-credencial-a-aldo-carlos-marinos-como-nuevo-gobernador-de-libertad-1104932.aspx",
+        "fecha": "2026-12-24"
+      },
+      {
+        "titulo": "JEE Cajamarca entrega credencial a gobernador electo y lo exhorta a evitar malas prácticas",
+        "fuente": "Andina",
+        "enlace": "https://andina.pe/agencia/noticia-jee-cajamarca-entrega-credencial-a-gobernador-electo-y-exhorta-a-evitar-malas-practicas-1104941.aspx",
+        "fecha": "2026-12-24"
+      },
+      {
+        "titulo": "Autoridades regionales elegidas para el periodo 2027-2030 reciben sus credenciales",
+        "fuente": "Pachamama Radio",
+        "enlace": "https://pachamamaradio.org/autoridades-regionales-elegidas-para-el-periodo-2027-2030-reciben-sus-credenciales/",
+        "fecha": "2026-12-23"
       }
     ],
     "imagen": "",
@@ -1569,11 +1654,13 @@
       "Tacna",
       "Puno",
       "Loreto",
-      "proclamación"
+      "proclamación",
+      "credenciales",
+      "Tumbes"
     ],
     "acceso": "libre",
     "destacado": true,
-    "como_participar": "Las audiencias de proclamación de los Jurados Electorales Especiales (JEE) y del Pleno del JNE son públicas: síguelas en JNE Media (YouTube y Facebook del JNE), en especial las de Loreto y Tumbes, que siguen pendientes. Compara el resultado con los datos por mesa de la ONPE y, si fuiste personero y tienes pruebas de irregularidades, apela dentro de los tres días siguientes a la proclamación.",
+    "como_participar": "Las ceremonias de entrega de credenciales y las audiencias de proclamación son públicas: síguelas en el portal del JNE (botón «Entrega de credenciales ERM 2026») y en JNE Media, en especial las de Loreto y Tumbes. Si fuiste personero y tienes pruebas de irregularidades, apela dentro de los tres días siguientes a la proclamación.",
     "dirigido_a": ""
   },
   {
