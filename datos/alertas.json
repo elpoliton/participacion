@@ -1,5 +1,40 @@
 [
   {
+    "id": "2026-12-27-colegio-medico-veterinario-elecciones-10-enero",
+    "publicado": "2026-11-13",
+    "agregado": "2026-12-27",
+    "tipo": "eleccion",
+    "categoria": "colegios",
+    "titulo": "Colegio Médico Veterinario del Perú elige a su Consejo Nacional y a 16 consejos departamentales el domingo 10 de enero",
+    "resumen": "El Comité Electoral Nacional del Colegio Médico Veterinario del Perú (CMVP) volvió a convocar la elección de su Consejo Nacional (decano, vicedecano, secretario, tesorero y cinco vocales), después de declarar desierta la primera convocatoria porque al 16 de octubre no se inscribió ninguna lista. La votación es el domingo 10 de enero de 2027, de 9:00 a 18:00, junto con la de 16 consejos departamentales (entre ellos Tumbes, Lambayeque, Junín, Áncash, Arequipa, Loreto, Cusco, Puno y La Libertad). Los resultados se proclaman en asamblea el 31 de enero y los nuevos consejos se instalan el 5 de febrero, por dos años.",
+    "como_participar": "Si eres médico veterinario colegiado y hábil, vota el domingo 10/01 entre las 9:00 y las 18:00 en la mesa de tu consejo departamental. Revisa antes en www.cmvperu.org.pe el padrón, tu local y si el cronograma cambió; las consultas se hacen en la mesa de partes del Comité Electoral Nacional (Av. Los Quechuas 1340, Salamanca, Ate), de lunes a viernes de 9:30 a 18:00.",
+    "dirigido_a": "Médicos veterinarios colegiados y hábiles",
+    "modalidad": "presencial",
+    "hora": "09:00",
+    "entidad": "Comité Electoral Nacional del Colegio Médico Veterinario del Perú",
+    "norma": "Resolución N° 005-2026-CEN-CMVP",
+    "ambito": "institucional",
+    "departamento": "Lima",
+    "lugar": "Todo el país (sede nacional en Ate, Lima)",
+    "lat": -12.046,
+    "lng": -77.043,
+    "fecha_clave": "2027-01-10",
+    "fecha_clave_texto": "Jornada electoral",
+    "fuente": "Colegio Médico Veterinario del Perú",
+    "enlace": "https://cmvperu.org.pe/wp-content/uploads/2026/11/RESOLUCION-005-2026-CEN-CMVP.pdf",
+    "relacionados": [],
+    "imagen": "",
+    "imagen_credito": "",
+    "etiquetas": [
+      "colegios profesionales",
+      "médicos veterinarios",
+      "elecciones 2027",
+      "consejo nacional"
+    ],
+    "acceso": "libre",
+    "destacado": false
+  },
+  {
     "id": "2026-12-26-asumen-autoridades-2027-2030-1-enero",
     "publicado": "2026-12-03",
     "agregado": "2026-12-26",
@@ -719,8 +754,8 @@
     "tipo": "noticia",
     "categoria": "elecciones",
     "titulo": "Alcaldía de Lima: el Poder Judicial rechaza la medida cautelar de López Aliaga y la proclamación de Jeanette Alonzo sigue vigente",
-    "resumen": "El Jurado Electoral Especial (JEE) Lima Centro proclamó alcaldesa de Lima a Jeanette Alonzo porque el Jurado Nacional de Elecciones (JNE) estableció que quien fue alcalde en 2023-2026, como Rafael López Aliaga, no puede volver al cargo como primer regidor en el periodo siguiente; las credenciales se entregaron el 4/12. El 16/12 el 9.º Juzgado Constitucional de Lima declaró improcedente la medida cautelar con la que López Aliaga y Renovación Popular pedían ser proclamados: el juez consideró que no probaron la vulneración de derechos y que el JNE motivó su decisión. La demanda de amparo sigue su curso (audiencia el 8/04/2027) y la Municipalidad de Lima tiene además una demanda competencial ante el Tribunal Constitucional; por ahora, la nueva gestión asume el 1 de enero.",
-    "como_participar": "Sigue la instalación del Concejo Metropolitano y la juramentación del 1 de enero, y pide a tus regidores que publiquen su agenda y su asistencia; las resoluciones del JNE se pueden consultar en su plataforma de expedientes.",
+    "resumen": "El Jurado Electoral Especial (JEE) Lima Centro proclamó alcaldesa de Lima a Jeanette Alonzo porque el Jurado Nacional de Elecciones (JNE) estableció que quien fue alcalde en 2023-2026, como Rafael López Aliaga, no puede volver al cargo como primer regidor en el periodo siguiente; las credenciales se entregaron el 4/12. El 16/12 el 9.º Juzgado Constitucional de Lima declaró improcedente la medida cautelar con la que López Aliaga y Renovación Popular pedían ser proclamados: el juez consideró que no probaron la vulneración de derechos y que el JNE motivó su decisión. La demanda de amparo sigue su curso (audiencia el 8/04/2027) y la Municipalidad de Lima tiene además una demanda competencial ante el Tribunal Constitucional; por ahora, la nueva gestión asume el 1 de enero. Actualización 24/12: el alcalde saliente, Renzo Reggiardo, anunció que no habrá ceremonia de entrega de cargo; su gestión termina el 31/12 y la transferencia la hace una comisión de seis integrantes, tres por cada gestión, como pide la Contraloría.",
+    "como_participar": "Sigue la instalación del Concejo Metropolitano y la juramentación del 1 de enero, y pide a tus regidores que publiquen su agenda y su asistencia. El informe de la comisión de transferencia es información pública: puedes pedirlo a la Municipalidad de Lima por la Ley de Transparencia.",
     "dirigido_a": "Vecinos de Lima Metropolitana",
     "modalidad": "",
     "hora": "",
@@ -736,6 +771,12 @@
     "fuente": "Caretas",
     "enlace": "https://caretas.pe/politica/renovacion-popular-juzgado-admite-demanda-de-amparo-contra-el-jne-en-caso-rafael-lopez-aliaga/",
     "relacionados": [
+      {
+        "titulo": "Renzo Reggiardo descarta ceremonia de entrega de mando para Jeanette Alonzo",
+        "fuente": "La República",
+        "enlace": "https://larepublica.pe/politica/2026/12/24/renzo-reggiardo-descarta-ceremonia-de-entrega-de-mando-para-jeannete-alonzo-y-evita-hablar-de-su-futuro-politico-hnews-910104",
+        "fecha": "2026-12-24"
+      },
       {
         "titulo": "JEE Lima Centro proclama a Jeanette Alonzo alcaldesa de Lima",
         "fuente": "LP Derecho",
@@ -802,7 +843,7 @@
     ],
     "acceso": "libre",
     "destacado": false,
-    "actualizado": "2026-12-17"
+    "actualizado": "2026-12-27"
   },
   {
     "id": "2026-12-13-san-isidro-comite-electoral-juntas-vecinales-2027",
