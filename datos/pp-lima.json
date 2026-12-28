@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22",
+ "actualizado": "2026-12-28",
  "ciclo": "PP 2027 (se decidió durante 2026)",
  "nota": "Recopilación inicial de POLITON con fuentes oficiales. Que un distrito figure «sin información recopilada» no significa que no haga su presupuesto participativo (es obligatorio por ley): significa que aún no lo hemos verificado.",
  "procesos": [
@@ -109,7 +109,11 @@
    "tipo": "distrital",
    "lat": -12.043,
    "lng": -76.995,
-   "estado": "sin_datos"
+   "estado": "documentado",
+   "hito": "Convocó a agentes participantes, organizaciones de la sociedad civil y miembros de su Consejo de Coordinación Local Distrital (CCLD) a su presupuesto participativo 2027 y aprobó el cronograma del proceso (Decreto de Alcaldía N.° 003-2026-MDEA, publicado el 14/03/2026), en el marco del reglamento de la Ordenanza N.° 0779-MDEA.",
+   "fuente": "El Peruano",
+   "enlace": "https://busquedas.elperuano.pe/dispositivo/NL/2494105-1",
+   "fecha": "2026-03-14"
   },
   {
    "nombre": "Independencia",
@@ -299,7 +303,11 @@
    "tipo": "distrital",
    "lat": -12.156,
    "lng": -76.97,
-   "estado": "sin_datos"
+   "estado": "documentado",
+   "hito": "Aprobó el reglamento del presupuesto participativo de los municipios escolares para 2027 y años siguientes (Ordenanza N.° 587/MDSJM, publicada el 31/03/2026): los escolares proponen y priorizan proyectos. Aún no hallamos la norma del presupuesto participativo distrital general.",
+   "fuente": "El Peruano",
+   "enlace": "https://busquedas.elperuano.pe/dispositivo/NL/2501233-1",
+   "fecha": "2026-03-31"
   },
   {
    "nombre": "San Luis",

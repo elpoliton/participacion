@@ -1,5 +1,47 @@
 [
   {
+    "id": "2026-12-28-chorrillos-consejo-participacion-juventud",
+    "publicado": "2026-11-04",
+    "agregado": "2026-12-28",
+    "tipo": "norma",
+    "categoria": "juventud",
+    "titulo": "Chorrillos crea su Consejo Distrital de Participación de la Juventud para jóvenes de 15 a 29 años",
+    "resumen": "Con la Ordenanza N° 561-MDCH, Chorrillos crea un consejo donde los jóvenes de 15 a 29 años del distrito podrán presentar propuestas y recomendaciones a la municipalidad sobre los temas que les afectan. Lo forman una Asamblea General abierta a organizaciones juveniles y a jóvenes que participen por su cuenta, que elige una Junta Directiva de tres cargos por dos años. Falta el reglamento (decreto de alcaldía) que fijará cómo inscribirse y cuándo será la primera elección, que conducirá un comité electoral.",
+    "como_participar": "Si tienes entre 15 y 29 años y vives en Chorrillos, pide a la Gerencia de Desarrollo Humano y Programas Sociales o a la Subgerencia de Participación Vecinal que te inscriban, a ti o a tu agrupación, en el registro de organizaciones juveniles, y pregunta cuándo sale el reglamento y la fecha de la primera asamblea. Puedes hacerlo por la mesa de partes de la municipalidad o pedir la información por transparencia en gob.pe/munichorrillos; con la nueva gestión (desde el 1/01) conviene volver a preguntar.",
+    "dirigido_a": "Jóvenes de 15 a 29 años y organizaciones juveniles de Chorrillos",
+    "modalidad": "",
+    "hora": "",
+    "entidad": "Municipalidad Distrital de Chorrillos",
+    "norma": "Ordenanza N° 561-MDCH",
+    "ambito": "distrital",
+    "departamento": "Lima",
+    "lugar": "Chorrillos",
+    "lat": -12.17,
+    "lng": -77.02,
+    "fecha_clave": "",
+    "fecha_clave_texto": "",
+    "fuente": "El Peruano",
+    "enlace": "https://busquedas.elperuano.pe/dispositivo/NL/2571417-1",
+    "relacionados": [
+      {
+        "titulo": "Ordenanza N° 561-MDCH (PDF de El Peruano, 04/11/2026)",
+        "fuente": "El Peruano",
+        "enlace": "https://busquedas.elperuano.pe/api/archivo/file/9o1lbp6hKF5Aapf-EwSYKo/*/2571417-1.pdf",
+        "fecha": "2026-11-04"
+      }
+    ],
+    "imagen": "",
+    "imagen_credito": "",
+    "etiquetas": [
+      "juventud",
+      "consejo de la juventud",
+      "Chorrillos",
+      "Ley 27802"
+    ],
+    "acceso": "libre",
+    "destacado": false
+  },
+  {
     "id": "2026-12-27-colegio-medico-veterinario-elecciones-10-enero",
     "publicado": "2026-11-13",
     "agregado": "2026-12-27",
@@ -207,7 +249,7 @@
       "comentarios ciudadanos"
     ],
     "acceso": "libre",
-    "destacado": false
+    "destacado": true
   },
   {
     "id": "2026-12-21-onpe-financiamiento-publico-partidos-2027",
