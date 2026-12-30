@@ -1,16 +1,134 @@
 [
   {
+    "id": "2026-12-30-reniec-dni-electronico-gratuito-2027",
+    "publicado": "2026-12-29",
+    "agregado": "2026-12-30",
+    "tipo": "norma",
+    "categoria": "normativa-electoral",
+    "titulo": "RENIEC tramitará gratis hasta 104 000 DNI electrónicos en 2027 para personas en pobreza y grupos priorizados",
+    "resumen": "El Registro Nacional de Identificación y Estado Civil (RENIEC) autorizó que hasta 104 000 trámites del DNI electrónico sean gratuitos durante 2027, desde el primer día hábil de enero hasta el 31 de diciembre, para personas en pobreza y pobreza extrema y otros grupos priorizados. Cubre, según el caso, la inscripción por primera vez, la renovación, el duplicado, la actualización de imágenes y la rectificación de datos. El DNI vigente y con la dirección correcta es lo que te ubica en el padrón electoral: en los 14 distritos que repiten su elección municipal, el padrón se cierra el 5 de enero.",
+    "como_participar": "Si estás en pobreza o en un grupo priorizado, pregunta en la agencia del RENIEC más cercana o en sus canales oficiales si tu trámite entra en la gratuidad y lleva tu DNI anterior. Si vives en uno de los 14 distritos de las complementarias y cambiaste de domicilio, actualiza tu DNI antes del martes 5 de enero.",
+    "dirigido_a": "Personas en pobreza y pobreza extrema y otros grupos priorizados por el RENIEC",
+    "modalidad": "presencial",
+    "hora": "",
+    "entidad": "Registro Nacional de Identificación y Estado Civil (RENIEC)",
+    "norma": "Resolución Jefatural N° D000092-2026-RENIEC/JNAC",
+    "ambito": "nacional",
+    "departamento": "Lima",
+    "lugar": "Todo el país",
+    "lat": -12.046,
+    "lng": -77.043,
+    "fecha_clave": "2027-01-05",
+    "fecha_clave_texto": "Cierre del padrón de las complementarias (la gratuidad rige todo 2027)",
+    "fuente": "El Peruano",
+    "enlace": "https://busquedas.elperuano.pe/dispositivo/NL/2587136-1",
+    "relacionados": [
+      {
+        "titulo": "Estas son las normas legales más importantes del martes 29 de diciembre de 2026",
+        "fuente": "Andina",
+        "enlace": "https://andina.pe/agencia/noticia-estas-son-las-normas-legales-mas-importantes-del-martes-29-diciembre-2026-1105402.aspx",
+        "fecha": "2026-12-29"
+      }
+    ],
+    "imagen": "",
+    "imagen_credito": "",
+    "etiquetas": [
+      "RENIEC",
+      "DNI electrónico",
+      "gratuidad",
+      "padrón electoral",
+      "2027"
+    ],
+    "acceso": "libre",
+    "destacado": false
+  },
+  {
+    "id": "2026-12-30-jne-convoca-reemplazos-concejos-comas-brena-la-molina",
+    "publicado": "2026-12-29",
+    "agregado": "2026-12-30",
+    "tipo": "norma",
+    "categoria": "normativa-electoral",
+    "titulo": "A dos días del cambio de gestión, el JNE completa concejos en Comas, Breña, La Molina y otros siete municipios",
+    "resumen": "El 29/12 se publicaron en El Peruano diez resoluciones del Jurado Nacional de Elecciones (JNE) sobre concejos municipales de la gestión 2023-2026: convoca a ciudadanos para asumir, varios de forma provisional, cargos de alcalde o regidor en Comas, Sunampe (Chincha) y Cajatambo, y de regidor en Breña, La Molina, Chanchamayo, Huamanga, Mollepata y San Juan de Tantaranche; otra revoca un acuerdo de concejo. Cuando un alcalde o regidor es suspendido o vacado, el JNE llama al siguiente de la lista para que el concejo pueda seguir funcionando. Estos reemplazos duran solo hasta el 31 de diciembre: el 1 de enero asumen las autoridades elegidas en 2026.",
+    "como_participar": "Si vives en uno de estos distritos, revisa en la resolución quién asume y pide a tu municipalidad, por acceso a la información, el acta de entrega de cargo y el informe de transferencia de gestión, que debe firmarse hasta el 5 de enero.",
+    "dirigido_a": "Vecinos de Comas, Breña, La Molina, Sunampe, Cajatambo, Chanchamayo, Huamanga, Mollepata y San Juan de Tantaranche",
+    "modalidad": "",
+    "hora": "",
+    "entidad": "Jurado Nacional de Elecciones (JNE)",
+    "norma": "Resoluciones N° 0804, 0438, 0631, 0801, 0534, 0325, 0437, 0378, 0644 y 0314-2026-JNE",
+    "ambito": "distrital",
+    "departamento": "Lima",
+    "lugar": "Comas, Breña y La Molina (Lima) y otros siete municipios",
+    "lat": -11.95,
+    "lng": -77.06,
+    "fecha_clave": "",
+    "fecha_clave_texto": "",
+    "fuente": "El Peruano",
+    "enlace": "https://busquedas.elperuano.pe/dispositivo/NL/2587080-1",
+    "relacionados": [
+      {
+        "titulo": "Res. N° 0438-2026-JNE: convocan a regidor del Concejo Distrital de Breña",
+        "fuente": "El Peruano",
+        "enlace": "https://busquedas.elperuano.pe/dispositivo/NL/2587076-1",
+        "fecha": "2026-12-29"
+      },
+      {
+        "titulo": "Res. N° 0631-2026-JNE: convocan a regidora del Concejo Distrital de La Molina",
+        "fuente": "El Peruano",
+        "enlace": "https://busquedas.elperuano.pe/dispositivo/NL/2587078-1",
+        "fecha": "2026-12-29"
+      },
+      {
+        "titulo": "Res. N° 0801-2026-JNE: convocan a alcaldesa y regidora provisionales de Sunampe",
+        "fuente": "El Peruano",
+        "enlace": "https://busquedas.elperuano.pe/dispositivo/NL/2587072-1",
+        "fecha": "2026-12-29"
+      },
+      {
+        "titulo": "Res. N° 0534-2026-JNE: convocan a alcaldesa y regidora provisionales de Cajatambo",
+        "fuente": "El Peruano",
+        "enlace": "https://busquedas.elperuano.pe/dispositivo/NL/2587077-1",
+        "fecha": "2026-12-29"
+      },
+      {
+        "titulo": "Normas legales del 29/12/2026 (lista completa)",
+        "fuente": "Estudio Castillo",
+        "enlace": "https://www.estudio-castillo.com/2026/12/29/normas-legales-29-12-2026/",
+        "fecha": "2026-12-29"
+      },
+      {
+        "titulo": "Concejo de Comas aprobó la suspensión del alcalde tras su condena (antecedente)",
+        "fuente": "Gestión",
+        "enlace": "https://gestion.pe/peru/politica/concejo-municipal-de-comas-aprobo-suspension-de-ulises-villegas-como-alcalde-noticia/",
+        "fecha": ""
+      }
+    ],
+    "imagen": "",
+    "imagen_credito": "",
+    "etiquetas": [
+      "JNE",
+      "vacancia",
+      "suspensión",
+      "regidores",
+      "Comas",
+      "Breña",
+      "La Molina"
+    ],
+    "acceso": "libre",
+    "destacado": false
+  },
+  {
     "id": "2026-12-29-jnj-nombra-carlos-loyola-jefe-onpe",
     "publicado": "2026-12-28",
     "agregado": "2026-12-29",
     "tipo": "noticia",
     "categoria": "elecciones",
-    "titulo": "La JNJ nombra a Carlos Loyola Escajadillo jefe de la ONPE por cuatro años; jura hoy a la 1:30 p. m.",
-    "resumen": "La Junta Nacional de Justicia (JNJ) nombró por unanimidad a Carlos Loyola Escajadillo como jefe de la Oficina Nacional de Procesos Electorales (ONPE) por los próximos cuatro años; la juramentación está prevista para hoy martes 29 de diciembre a la 1:30 p. m. La ONPE es la entidad que organiza las elecciones: el nuevo jefe tendrá a su cargo las elecciones municipales complementarias del 4 de julio de 2027 y la supervisión del dinero de los partidos. Loyola es ingeniero industrial, gerente público de SERVIR y ya ocupó cargos directivos en la ONPE y el RENIEC; en un concurso anterior de este año no había alcanzado los votos necesarios.",
-    "como_participar": "Sigue la juramentación hoy a la 1:30 p. m. en las redes oficiales de la JNJ y revisa el cuadro de méritos y la votación en el Boletín Oficial de la Magistratura (BOM). Puedes pedir a la ONPE, por acceso a la información pública, su plan de trabajo para las complementarias de 2027.",
+    "titulo": "Carlos Loyola Escajadillo ya juró como jefe de la ONPE y anuncia una reestructuración",
+    "resumen": "Actualización 30/12: Carlos Loyola Escajadillo juró el 29 de diciembre como jefe de la Oficina Nacional de Procesos Electorales (ONPE) ante la presidenta de la Junta Nacional de Justicia (JNJ), María Teresa Cabrera, en la sede de la JNJ; el Pleno lo había nombrado por unanimidad, por cuatro años. En su discurso planteó reestructurar la ONPE, revisar sus procedimientos y renovar sus capacidades tras los problemas de la jornada del 12 de abril. Tendrá a su cargo las elecciones municipales complementarias del 4 de julio de 2027 y la supervisión del dinero de los partidos; es ingeniero industrial, gerente público de SERVIR y ya fue directivo en la ONPE y el RENIEC.",
+    "como_participar": "Pide a la ONPE, por acceso a la información pública (en su mesa de partes virtual), el plan de reestructuración y el plan de trabajo para las complementarias de 2027, y revisa el cuadro de méritos del concurso en el Boletín Oficial de la Magistratura (BOM) de la JNJ.",
     "dirigido_a": "Ciudadanía en general, organizaciones políticas y observadores electorales",
     "modalidad": "",
-    "hora": "13:30",
+    "hora": "",
     "entidad": "Junta Nacional de Justicia (JNJ) / ONPE",
     "norma": "",
     "ambito": "nacional",
@@ -19,10 +137,34 @@
     "lat": -12.046,
     "lng": -77.043,
     "fecha_clave": "2026-12-29",
-    "fecha_clave_texto": "Juramentación del jefe de la ONPE",
-    "fuente": "La República",
-    "enlace": "https://larepublica.pe/politica/2026/12/28/jnj-nombra-a-carlos-loyola-escajadillo-como-jefe-de-la-onpe-hnews-1787744",
+    "fecha_clave_texto": "Juramentación del jefe de la ONPE (ya se realizó)",
+    "fuente": "Andina",
+    "enlace": "https://andina.pe/agencia/noticia-carlos-loyola-escajadillo-jura-como-nuevo-jefe-de-onpe-1105490.aspx",
     "relacionados": [
+      {
+        "titulo": "Carlos Loyola Escajadillo juramenta como nuevo jefe de la ONPE",
+        "fuente": "Correo",
+        "enlace": "https://diariocorreo.pe/politica/carlos-loyola-escajadillo-juramenta-como-nuevo-jefe-de-la-onpe-noticia/",
+        "fecha": "2026-12-29"
+      },
+      {
+        "titulo": "JNJ tomó juramento a Carlos Loyola como jefe de la ONPE",
+        "fuente": "Junta Nacional de Justicia (gob.pe)",
+        "enlace": "https://www.gob.pe/institucion/jnj/noticias/1492962-jnj-tomo-juramento-a-carlos-loyola-como-jefe-de-la-onpe",
+        "fecha": "2026-12-29"
+      },
+      {
+        "titulo": "Carlos Loyola Escajadillo es nombrado nuevo jefe de la ONPE",
+        "fuente": "El Peruano",
+        "enlace": "https://elperuano.pe/noticia/312064-carlos-loyola-escajadillo-es-nombrado-nuevo-jefe-de-la-onpe",
+        "fecha": "2026-12-28"
+      },
+      {
+        "titulo": "JNJ nombra a Carlos Loyola Escajadillo como jefe de la ONPE",
+        "fuente": "La República",
+        "enlace": "https://larepublica.pe/politica/2026/12/28/jnj-nombra-a-carlos-loyola-escajadillo-como-jefe-de-la-onpe-hnews-1787744",
+        "fecha": "2026-12-28"
+      },
       {
         "titulo": "Perú nombra a Carlos Loyola nuevo jefe electoral de la ONPE",
         "fuente": "Noticias SIN",
@@ -45,7 +187,8 @@
       "organismos electorales"
     ],
     "acceso": "libre",
-    "destacado": true
+    "destacado": false,
+    "actualizado": "2026-12-30"
   },
   {
     "id": "2026-12-29-onpe-informacion-financiera-campana-11-enero",
@@ -185,7 +328,7 @@
     "tipo": "evento",
     "categoria": "elecciones",
     "titulo": "1 de enero: asumen los alcaldes, regidores, gobernadores y consejeros regionales 2027-2030",
-    "resumen": "El viernes 1 de enero de 2027 empiezan su mandato las autoridades municipales y regionales elegidas el 4 de octubre y en la segunda vuelta regional del 6 de diciembre; las actuales terminan el 31 de diciembre de 2026. Para asumir necesitan la credencial que entrega el Jurado Electoral Especial (JEE) y jurar el cargo; en cada municipalidad, el concejo se instala en su sede. En los 14 distritos donde se anuló la elección, siguen las autoridades actuales hasta las elecciones complementarias del 4 de julio de 2027. Actualización 29/12: el JNE enviará la credencial en formato digital, a su casilla electrónica, a las autoridades electas que no la recogieron en el JEE; tiene la misma validez que la física.",
+    "resumen": "El viernes 1 de enero de 2027 empiezan su mandato las autoridades municipales y regionales elegidas el 4 de octubre y en la segunda vuelta regional del 6 de diciembre; las actuales terminan el 31 de diciembre de 2026. Para asumir necesitan la credencial que entrega el Jurado Electoral Especial (JEE) y jurar el cargo; en cada municipalidad, el concejo se instala en su sede. En los 14 distritos donde se anuló la elección, siguen las autoridades actuales hasta las elecciones complementarias del 4 de julio de 2027. Actualización 29/12: el JNE enviará la credencial en formato digital, a su casilla electrónica, a las autoridades electas que no la recogieron en el JEE; tiene la misma validez que la física. Actualización 30/12: algunos alcaldes electos ya fijaron la hora; en Huanchaco (La Libertad) el alcalde electo citó a los regidores a las 00:00 del 1 de enero en la Central de Monitoreo y Vigilancia del distrito. La ley no obliga a jurar a medianoche: basta con que sea ese día y en la sede municipal.",
     "como_participar": "Asiste a la juramentación y a la primera sesión del concejo de tu distrito o del consejo regional: las sesiones del concejo municipal son públicas, salvo excepciones (art. 13 de la Ley Orgánica de Municipalidades). Pregunta en la web o redes de tu municipalidad la hora y el lugar, y guarda el plan de gobierno de la nueva gestión (está en la plataforma Voto Informado del JNE) para hacerle seguimiento.",
     "dirigido_a": "Vecinos de todo el país, organizaciones sociales y autoridades electas",
     "modalidad": "presencial",
@@ -202,6 +345,12 @@
     "fuente": "Infobae",
     "enlace": "https://www.infobae.com/peru/2026/12/03/nuevos-alcaldes-de-lima-cuando-asumiran-sus-funciones-y-desde-que-fecha-gobernaran-los-distritos/",
     "relacionados": [
+      {
+        "titulo": "Alcalde de Huanchaco cita a regidores a las 00:00 h del 1 de enero para instalación",
+        "fuente": "Andina",
+        "enlace": "https://andina.pe/agencia/noticia-alcalde-huanchaco-cita-a-regidores-a-las-0000-h-del-1-enero-para-instalacion-1105228.aspx",
+        "fecha": "2026-12-27"
+      },
       {
         "titulo": "JNE enviará credenciales digitales a autoridades electas de las ERM 2026 que no las recogieron",
         "fuente": "La República",
@@ -244,7 +393,7 @@
     ],
     "acceso": "libre",
     "destacado": true,
-    "actualizado": "2026-12-29"
+    "actualizado": "2026-12-30"
   },
   {
     "id": "2026-12-24-mininter-prepublicacion-camaras-corporales-serenazgo",
@@ -1632,11 +1781,11 @@
     "id": "2026-11-11-segunda-eleccion-regional-6-dic",
     "publicado": "2026-11-11",
     "agregado": "2026-12-01",
-    "actualizado": "2026-12-29",
+    "actualizado": "2026-12-30",
     "tipo": "eleccion",
     "categoria": "elecciones",
-    "titulo": "Segunda Elección Regional 2026: el JNE suma otra resolución de actas conformes y Tumbes ya tiene proclamación; Loreto sigue sin confirmarse",
-    "resumen": "El 28/12 se publicó la Resolución N° 5105-2026-JNE, con la que el Pleno del Jurado Nacional de Elecciones (JNE) declara conformes más actas de proclamación de la segunda vuelta regional del 6 de diciembre; antes salieron las N° 4995, 5001 y 5096-2026-JNE. Los Jurados Electorales Especiales (JEE) siguieron entregando credenciales: Huancayo (Junín) el 26/12 y Puno y Arequipa el 27/12, tras Tacna, La Libertad, Cajamarca, Moquegua y Lambayeque el 23/12. Según la prensa, el JEE de Tumbes proclamó el 26/12 a la fórmula ganadora; de Loreto todavía no hallamos la proclamación ni la credencial. Las nuevas autoridades asumen el 1/01/2027; a quienes no recojan su credencial, el JNE se la enviará en formato digital a su casilla electrónica.",
+    "titulo": "Segunda Elección Regional 2026: Loreto sigue sin proclamación confirmada a dos días del cambio de gestión",
+    "resumen": "Actualización 30/12: en Loreto, el conteo al 100 % de la ONPE dio a Fernando Meléndez (Alianza para el Progreso) 174 128 votos frente a 171 113 de Vladimir Chong (Somos Perú), una diferencia de 3015 votos; el Jurado Electoral Especial (JEE) de Maynas había convocado la audiencia de proclamación para el 18/12, pero no hallamos una fuente oficial que confirme la proclamación ni la entrega de la credencial. En las demás regiones, el Pleno del Jurado Nacional de Elecciones (JNE) declaró conformes las actas con las Resoluciones N° 4995, 5001, 5096 y 5105-2026-JNE, los JEE entregaron credenciales desde el 23/12 y el de Tumbes proclamó el 26/12. Las nuevas autoridades asumen el 1/01/2027; a quienes no recojan su credencial, el JNE se la enviará en formato digital.",
     "entidad": "JNE / ONPE",
     "norma": "Decreto Supremo N° 150-2026-PCM; Resoluciones N° 4995, 5001, 5096 y 5105-2026-JNE",
     "ambito": "nacional",
@@ -1882,7 +2031,7 @@
     ],
     "acceso": "libre",
     "destacado": true,
-    "como_participar": "Revisa quién ganó en tu región en la web de proclamaciones del JNE y asiste el 1/01 a la juramentación y a la primera sesión del consejo regional, que es pública. En Loreto, pregunta al JNE o al JEE de Maynas por el estado de la proclamación.",
+    "como_participar": "Revisa quién ganó en tu región en la web de proclamaciones del JNE y asiste el 1/01 a la juramentación y a la primera sesión del consejo regional, que es pública. En Loreto, pide al JEE de Maynas o al JNE, por su mesa de partes virtual, copia del acta de proclamación.",
     "dirigido_a": ""
   },
   {

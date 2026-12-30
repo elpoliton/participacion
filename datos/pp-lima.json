@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28",
+ "actualizado": "2026-12-30",
  "ciclo": "PP 2027 (se decidió durante 2026)",
  "nota": "Recopilación inicial de POLITON con fuentes oficiales. Que un distrito figure «sin información recopilada» no significa que no haga su presupuesto participativo (es obligatorio por ley): significa que aún no lo hemos verificado.",
  "procesos": [
@@ -190,7 +190,11 @@
    "tipo": "distrital",
    "lat": -12.09,
    "lng": -77.073,
-   "estado": "sin_datos"
+   "estado": "documentado",
+   "hito": "Con el Decreto de Alcaldía N° 001-2025-A-MDMM (publicado en El Peruano el 12/03/2025) convocó el presupuesto participativo 2026 y aprobó su cronograma: inscripción de agentes del 17 al 21 de marzo y talleres de priorización en abril de 2025. Aún no hallamos documentos oficiales del ciclo 2027.",
+   "fuente": "Municipalidad de Magdalena del Mar (gob.pe)",
+   "enlace": "https://cdn.www.gob.pe/uploads/document/file/7767392/98324-decreto-de-alcaldia-n-001-2025-a-mdmm-presupuesto-participativo-2026.pdf",
+   "fecha": "2025-03-12"
   },
   {
    "nombre": "Miraflores",
